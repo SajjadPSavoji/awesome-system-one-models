@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-0-blue)
+![Entries](https://img.shields.io/badge/entries-143-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -16,13 +16,837 @@
 
 Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation. They act as fast actors, judges or teachers inside long-horizon LLM agents. The term took off with [SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777). This list tracks the papers, code, benchmarks and critiques that follow. It is rebuilt from [`data/entries.json`](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/data/entries.json).
 
+## 🔥 Recently Added
+
+- **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
+- **2026-11-15** · [S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence](https://arxiv.org/abs/2611.17705) (Distillation & Adaptive Computation)
+- **2026-11-15** · [From Large Language Models to Efficient System One Models via Adaptive Computation](https://arxiv.org/abs/2611.16321) (Distillation & Adaptive Computation)
+- **2026-11-15** · [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167) (Teacher for RL)
+- **2026-11-15** · [The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961) (Hybrid Fast/Slow Decision Making)
+- **2026-11-15** · [S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937) (Calibration & Reliability)
+- **2026-11-15** · [SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777) (Capability Spectrum)
+- **2026-11-15** · [Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592) (Distillation & Adaptive Computation)
+- **2026-11-15** · [MMDM: Measuring Massive Multitask Decision Making](https://arxiv.org/abs/2611.14309) (Capability Spectrum)
+- **2026-11-15** · [LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115) (Judge / Verifier)
+- **2026-11-15** · [Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521) (Calibration & Reliability)
+- **2026-11-15** · [LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](https://arxiv.org/abs/2611.11234) (Hybrid Fast/Slow Decision Making)
+
 ## Contents
 
+- [🧠 Models & Methods](#-models--methods) (45)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (34)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (11)
+- [🤖 Roles in Agents](#-roles-in-agents) (41)
+  - [Actor](#actor) (21)
+  - [Judge / Verifier](#judge--verifier) (19)
+  - [Teacher for RL](#teacher-for-rl) (1)
+- [⚙️ Inference Systems](#-inference-systems) (6)
+  - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (6)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (47)
+  - [Capability Spectrum](#capability-spectrum) (22)
+  - [Calibration & Reliability](#calibration--reliability) (25)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (4)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
 - [Citation](#citation)
+
+## 🧠 Models & Methods
+
+*Building and training System One decision models.*
+
+<a id="distillation--adaptive-computation"></a>
+
+<details>
+<summary><b>Distillation & Adaptive Computation (34)</b></summary>
+
+- **[UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867)**  
+  Astarag Mohapatra · *Preprint* · 2026-11-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.17867)]  
+  Compares four fine-tuning recipes for UltraBERT-380M that pick one of several options in one forward pass with one mask per option. Trained on the same data as Qwen3-0.6B (67.6% test accuracy), the encoder reaches 69.7% to 72.1%. It takes 29 ms per decision against 68 ms on an A100.
+
+- **[S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence](https://arxiv.org/abs/2611.17705)**  
+  South China University of Technology · *Preprint* · 2026-11-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.17705)]  
+  A System-One framework for target-specific gene response prediction with non-autoregressive online inference. A frozen System-One encoder extracts reusable representations; pair interactions are cached offline and a lightweight hierarchical cross-attention decoder integrates them. Reports improved response discrimination with efficient inference across cellular contexts.
+
+- **[From Large Language Models to Efficient System One Models via Adaptive Computation](https://arxiv.org/abs/2611.16321)**  
+  Minh-Anh Nguyen · *Preprint* · 2026-11-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.16321)] [[Code](https://github.com/minhkks/NestOne)]  
+  Finds decision information concentrated in intermediate layers, with the final six layers removable without loss. Proposes NestOne, which jointly trains a full model with prefix sub-models sharing a decision head via self-distillation, plus a gate at each exit. Matches or outperforms independently trained models at every depth across seven decision benchmarks.
+
+- **[Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592)**  
+  Ritvik Rastogi · *Preprint* · 2026-11-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.15592)]  
+  Re-implements five readouts under one protocol (same backbone, 15 public training sources, recipe, seed). On Qwen3-0.6B every readout reaches 81.3-82.0% in-domain accuracy; a 0.5M-parameter cosine head matches a 27M joint schema head at half the inference time. Moving to Qwen3-4B adds 4 points in-domain and 11 on held-out sources.
+
+- **[VizuaraAI/system-one-from-scratch](https://github.com/VizuaraAI/system-one-from-scratch)**  
+  VizuaraAI · *GitHub* · 2026-11-06 · `💻 code / results`  
+  [[Code](https://github.com/VizuaraAI/system-one-from-scratch)] ![GitHub stars](https://img.shields.io/github/stars/VizuaraAI/system-one-from-scratch?style=social)  
+  A rebuild of CLM-8B, with frozen Qwen3-8B and two small state/action heads, reconstructing the pre-, mid- and post-training stages from the authors' public checkpoint settings. Includes a verifier fine-tune on DeepSWE steps and held-out evaluation scripts.
+
+- **[Towards Foundation Decision Models: Drex](https://arxiv.org/abs/2611.07854)**  
+  Nischay Dhankhar, Alisher Amantay, Zhanibek Datbayev, Darkhan Akhmetov, et al. · *Preprint* · 2026-11-05 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.07854)] [[Code](https://github.com/nace-ai/drex-decision-models)] [[Model](https://huggingface.co/nace-ai)]  
+  Four open decision models (8B, 9B, 35B-A3B, 27B) trained with SFT plus reinforcement learning from adjusted feedback (RLAF). On Decision Index 0.4.1, Max scores 67.52 on the public suite vs 60.70 for Jev 1.14.0, and answers a typical request in 183 ms.
+
+- **[Every Pixel Is an Option: A System One Model for Medical Ultrasound Biometry](https://arxiv.org/abs/2611.03360)**  
+  Moein Heidari, Junbo Rao, Yudan Chen, Yasamin Medghalchi, et al. · *Preprint* · 2026-11-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.03360)]  
+  Kev-Bio, a vision-language model that uses decision representations of the language model to generate queries per caliper endpoint, matched against dense ultrasound features to produce spatial probability maps. On the nine-view FU/GU Biometry 2026 dataset it reaches a mean radial error of 22.50 pixels and measurement MAE of 15.38.
+
+- **[Honest Small Decision Models for Finance: Scale, Specialization Collapse, and Mixed-Corpus Remediation](https://arxiv.org/abs/2611.03755)**  
+  Ajitabh Kumar · *ICAIF 2026 Workshop* · 2026-11-02 · `📄 peer-reviewed`  
+  [[Paper](https://arxiv.org/abs/2611.03755)]  
+  Trains System-1 decision models across two families and nine rungs from 0.8B to 32B with one LoRA recipe on a public benchmark and two finance corpora. Narrow fine-tuning costs general decision competence 9-45 points; on reality-labeled outcomes every rung lands at the prior baseline (accuracy 0.37-0.38) with calibrated flat probabilities.
+
+- **[EDU-Jev Training System-One Decision Models for Education](https://arxiv.org/abs/2610.41079)**  
+  King's College London · *Preprint* · 2026-10-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.41079)]  
+  A family of 0.8B, 2B and 4B single-pass decision models with a pointer head, trained in one supervised stage with soft cross-entropy. Across twelve education benchmarks EDU-Jev 4B averages 67.6% accuracy, 9.4 points above the strongest of five commercial decision APIs. The 2B model processes about 150 decisions per second on one H100.
+
+- **[agentscope-ai/Piccolo](https://github.com/agentscope-ai/Piccolo)**  
+  agentscope-ai · *GitHub* · 2026-10-26 · `💻 code / results`  
+  [[Code](https://github.com/agentscope-ai/Piccolo)] [[Project](https://decisionplayground.agentscope.io/)] [[Model](https://huggingface.co/agentscope-ai/Piccolo-27B)] ![GitHub stars](https://img.shields.io/github/stars/agentscope-ai/Piccolo?style=social)  
+  4B, 9B and 27B decision models (plus VL variants) returning structured decisions and candidate probabilities for agent tool review, context retention and data workflows. Piccolo-27B-VL scores 75.59 on Decision Index Vision Full, reported as first on the leaderboard.
+
+- **[A general-purpose System One decision model for clinical records](https://arxiv.org/abs/2610.27099)**  
+  Andrew Zhang, Trinh T. L. Vuong, Sophia J. Wagner, Dongmin Bang, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.27099)]  
+  Clinical System One (CS1), a 4B decision model trained on 12.4 million questions from 3.6 million patients. On 963,408 held-out patients it outperformed open decision models up to 27B on 13 of 14 tasks, with 6.4-fold faster inference on a matched workload. Paired with an LLM agent, it uses 690-fold fewer LLM tokens in trial screening.
+
+- **[UniJev: Separating Accuracy from Calibration in Trimodal System One Decision Models](https://arxiv.org/abs/2610.25784)**  
+  Jianing Wang, Youwen Jian, Derong Wang, Jinyang Yu, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25784)]  
+  A shared-head framework for text, image and video decisions. SFT improves accuracy across all three modalities while existing RLCD algorithms change accuracy little. Proposes Cora, which aligns binned confidence with empirical accuracy and lowers image and video ECE at 2B and 9B while preserving accuracy.
+
+- **[Narrow Decision Models: A System-1 Architecture for Calibrated, Typed Decisions](https://arxiv.org/abs/2610.25553)**  
+  Carlos André Antunes, Aldry Albuquerque, Gabriel de Melo Schmith, Natã Batista, et al. · *Preprint* · 2026-10-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25553)]  
+  Describes small, organization-specific decision models with a prefix-tree serialization and block attention mask so answers are invariant to option order and independent of other questions. A first instance trained on real legal documents agrees with the production LLM classifier on 91% of held-out documents.
+
+- **[MJev-Spatial: System One Spatial Intelligence via Native Attention Matching](https://arxiv.org/abs/2610.22276)**  
+  Luozheng Qin, Yuhan Zhu, Changhai Zhou, Qian Qiao, et al. · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.22276)] [[Code](https://github.com/Fr0zenCrane/MJev-Spatial)]  
+  Scores each candidate with the backbone's pretrained query and key projections without adding parameters, with coarse-to-fine classification for numeric and point prediction. Built on Qwen3.5-4B, it scores 65.64% overall among eight models, ranks first on seven of twelve benchmarks, and runs 2.5 times faster than the fastest autoregressive baseline.
+
+- **[Intern-Decision: Efficient Multimodal Decision Making with Autoregressive Masked Language Modeling](https://arxiv.org/abs/2610.22131)**  
+  Shanghai AI Lab · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.22131)] [[Code](https://github.com/InternLM/Intern-Decision)]  
+  0.8B, 2B and 4B multimodal decision models using one decision placeholder per field in a JSON skeleton, evaluated in a single causal forward pass. The 4B model averages 90.02% across seven suites vs 88.74% for Jev v1.13.0, with 44.16 ms latency for a 289-token request on an RTX 4090.
+
+- **[Audio System One Model: Typed Probabilistic Perception of Emotion in Speech](https://arxiv.org/abs/2610.22401)**  
+  Jaime Bellver-Soler, Iván Martín-Fernández, Anmol Guragain, Luis Fernando D'Haro · *Preprint* · 2026-10-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.22401)]  
+  ASOM answers choice, score and yes/no questions about speech in one pass using frozen encoders and a 6.2M-parameter reader. On MSP-Podcast it leads the best of 6 zero-shot audio LMs by 0.072 and answers 20 questions in 13.1 ms, 17-41 times faster than the ALMs.
+
+- **[LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951)**  
+  Dingjie Song, Zhiling Yan, Yuxuan Zhang, Lichao Sun · *Preprint* · 2026-10-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.20951)] [[Code](https://github.com/OpenLAIR/lev)]  
+  A decision model that reruns its layers in a loop, reading options after every step. A 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench; per-question depth saves 15% to 24% of computation at under one accuracy point cost.
+
+- **[Jeva: System One Models from First Principles](https://arxiv.org/abs/2610.18773)**  
+  National University of Singapore · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18773)] [[Code](https://github.com/LiQiiiii/Jeva)]  
+  A decision-native architecture that is null-aware, permutation-invariant, option-scalable and cacheable: a shared encoder represents the request and each option independently while a compact stack refines only the request state. Reports no decision flips under tested permutations and scaling to thousands of candidates.
+
+- **[A System One Approach to General Protein Evolution](https://arxiv.org/abs/2611.05396)**  
+  Yibo Wen, Han Liu · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.05396)]  
+  Pev, a mutation policy that encodes a parent sequence once and returns calibrated probabilities for choosing an edit or stopping. In ten-well screens on held-out families it finds 3.3x as many beneficial mutations as random selection and 1.8x as many as zero-shot ESM-2; shared encoding gives over 800x throughput at 1,000 candidates.
+
+- **[Releasing the Inner Jev: A Simple Recipe for Open Decision Models](https://arxiv.org/abs/2610.17205)**  
+  Jonathan Geuter, Andrew Cheng, David Alvarez-Melis · *Preprint* · 2026-10-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.17205)]  
+  Shows open instruction-tuned LMs can act as decision models without training by reading letter logits, and adds LoRA fine-tuning with a decision head. Gemma 4 31B scores 79.6 on the new OpenDecisions set zero-shot (Jev 80.1) and 84.4 after fine-tuning; models, serving code and OpenDecisions released.
+
+- **[FunDM: Cheap & Label-Free Decision Models from Frozen Language Models](https://arxiv.org/abs/2610.17175)**  
+  Ujjawal K. Panchal · *Preprint* · 2026-10-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.17175)] [[Code](https://github.com/Ujjawal-K-Panchal/FunDM)]  
+  A decision head trained label-free via KL divergence to a frozen LM's answer probabilities recovers about 99% of its multiple-choice accuracy using two-thirds of its layers. The +1T variant using 24 of Qwen3-8B's 36 layers reaches 75.0% mean accuracy over eight benchmarks vs 75.7% for the full model.
+
+- **[MetaEncoder: Exploring the Limit of Bi-Encoders for Multimodal System One Decision Making with Natural Language Interface](https://arxiv.org/abs/2610.11316)**  
+  Meta AI · *Preprint* · 2026-10-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.11316)] [[Code](https://github.com/facebook/meta-encoder-eval)] [[Model](https://huggingface.co/facebook/meta-encoder)]  
+  Compares bi-encoders, cross-encoders and constrained decoders adapted from a pre-trained decoder. Cross-encoders are most accurate; bi-encoders keep near-constant latency as candidate pools grow. MetaEncoder, a 30B decoder fine-tuned by contrastive learning, outperforms multimodal embedding baselines on decision tasks and MMEB-v3 retrieval.
+
+- **[SanSi: A Looped Typed Decision Model for System 1.5 Thinking](https://arxiv.org/abs/2610.07730)**  
+  Shuyu Gan, Young-Jun Lee, Dongyeop Kang · *Preprint* · 2026-10-06 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.07730)] [[Code](https://github.com/minnesotanlp/Sansi)] [[Project](https://minnesotanlp.github.io/Sansi/)]  
+  Turns a pre-trained looped LM into a typed decision model, reading option probabilities after every loop. On 10,027 test decisions from 59 sources it reaches 72.0% accuracy, 13.5 points above a non-looped model of the same shape. As an RL judge without gold answers, it raises correct answers from 37% to 52%.
+
+- **[LLM-as-Jev: LLMs Are Already Jev-Style Decision Models -- When and How to Fine-Tune Them](https://arxiv.org/abs/2610.02076)**  
+  Yinheng Li, Justin Wagle · *Preprint* · 2026-10-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.02076)]  
+  A training-free inference recipe and a fine-tuning objective with KL-divergence anchors, tested on Qwen3.5-4B and Qwen3-0.6B. Frozen models match or exceed existing training-free readouts, scale to arbitrary option counts, handle multimodal decisions, and can use budgeted thinking mode for harder tasks.
+
+- **[strands-labs/strands-decider](https://github.com/strands-labs/strands-decider)**  
+  strands-labs · *GitHub* · 2026-09-29 · `💻 code / results`  
+  [[Code](https://github.com/strands-labs/strands-decider)] ![GitHub stars](https://img.shields.io/github/stars/strands-labs/strands-decider?style=social)  
+  A small decision model for agentic workflows that picks among options or rates on a scale with a calibrated confidence per decision. Ships a CLI and server; reports answers at confidence ≥0.9 are right about 95% of the time on unseen short classification tasks.
+
+- **[lawrence3699/jev-style](https://github.com/lawrence3699/jev-style)**  
+  lawrence3699 · *GitHub* · 2026-09-25 · `💻 code / results`  
+  [[Code](https://github.com/lawrence3699/jev-style)] ![GitHub stars](https://img.shields.io/github/stars/lawrence3699/jev-style?style=social)  
+  A family of small decision models (0.8B and 2B, fine-tuned from Qwen3.5) plus a toolkit: text/JSON and image input with typed questions, a calibrated probability per option in one forward pass, a local systemone-compatible server, MCP tools and a Claude Code guard.
+
+- **[Contrastive-LM/CLM](https://github.com/Contrastive-LM/CLM)**  
+  Contrastive-LM · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/Contrastive-LM/CLM)] ![GitHub stars](https://img.shields.io/github/stars/Contrastive-LM/CLM?style=social)  
+  Contrastive Language Models, a System One model class trained with a contrastive objective connecting states and actions. CLM-8B is pre-trained on 60M Nemotron Q&A pairs, mid-trained on 30M hard negatives and post-trained on 1M agentic trajectories, served behind a TypeSafe-compatible API with cached embeddings.
+
+- **[Mushroom-Systems/lichen-v1](https://github.com/Mushroom-Systems/lichen-v1)**  
+  Mushroom-Systems · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/Mushroom-Systems/lichen-v1)] ![GitHub stars](https://img.shields.io/github/stars/Mushroom-Systems/lichen-v1?style=social)  
+  A drop-in, API-compatible local replacement for Jev serving /v1/systemone with open-weight models; supports image state. With gemma-4-26B-A4B it answers 204 to 207 of 231 JevBench public decisions vs 200 for Jev 1.13, with 56 ms median per decision on vLLM.
+
+- **[adventists-ai/duplexjev](https://github.com/adventists-ai/duplexjev)**  
+  adventists-ai · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/adventists-ai/duplexjev)] ![GitHub stars](https://img.shields.io/github/stars/adventists-ai/duplexjev?style=social)  
+  DuplexJev-32B and 4B, speech System One models that take raw audio and return typed decisions (turn end, interruption, emotion) in one forward pass via a single-token readout from a frozen speech LLM, served with vLLM. Reports 10 decisions in 92 ms and Pipecat and LiveKit plugins.
+
+- **[Shanghua-Gao/RSI-Jev](https://github.com/Shanghua-Gao/RSI-Jev)**  
+  Shanghua-Gao · *GitHub* · 2026-09-22 · `💻 code / results`  
+  [[Code](https://github.com/Shanghua-Gao/RSI-Jev)] ![GitHub stars](https://img.shields.io/github/stars/Shanghua-Gao/RSI-Jev?style=social)  
+  A recursively self-improving agent loop that builds Jev-style decision models: agents propose hypotheses, register predictions, run experiments and retire their own champions. Publishes 9 releases and 801 experiments; v7.0-VL 4B scores 60.63 on the public Decision Index 0.3, with effort levels selecting layer depth.
+
+- **[alanhuangyoo/OpenJev](https://zenodo.org/records/22941164)**  
+  alanhuangyoo · *GitHub* · 2026-09-22 · `💻 code / results`  
+  [[Paper](https://zenodo.org/records/22941164)] [[Code](https://github.com/alanhuangyoo/OpenJev)] [[Model](https://huggingface.co/collections/alanhuangya/openjev-6ab4eb5d872c9ae9fd68faa6)] ![GitHub stars](https://img.shields.io/github/stars/alanhuangyoo/OpenJev?style=social)  
+  Open-source local System-One decision models (1.7B, 4B, 8B) answering the /v1/systemone request shape for general decisions and browser-agent steps. Reports 79% on browser steps on unseen websites and 39–41 of 153 live tasks completed for OpenJev-4B v0.2.
+
+- **[PsiACE/dohnuts](https://github.com/PsiACE/dohnuts)**  
+  PsiACE · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/PsiACE/dohnuts)] [[Model](https://huggingface.co/PsiACE/Dohnuts-0.1.0-0.8B)] ![GitHub stars](https://img.shields.io/github/stars/PsiACE/dohnuts?style=social)  
+  Small multimodal models for direct decisions: choose, judge or score over text, documents or images in one forward pass with multiple questions sharing the input. Includes training, inference, evaluation and agent integration; the 0.8B model runs on a consumer GPU.
+
+- **[malevrigns/agent-jev](https://github.com/malevrigns/agent-jev)**  
+  malevrigns · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/malevrigns/agent-jev)] [[Project](https://malevrigns.github.io/agent-jev/)] [[Model](https://huggingface.co/aimeigaoshou/agent-jev)] ![GitHub stars](https://img.shields.io/github/stars/malevrigns/agent-jev?style=social)  
+  AgentJev-0.6B, a Qwen3-0.6B-based decision model that takes unstructured state (diffs, traces, logs) and structured questions and returns calibrated distributions in one forward pass with zero decoded tokens. Reports 79.25% top-1 on 2,000 typed decisions.
+
+- **[S1LV3RJ1NX/openjev](https://github.com/S1LV3RJ1NX/openjev)**  
+  S1LV3RJ1NX · *GitHub* · 2026-09-20 · `💻 code / results`  
+  [[Code](https://github.com/S1LV3RJ1NX/openjev)] [[Model](https://huggingface.co/s1lv3rj1nx/openjev-general-lora)] ![GitHub stars](https://img.shields.io/github/stars/S1LV3RJ1NX/openjev?style=social)  
+  Open System One models answering typed questions (choice, rubric score, yes/no probability) in one forward pass, trainable on your own data. Default is a rank-16 LoRA on Qwen3-1.7B, which won an architecture ablation against a ModernBERT encoder on all seven held-out benchmarks.
+
+</details>
+
+<a id="hybrid-fastslow-decision-making"></a>
+
+<details>
+<summary><b>Hybrid Fast/Slow Decision Making (11)</b></summary>
+
+- **[The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961)**  
+  Zhengxu Yu, Ke Xu, Meng Fang, Haitham Ammar, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.16961)] [[Code](https://github.com/zhengxuyu/HDM-code)]  
+  A hybrid decision model where one frozen backbone serves a zero-token fast mode and full autoregressive reasoning, chosen by a self-routing block estimating the value of thinking. On JevBench HDM-4B scores 0.857 vs Jev's 0.851 at median 0.179 s vs 0.652 s; on MiniWoB HDM-27B cuts token cost by 80.1%.
+
+- **[LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](https://arxiv.org/abs/2611.11234)**  
+  Yu Liu, Xingbang Du · *Preprint* · 2026-11-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.11234)]  
+  A 35B MoE System-1 model makes each decision in one forward pass with confidence read from option probabilities; a 27B model writes replies when unsure. On 500 simulated episodes (1,512 decisions) 38.0% are settled automatically at median 2.67 s, with accuracy equal to a rule baseline (0.894).
+
+- **[CovNav: Conformal Prediction-Guided Adaptive Inference for Object Goal Navigation](https://arxiv.org/abs/2610.27677)**  
+  Pengying Wu, Zhejia Wen, Kang Ding, Kangjie Zhou, et al. · *Preprint* · 2026-10-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.27677)]  
+  Casts spatial queries as structured binary decisions answered by a fast-mode local LLM; conformal prediction converts token probabilities into prediction sets and only ambiguous queries escalate to slow reasoning. Improves success rate by 0.8 and 1.7 points on HM3D v1 and v2 while invoking slow reasoning for 12.4% of queries.
+
+- **[SOMA: Continuous Monitoring and Intervention for System Two Reasoning with System One Models](https://arxiv.org/abs/2610.26793)**  
+  Ruizhi Qian, Lei Shi, Tianyu Hu, Bo Yan, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.26793)]  
+  A training-free framework where an S1 model monitors a reasoning model and intervenes through scenario, awareness and control layers. It cuts reasoning tokens by up to 36% while improving average accuracy on overthinking, and raises abstention on unanswerable questions from 70.5% to 87.2%.
+
+- **[Truncated Reasoning Under a Budget: Evaluating System-1 Models as Decision-Makers](https://arxiv.org/abs/2610.25768)**  
+  Zhongyin Wang, Zhaoqian Xue, Junting Mu, Haozheng Liu, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25768)]  
+  Evaluates Jev as a reader of truncated reasoning across seven LLM reasoners and five benchmarks. At a 1,500-token budget Jev improves accuracy by 4.1 points overall and 8.6 on truncated questions; a trained policy saves 71.3% of estimated full-run cost with a 0.58 point accuracy loss.
+
+- **[System X: An LLM Decision Model That Replies from Its Own KV Cache](https://arxiv.org/abs/2610.25456)**  
+  Syed Usama Khalid Bukhari, Syed Safwan Khalid, Muhammad Aamir · *Preprint* · 2026-10-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25456)]  
+  Adds a text-reply option to the LLM-as-Jev readout; when it wins or confidence is low, the model continues from the decision's KV cache. On Qwen3-0.6B, ECE falls from 0.292 to 0.169 and cache reuse saves 15-37% latency; the v4 1.7B model raises JevBench accuracy from 55.0% to 61.0%.
+
+- **[CT0: Cybersecurity Transformer](https://arxiv.org/abs/2610.16550)**  
+  Alias Robotics · *Preprint* · 2026-10-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.16550)]  
+  A ~4B-parameter model serving two modes from one set of weights: System 1 answers typed security decisions in one forward pass, System 2 is a tool-using agent, and a confidence gate spends generation where the fast path is unsure. It flags jailbreak requests at AUROC 0.966 in 8 ms and solves 21.1% of cybench-subtask vs 7.6% for its base.
+
+- **[aiappsgbb/think-slow-act-fast](https://github.com/aiappsgbb/think-slow-act-fast)**  
+  aiappsgbb · *GitHub* · 2026-10-08 · `💻 code / results`  
+  [[Code](https://github.com/aiappsgbb/think-slow-act-fast)] ![GitHub stars](https://img.shields.io/github/stars/aiappsgbb/think-slow-act-fast?style=social)  
+  A pattern and skill for real-time multi-agent AI: an LLM plans slowly, a fast decision model (Microsoft-Decision-1 on Foundry) makes in-the-moment choices from options code has checked, and code owns facts and rules. Includes a warehouse starter and an early-handoff voice example.
+
+- **[System Switch: When Should a Fast Decision Model Stop and Think?](https://arxiv.org/abs/2610.09683)**  
+  Gian Luca Bailo · *Preprint* · 2026-10-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.09683)] [[Code](https://github.com/dexmac221/system-switch)]  
+  Studies a fast decision-model actor handing control to a reasoning VLM when a gate opens, in closed-loop Doom. Offline, deferring the least confident 30% of decisions gains over random deferral in proportion to the actor's AUROC (rank correlation 0.87); in closed loop (33 games) no variant reaches the exit.
+
+- **[firelex/jeff-code](https://github.com/firelex/jeff-code)**  
+  firelex · *GitHub* · 2026-10-01 · `💻 code / results`  
+  [[Code](https://github.com/firelex/jeff-code)] ![GitHub stars](https://img.shields.io/github/stars/firelex/jeff-code?style=social)  
+  A fork of Pi where Jeff, a 0.8B decision model, takes routine steps itself and decides whether Qwen 3.8-27B needs full thinking on each turn. In paired runs pass rate is 62.4% vs 62.8%, with time per task 0.68x on average.
+
+- **[Mnemon: Raw Records, Fast Judgments, Slow Thoughts](https://arxiv.org/abs/2609.36059)**  
+  Guangren Wang · *Preprint* · 2026-09-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.36059)] [[Code](https://github.com/Grivn/mnemon-memory-agent)]  
+  A memory agent where an LLM plans searches over raw dated records and Jev judges what they return, with rules turning judgments into a small View. With gpt-4.1-mini answering, it scores 91.7% on LoCoMo and 83.8% on LongMemEval-S from under 4k context tokens per question.
+
+</details>
+
+## 🤖 Roles in Agents
+
+*Actor, judge and teacher uses.*
+
+<a id="actor"></a>
+
+<details>
+<summary><b>Actor (21)</b></summary>
+
+- **[Track or Follow? A Jev-Compatible Multi-Agent Trading System When Web News Lags the Market](https://arxiv.org/abs/2611.10414)**  
+  Yebo Feng, Guangyan Gan, Liangrui Pan, Ruichao Liang, et al. · *Preprint* · 2026-11-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.10414)]  
+  Builds a multi-agent trading system whose agents answer typed questions through a Jev interface, with code bounding text influence. Item judgments track announcement-window abnormal returns (weekly Spearman 0.119), but 72% of earnings items appear after the filing and the association falls to 0.023 from first trade after publication.
+
+- **[AffordJEV: Affordance Grounding by Confirming Candidate Regions](https://arxiv.org/abs/2611.07896)**  
+  Peking University · *Preprint* · 2026-11-05 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.07896)]  
+  Frozen segmenters propose candidate regions and a System One model decides which perform the requested operation from a single forward pass, level by level from object to sub-part. Trained only on InstructPart, it outperforms chain-of-thought methods in domain and in zero-shot transfer to UMD and IIT-AFF.
+
+- **[Jev with Foresight: Safe Language-Guided Autonomous Driving via a Language World Model](https://arxiv.org/abs/2611.05448)**  
+  Purdue University · *Preprint* · 2026-11-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.05448)]  
+  Jev-AD pairs Jev with a language world model that predicts nearby vehicle motion for each candidate action. In simulated highway merging (500 episodes), foresight lowers the collision rate from 26.0% to 2.4% at 0.25 s per decision; on 500 replayed NGSIM episodes from 48.2% to 2.8%.
+
+- **[Operon-S1: a fast decision controller for long-horizon biomedical agents](https://arxiv.org/abs/2610.41350)**  
+  Genoria AI · *Preprint* · 2026-10-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.41350)]  
+  A decision harness poses an agent's recurring judgements as closed questions at 13 decision points. Across seven life-science benchmarks a local decision model took over these judgements in 0.6 s median on CPU, with no measurable change in agent score on five of six benchmarks.
+
+- **[Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support](https://arxiv.org/abs/2610.40327)**  
+  Xuewen Zhou, Zhen Chen · *Preprint* · 2026-10-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.40327)]  
+  GDGraph compiles guidelines into an executable decision graph; at inference a System One model answers localized clinical questions while deterministic traversal resolves Boolean logic. Across 347 cases it improves System One accuracy from 57.3% to 90.8%, versus 80.1% for retrieval-augmented GPT-4o.
+
+- **[EditJev: System One Routing for Image Editing Models](https://arxiv.org/abs/2610.32635)**  
+  Peking University · *Preprint* · 2026-10-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.32635)]  
+  A routing model with a lightweight preference head that predicts preference scores over candidate image editors in a single forward pass. On ImgEdit and GEdit-En it improves aggregate quality over the strongest fixed editor (4.540 to 4.592 and 8.194 to 8.255) while reducing estimated latency by 60.8% and 31.7%.
+
+- **[Decision4Rec: A Jev-Inspired Framework of Decision Models on Knowledge and Active Graphs for Multi-Agent Recommender Systems](https://arxiv.org/abs/2610.26035)**  
+  Marco Polignano, Het Darshan Mehta, Pasquale Lops, Ernesto William De Luca, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.26035)] [[Code](https://github.com/marcopoli/decision4rec)]  
+  An open framework where a knowledge graph writes logs as short statements, an agent pool proposes candidates, and a decision model reads them via typed questions. With a trained 4B decision model it is 25 to 36% above the best trained baseline in NDCG@10 on three sparse Amazon catalogues.
+
+- **[Good Judgment, Bad Advice: Decision-Model Controllers Raise Agent Cost Without Improving Success](https://arxiv.org/abs/2610.24649)**  
+  Naman Vats · *Preprint* · 2026-10-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.24649)] [[Code](https://github.com/namanvats/decision-model-controllers)]  
+  Pre-specified Terminal-Bench 2.1 study consulting Jev 1.13 at deterministic decision points. On 21 held-out tasks (315 trials) Jev raised cost per attempt by 19% (ratio 1.19, CI 1.02-1.36) at an identical pass rate (73.0%); it ranked finish requests better offline (AUROC 0.78) but was poorly calibrated.
+
+- **[Jarvis: Coordination Deserves a Brain of Its Own in Agentic Interactive Models](https://arxiv.org/abs/2610.23804)**  
+  Yuxiang Wang, Shengbo Cai, Zhixian Zhao, Yingda Shen, et al. · *Preprint* · 2026-10-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.23804)]  
+  A coordination harness where the typed decision model JEV reads each turn against live tasks and picks operations, with code checking every choice against current state. Replacing Qwen Audio Agent raises tau-Voice task success from 29 to 192 of 278 tasks; Jarvis-Audio reaches 69% Pass1 on Full-Duplex-Bench v3.
+
+- **[JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs](https://arxiv.org/abs/2610.21412)**  
+  Kunlun Zhu, Tao Feng, Xu Han, Heng Wang, et al. · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.21412)] [[Code](https://github.com/JevAgentHarness/JevAgentHarness)]  
+  Builds AgentDecisionBench and a harness that fits a confidence threshold per choice on agent trajectories. The decision model most accurate on isolated questions solved only 69.5% of agent tasks; AgentDecision-4B solved 91.5% vs 82.0% with Jev on unlike tasks and made agents 81.1-89.0% cheaper on matching tasks.
+
+- **[Jev-LiteMAS: Separating Decisions from Generation in Multi-Agent Workflows](https://arxiv.org/abs/2610.21411)**  
+  Kaixiang Wang, Zhaijiacheng Zhou, Jiong Lou, Jie Li · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.21411)]  
+  Profiling three MAS frameworks finds routing and review account for 31.7-43.5% of generative-LLM tokens. Jev-LiteMAS uses Jev to select experts and screen artifacts, with LLM re-review only for flagged ones. Across four benchmarks and two backbones it cuts generative tokens 12.7-54.6% with accuracy within 1.34 points.
+
+- **[Reading Right, Acting Wrong: Diagnosing Decision Failures of System One Models in Agent Loops](https://arxiv.org/abs/2610.18579)**  
+  Yubo Li, Ramayya Krishnan, Rema Padman · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18579)]  
+  Pairs next-action questions with factual probes on a frozen benchmark of agent states. Across seventeen fast systems and a reasoning model, most wrong actions follow correct reading, and the more accurate a system, the more of its errors take this form.
+
+- **[When Faster Decisions Do Not Make Better Agents: An Empirical Study of Jev in Agent Workflows](https://arxiv.org/abs/2610.13092)**  
+  Nanjing University · *Preprint* · 2026-10-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.13092)]  
+  Evaluates Jev integration across five agents on ALFWorld and AndroidWorld over 4,500 task executions. Jev substantially reduces decision cost and latency, task success stays close to baseline on ALFWorld and declines more in two mobile agents; cost per successful outcome rises in one agent.
+
+- **[JevVibe: Efficient Classification-Guided Secure Code Generation](https://arxiv.org/abs/2609.34963)**  
+  Technical University of Darmstadt · *Preprint* · 2026-09-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.34963)]  
+  Compares Jev with six open-weight models and GPT-5.6-Sol on 50-way CWE classification over 1,916 CyberSecEval examples; Jev has 6.27x lower median API latency and 55.9x lower estimated cost than GPT-5.6-Sol. A Jev-guided repair agent raises the security pass rate from 63.5% to 70.7%.
+
+- **[Jev-Mobile: Jev as an Executor for Mobile GUI Agents](https://arxiv.org/abs/2609.30186)**  
+  Linghua Zhang · *Preprint* · 2026-09-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.30186)]  
+  Low-frequency VLM planning with Jev repeatedly selecting actions from the accessibility tree. On AndroidWorld it achieves 79% task success vs 78% for SeeAct-V and 84% for a step-wise VLM baseline, with 32.7% lower mean execution time and 73.4% lower API cost than step-wise VLM.
+
+- **[bodepudimuneendra-netizen/ConsciousDB](https://github.com/bodepudimuneendra-netizen/ConsciousDB)**  
+  bodepudimuneendra-netizen · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/bodepudimuneendra-netizen/ConsciousDB)] ![GitHub stars](https://img.shields.io/github/stars/bodepudimuneendra-netizen/ConsciousDB?style=social)  
+  A graph-database-agnostic Agentic GraphRAG framework where swappable System One models (local Laya or cloud Jev) make ingestion, routing, traversal and post-retrieval decisions using Score, Noul and Choice primitives, across Neo4j, Memgraph, Apache AGE and Kùzu.
+
+- **[ThinkFlowLab/system1-agents](https://github.com/ThinkFlowLab/system1-agents)**  
+  ThinkFlowLab · *GitHub* · 2026-09-22 · `💻 code / results`  
+  [[Code](https://github.com/ThinkFlowLab/system1-agents)] ![GitHub stars](https://img.shields.io/github/stars/ThinkFlowLab/system1-agents?style=social)  
+  Runs prebuilt agents for browser use, computer use, robotics and games on System 1 decision models (Jev, Laya, Cua-S1 Nano). Reports up to 6x faster and 25x cheaper than a chat model at the same score, with side-by-side replays.
+
+- **[ChenneyZhuang/laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)**  
+  ChenneyZhuang · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/ChenneyZhuang/laya-browser-agent)] [[Model](https://huggingface.co/ichenney/laya-browser-v32b)] ![GitHub stars](https://img.shields.io/github/stars/ChenneyZhuang/laya-browser-agent?style=social)  
+  Runs Laya-family decision models locally as constrained decision support for browser agents via MLX or PyTorch, or any Jev-shaped HTTP endpoint. Gives the model a numbered table of controls and constrains the operation and element it may propose.
+
+- **[HarnessRouter/SystemOneHarness](https://github.com/HarnessRouter/SystemOneHarness)**  
+  HarnessRouter · *GitHub* · 2026-09-19 · `💻 code / results`  
+  [[Code](https://github.com/HarnessRouter/SystemOneHarness)] ![GitHub stars](https://img.shields.io/github/stars/HarnessRouter/SystemOneHarness?style=social)  
+  A harness that observes an environment, compiles its finite action space into typed questions, gates each decision by confidence, executes the chosen action and records the trace, with one model call per step. First supported model is Jev.
+
+- **[jexp/neo4jev](https://github.com/jexp/neo4jev)**  
+  jexp · *GitHub* · 2026-09-16 · `💻 code / results`  
+  [[Code](https://github.com/jexp/neo4jev)] ![GitHub stars](https://img.shields.io/github/stars/jexp/neo4jev?style=social)  
+  A demo navigating a Neo4j graph one hop at a time with TypeSafe's system_one API: outgoing relationships are Choice options, a Noul goal-reached question rides in the same call, and beam search over probabilities finds paths, shown in an interactive visualization.
+
+- **[Reisenbug/TerraBlind](https://github.com/Reisenbug/TerraBlind)**  
+  Reisenbug · *GitHub* · 2026-04-08 · `💻 code / results`  
+  [[Code](https://github.com/Reisenbug/TerraBlind)] ![GitHub stars](https://img.shields.io/github/stars/Reisenbug/TerraBlind?style=social)  
+  A real-time Terraria agent framework where an LLM plans and writes executable behavior scripts, Jev makes fast typed decisions such as boss-fight movement and weapon choice, and a game runtime handles perception, pathfinding and frame-level control.
+
+</details>
+
+<a id="judge--verifier"></a>
+
+<details>
+<summary><b>Judge / Verifier (19)</b></summary>
+
+- **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)**  
+  Xi'an Jiaotong-Liverpool University; Duke Kunshan University · *Preprint* · 2026-11-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.14115)] [[Code](https://github.com/zhuqinfeng1999/LEASH)]  
+  Introduces RoboRisk, a safety benchmark of 92 simulated and 13 physical-robot tasks, and LEASH, which uses a decision model (Jev or OpenAI's Decisions API) for task, action and commit gates. LEASH reduces harm across all six foundation models while largely preserving task completion.
+
+- **[Decision Models as Policy Gates for Coding Agents: Explicit Policy Boundaries Improve Detection and Reduce False Alarms](https://arxiv.org/abs/2611.02155)**  
+  Agent Approve · *Preprint* · 2026-11-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.02155)] [[Code](https://github.com/agentapprove/decision-policy-rules)]  
+  Evaluates 22 hosted decision models and two prompted general models as classifiers for a 28-rule policy engine on 2,643 tool calls. Explicit boundaries as examples raised recall by 5.5-26.1 points on all 23 available models; Jev 1.14's recall rose from 89.3% to 98.2% with unnecessary interruptions falling from 30.6% to 4.8%.
+
+- **[To Jev or Not to Jev: When Can System-1 Decision Models Replace LLM Judges?](https://arxiv.org/abs/2611.00505)**  
+  Shreyas Subramanian · *Preprint* · 2026-10-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.00505)]  
+  Evaluates 14 System-1 decision models against four generative judges on eleven judge benchmarks. Five are statistically indistinguishable from GPT-5.6 without reasoning on pairwise and best-of-4 benchmarks; with a reference answer, eleven reach 90.3-93.4% on JudgeBench.
+
+- **[Think Before You Act: Decision Gate for LLM Agents](https://arxiv.org/abs/2610.38620)**  
+  IBM SIL · *Preprint* · 2026-10-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.38620)]  
+  JevAct intercepts selected agent actions before execution, compiling domain policies into executable state checks and structured questions evaluated by a prefill-only decision model. Evaluated on eleven LLM agents on τ²-bench Airline and Telecom and BFCL, with consistent gains on Telecom and BFCL and mixed results on Airline.
+
+- **[Predict the Reward, Not the World: World Reward Models for ML Agents](https://arxiv.org/abs/2610.38439)**  
+  Yuxiao Lee, Zherui Yang, Fan Liu, Hao Liu · *Preprint* · 2026-10-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.38439)]  
+  ForeCritic adapts a 9B typed decision model to 5k executed program pairs to choose which candidate will perform better. On 12,438 held-out pairs from 26 tasks it picks the better program 79.4% of the time vs 53-62% for general LLM judges; inside three agents it cuts mean task time 4.4-7.5x.
+
+- **[tractian/talos](https://github.com/tractian/talos)**  
+  tractian · *GitHub* · 2026-10-22 · `💻 code / results`  
+  [[Code](https://github.com/tractian/talos)] ![GitHub stars](https://img.shields.io/github/stars/tractian/talos?style=social)  
+  An open System One model in a single gate for Modbus and OPC UA requests from agents and humans, deciding allow, cache, defer or deny in about 5 ms on a laptop CPU. On an unseen plant type and three unseen agent types it catches 98% of bad requests with 0.6% good requests blocked.
+
+- **[StopLoss: Teaching Agents to Predict Failure and Stop Early](https://arxiv.org/abs/2610.25525)**  
+  Jiarong Liang, Xueguang Ma, Dongfu Jiang, Yuxuan Zhang, et al. · *Preprint* · 2026-10-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25525)] [[Code](https://github.com/TIGER-AI-Lab/StopLoss)]  
+  A small fine-tuned language-model monitor scores recent tool steps in a single forward pass and a calibrated threshold triggers aborting likely-failing coding runs. Lowers cost per retained solve by 4.5% on SWE-bench Verified while preserving 99% of successful runs, and by up to 31% on a Pro subset.
+
+- **[Jev-as-a-Judge for Brazilian Portuguese Information Retrieval: Relevance Assessment and Reranking](https://arxiv.org/abs/2610.23346)**  
+  Leandro Carísio Fernandes, Jayr Pereira · *Preprint* · 2026-10-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.23346)]  
+  Uses Jev to produce relevance judgments for four Brazilian Portuguese IR collections: exact agreement 52.9% to 64.9%, with Kendall's tau 0.90 to 0.93 on retrieval system rankings for two collections. As a reranker over BM25, it raises nDCG@10 from 0.3329 to 0.6331 on Quati.
+
+- **[Prune the Summary, Not the History: Source-Judged Compaction for Long-Horizon Agents](https://arxiv.org/abs/2610.20927)**  
+  Guanghui Min, Chen Chen · *Preprint* · 2026-10-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.20927)] [[Code](https://github.com/GuanghuiMin/sjc)]  
+  A training-free step scoring each summary entry with Jev for whether it has a source in environment outputs, removing unsupported entries. On AppWorld and OfficeBench with two agent models it improves cross-run reliability over the compressor by 2.1%-8.9% without raising token usage.
+
+- **[Judges Follow the Reference: The Derivation Gap in Verifying Tool-Call Arguments](https://arxiv.org/abs/2610.18497)**  
+  Linhai Ma, Yan Wang, Lingfei Qian, Yupeng Cao, et al. · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18497)] [[Code](https://github.com/SarielMa/DeRef_release)]  
+  Finds seven tool-call judges, including System One models CLM and Jev, accept correct values less often when their input holds no reference for them. Introduces DeRef, a separate model that writes a reference from the full history; it improves argument AUROC for all judges across three benchmarks.
+
+- **[SkillScreen: High-Recall Screening of Malicious Agent Skills with Decision Models](https://arxiv.org/abs/2610.17727)**  
+  Jerrold Huang, Junwei Quan, Saiyue Lyu, Zihan Guo, et al. · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.17727)] [[Code](https://github.com/JerroldH/SkillScreen)]  
+  A compact decision model scoring skill maliciousness from SKILL.md in one forward pass. On MaliciousSkillBench it flags 20-25% of benign skills at 99% recall on unseen attack families, fewer than the word-level classifier and prompted LLM judges tested.
+
+- **[Suggested Is Not Superseded: A Pre-Registered Evaluation of a System-One Model as a Memory-Retirement Gate](https://arxiv.org/abs/2610.15710)**  
+  Xupeng Chen, Chenqian Le · *Preprint* · 2026-10-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.15710)]  
+  Evaluates Jev as a gate for retiring stored memory claims on 500 labelled pairs. Jev never retired a claim on 141 same-conversation non-changes, but the binary gate retires 39.2% of claims whose change is only suggested; a three-way decision cuts this to 15.5% at a 15.3-point detection cost.
+
+- **[madxmike/gallant](https://github.com/madxmike/gallant)**  
+  madxmike · *GitHub* · 2026-10-09 · `💻 code / results`  
+  [[Code](https://github.com/madxmike/gallant)] ![GitHub stars](https://img.shields.io/github/stars/madxmike/gallant?style=social)  
+  A customizable Go CLI linter that uses decision models (Jev, Clef and other System One models) to apply fuzzy rules to code, documents and other text files, with provider and rule configuration.
+
+- **[everafterlabs/jes](https://github.com/everafterlabs/jes)**  
+  everafterlabs · *GitHub* · 2026-09-29 · `💻 code / results`  
+  [[Code](https://github.com/everafterlabs/jes)] ![GitHub stars](https://img.shields.io/github/stars/everafterlabs/jes?style=social)  
+  Open-source guardrails that check prompts, retrieved content, skills, tool calls and responses for prompt injection, jailbreaks and secret/PII leaks, with every judgment made by a System One decision model (Jev or Laya) and secrets redacted locally before any model sees the text.
+
+- **[JEV as a Judge for Agent Trace Security: An Empirical Comparison with Generative LLM Judges](https://arxiv.org/abs/2609.34862)**  
+  Zhiqiang Wang, Yichao Gao · *Preprint* · 2026-09-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.34862)]  
+  Compares JEV with four generative judges on 5,219 trajectories across four benchmarks. JEV attains a benchmark-averaged positive-class F1 of 77.8 vs 74.1 for the strongest generative configuration, with median successful-call latency of 0.99 s and about $0.000195 per valid judgment.
+
+- **[Calibrated Decision Models for Autonomous Penetration-Testing Harnesses: JEV and Laya as System One Decision Layers for LLM-Driven Pentest Agents](https://arxiv.org/abs/2609.28940)**  
+  Joas Antonio dos Santos Barbosa · *Preprint* · 2026-09-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.28940)]  
+  Defines four decision points (finding adjudication, severity recalibration, agent pruning, confirmation loops) and presents an exploratory NeuroSploit case study against a web target with 13 vulnerabilities. Differences in severity distribution and runtime motivate the architecture but do not establish statistical significance.
+
+- **[TrustifAI/typed_evals](https://github.com/TrustifAI/typed_evals)**  
+  TrustifAI · *GitHub* · 2026-09-20 · `💻 code / results`  
+  [[Code](https://github.com/TrustifAI/typed_evals)] ![GitHub stars](https://img.shields.io/github/stars/TrustifAI/typed_evals?style=social)  
+  A Python toolkit for checking LLM answers, RAG responses and agent runs with typed decision-model judges (Jev default), returning scores and pass/fail per metric, with tool-call guards before execution and human-label calibration.
+
+- **[thruwire/foreman](https://github.com/thruwire/foreman)**  
+  thruwire · *GitHub* · 2026-09-17 · `💻 code / results`  
+  [[Code](https://github.com/thruwire/foreman)] ![GitHub stars](https://img.shields.io/github/stars/thruwire/foreman?style=social)  
+  A semantic supervisor that places a fast decision model (Jev or OpenAI's Decisions API) above slower coding agents such as Codex, OpenCode, Hermes and Deep Agents, assessing completion, requirements, test sufficiency and the need for verification or human input, then deciding continue, steer, stop, retry or finish.
+
+- **[GhalebDweikat/winnow](https://github.com/GhalebDweikat/winnow)**  
+  GhalebDweikat · *GitHub* · 2026-09-16 · `💻 code / results`  
+  [[Code](https://github.com/GhalebDweikat/winnow)] ![GitHub stars](https://img.shields.io/github/stars/GhalebDweikat/winnow?style=social)  
+  A context sieve for Claude Code: each large tool result is split into blocks and a System One model (Jev by default) answers a yes/no relevance question per block. Blocks judged confidently unneeded are replaced by a stub with a summary and a recall key.
+
+</details>
+
+<a id="teacher-for-rl"></a>
+
+<details>
+<summary><b>Teacher for RL (1)</b></summary>
+
+- **[Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167)**  
+  Zhejiang University; Baidu · *Preprint* · 2026-11-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.17167)] [[Code](https://github.com/ZJU-REAL/decision-agents)]  
+  Compares three decision models and three LLMs as actors and judges on ALFWorld, and uses JEV as an RL teacher. As a teacher, JEV raises a Qwen2.5-1.5B policy over GRPO from 72.8% to 82.9% success on ALFWorld and from 56.8% to 71.4% on WebShop.
+
+</details>
+
+## ⚙️ Inference Systems
+
+*Engines optimized for categorical decision workloads.*
+
+<a id="state-forking--prefix-reuse"></a>
+
+<details>
+<summary><b>State Forking & Prefix Reuse (6)</b></summary>
+
+- **[Flide: Accelerating Decision Inference with Exact State Forking](https://arxiv.org/abs/2610.42148)**  
+  Bobo Li, Jiajia Song, Hao Fei, Wynne Hsu, et al. · *Preprint* · 2026-10-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.42148)] [[Code](https://github.com/OmniJev/Flide)] [[Project](https://flide.org)]  
+  An inference engine that decouples a decision request's logical tree from its physical execution in one flattened token stream, using ForkAttention across attention and Gated DeltaNet layers. Answers queries up to 9.5 times faster than vLLM and SGLang while staying closest to a float32 reference in total variation distance.
+
+- **[PathoJev: Efficient Pathology Decisions from Shared Visual Context](https://arxiv.org/abs/2610.40752)**  
+  Chengyang Zhang, Wenchuan Zhang, Bo Li, Xinyu Liu, et al. · *Preprint* · 2026-10-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.40752)]  
+  Encodes each slide once and evaluates independent question suffixes in batches over the shared visual context, reusing recurrent states. The 9B and 27B models reach mean accuracies of 77.2% and 78.1% on three whole-slide benchmarks; shared context speeds eight-question workloads by 6.9x and 5.9x.
+
+- **[DFIP: Decision-Focused Inference Path for System One Models](https://arxiv.org/abs/2610.36804)**  
+  Superagent Technologies Inc. · *Preprint* · 2026-10-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.36804)] [[Code](https://github.com/superagent-ai/dfip)]  
+  An empirical study of selective CUDA graph replay, candidate-token projection and length-aware batching in PPLX-Decider, Liquid d1-3B, Clef-Flash and GLiNER2.5-Decide. Short Boolean resident speedups over strengthened native are 2.47x for Decider and 1.45x for Clef; gains reverse under diverse arrivals.
+
+- **[Seeing the Options: What Should a Visual Candidate See?](https://arxiv.org/abs/2610.33702)**  
+  Fengxin Li · *Preprint* · 2026-10-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.33702)]  
+  Compares joint and independent candidate encoding for single-pass decisions over image candidates. Continuing each candidate from a forked cache of the encoded request recovers 11 to 13 of the 12 to 17 points independent encoding loses, and order invariance stays exact when candidates never see each other.
+
+- **[VideoJev: System One Model for Video Understanding and Interaction](https://arxiv.org/abs/2610.18615)**  
+  Yuhan Zhu, Xiangyu Zeng, Qingyi Si, Chenxu Yang, et al. · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18615)] [[Code](https://github.com/MCG-NJU/VideoJev)] [[Project](https://mcg-nju.github.io/VideoJev)]  
+  Replaces autoregressive answer decoding with a shared head scoring temporal intervals and text options, with cached and joint inference reusing visual computation. VideoJev-4B and 35B-A3B improve mean mIoU over backbones by 6.7 and 10.8 points; video QA inference is over 100x faster than Thinking mode.
+
+- **[DreamBlooms/dohnuts.cpp](https://github.com/DreamBlooms/dohnuts.cpp)**  
+  DreamBlooms · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/DreamBlooms/dohnuts.cpp)] ![GitHub stars](https://img.shields.io/github/stars/DreamBlooms/dohnuts.cpp?style=social)  
+  Native C++ inference for Dohnuts built on llama.cpp: runs the Qwen3.5-0.8B base with merged LoRA, scores candidate markers with a scalar decision head and returns probabilities from one forward pass on CPU. Also runs other decision models through profiles.
+
+</details>
+
+## 📊 Benchmarks & Evaluation
+
+*Capability and reliability evaluation.*
+
+<a id="capability-spectrum"></a>
+
+<details>
+<summary><b>Capability Spectrum (22)</b></summary>
+
+- **[SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777)**  
+  Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, et al. · *Preprint* · 2026-11-11 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.15777)] [[Code](https://github.com/holdrain/SO-Arena)] [[Project](https://lichenlillc.github.io/SO-Arena)]  
+  A benchmark covering 11 domains and five capability families, with evidence-grounded labels, difficulty tiers and sandboxed interactive evaluation. Reliability is measured by stability under option-set changes and missing-answer recognition. Across 21 models, the best-performing System One model ranks only seventh in reliability.
+
+- **[MMDM: Measuring Massive Multitask Decision Making](https://arxiv.org/abs/2611.14309)**  
+  Junhao Shen, Qing Zong, Yue Guo, Zhanqiu Zhang, et al. · *Preprint* · 2026-11-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.14309)] [[Code](https://github.com/mmdm-benchmark/mmdm)] [[Project](https://mmdm-benchmark.github.io/)]  
+  5,448 questions across 16 task categories covering single-select, multi-select and soft-label decisions, with 2 to 1,024 options and inputs up to 64,817 tokens. Evaluates 28 decision models; the best Hard Multi-select Accuracy across all models is 36.81%.
+
+- **[TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration](https://arxiv.org/abs/2611.05827)**  
+  Baohang Li, Xiaocheng Feng, Bing Qin · *Preprint* · 2026-11-04 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.05827)]  
+  1,200 questions in multi-agent cooking scenarios where models select an optimal team plan and judge whether better plans exist. Of 40 native decision models evaluated, the best achieves 62.50% decision accuracy; native models stay close to chance in optimality verification.
+
+- **[Thinking Fast, Trading Late: System One Decision Models vs the Market](https://arxiv.org/abs/2611.03985)**  
+  Amir Dehkordi, Alireza Kargarzadeh, Nariman Khaledian, Navid Parvini, et al. · *Preprint* · 2026-11-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.03985)] [[Code](https://github.com/AmirDehkordi/NewsAction)]  
+  Proposes OLIVIA, a leakage-controlled protocol, and applies it to decision models reading S&P 500 news. A fine-tuned model's daily information coefficient replicated on validation quarters (0.055, 0.065) but fell to 0.020 (t = 1.7) on the blinded 2026 test; no pre-registered strategy survived costs.
+
+- **[SLATE: A Large-Scale Benchmark for Long-Horizon API Selection in E-commerce Tool Use](https://arxiv.org/abs/2611.03982)**  
+  Amazon · *NeurIPS 2026 Workshop (AABA4ET)* · 2026-11-02 · `📄 peer-reviewed`  
+  [[Paper](https://arxiv.org/abs/2611.03982)] [[Project](https://geshijoker.github.io/slate/)]  
+  A benchmark over a ~1,000-tool e-commerce library with a deterministic simulator and end-to-end task-success metric. Experiments with six open decision models and the language models they are built on (3B to 12B) show the best model completes only 5.0% of tasks.
+
+- **[Zero-shot evaluation of open vision-language models as System 1 decision models on radiology tasks](https://arxiv.org/abs/2611.01631)**  
+  Bradley J Erickson, Sara Salehi · *Preprint* · 2026-11-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.01631)]  
+  Compares Clef 27B, d1 3B and Qwen3.8-27B on seven radiology tasks without fine-tuning. All retrieve findings from reports almost perfectly (AUROC >0.95); d1 ranked lower than Clef on six of seven tasks and used 3 to 9 times less energy per request.
+
+- **[S1CogBench: What System One Decision Models Can and Cannot Do on Cognitive Experiments](https://arxiv.org/abs/2611.00911)**  
+  Tohoku University · *Preprint* · 2026-10-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.00911)] [[Code](https://github.com/dengzhe-hou/S1CogBench)]  
+  Evaluates five open models and Jev on 24 cognitive tasks. Decision models vary widely in reliability, acting well does not imply predicting humans, aggregate scores hide how decisions respond to conditions, and speed comes mainly from answering without generation.
+
+- **[Beyond CLIP: Calibrated (Few-Shot) Defect Detection With System One Decision Models](https://arxiv.org/abs/2610.41199)**  
+  Fadel M. Megahed, Ying-Ju Chen · *Preprint* · 2026-10-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.41199)]  
+  Tests Jev and Clef-Flash on five manufacturing inspection case studies with k=2 reference images per class. Both outperform CLIP with the same references (0.75-1.00 Jev and 0.71-0.99 Clef-Flash vs 0.67-0.84). Calibration reduces the Brier score in 13 of 15 model-application configurations.
+
+- **[MedJev: Evaluating Zero-Shot System-One Decision Making in Medicine](https://arxiv.org/abs/2610.36006)**  
+  Simon A. Lee, Jiahang Sha, Moonseong Jeong, Yunbei Pan, et al. · *Preprint* · 2026-10-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.36006)]  
+  Evaluates MedJev, an open System One model, on ten medical benchmarks: 72.5% on MedQA, 75.4% on USMLE, 80.1% on NEJM (ECE 0.028 to 0.063), and AUROC 0.926 for in-hospital mortality. A two-parameter recalibration using 50 to 200 labels reduces ECE to 0.007.
+
+- **[Benchmarking System One Models for Time-Series Decision Making: A Case Study of Jev](https://arxiv.org/abs/2610.33410)**  
+  HKUST (Guangzhou) · *Preprint* · 2026-10-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.33410)] [[Code](https://github.com/Liam4776/JevOnTS)]  
+  Evaluates Jev 1.13.0 on time-series classification, event type prediction, oil temperature direction and stock movement. Performance is stronger on selected explicit temporal patterns and event types, but near chance on many numerical sequence classification tasks and stock movement prediction.
+
+- **[System One models Are Not Better Rerankers](https://arxiv.org/abs/2610.32318)**  
+  Michael Dinzinger, Kanishka Ghosh Dastidar, Michael Granitzer · *Preprint* · 2026-10-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.32318)]  
+  Compares untuned models, decision fine-tunes and reranker fine-tunes across six Qwen backbones (0.6B to 27B) and ten TREC DL and BEIR collections. From 0.6B to 9B, reranker fine-tuning wins by 5 to 29 nDCG@10 points; at 27B the two tie. Calibration advantage depends on the question asked.
+
+- **[Measure Before You Train: Typed Decision Models vs. a Classical Baseline vs. a Generative LLM for Routing a Personal Multilingual Inbox](https://arxiv.org/abs/2610.32955)**  
+  Federico Lucca · *Preprint* · 2026-10-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.32955)]  
+  Compares eleven systems on 231 Italian and English emails, including typed decision models (Tev1, Nimble, Jeva, Jev). A logistic regression has the highest point accuracy (type 0.77 ± 0.02), but on every field at least one hosted model is statistically indistinguishable from it.
+
+- **[Multimodal Reranking Is a System One Decision](https://arxiv.org/abs/2610.28435)**  
+  Zhuchenyang Liu, Yao Zhang, Yu Xiao · *Preprint* · 2026-10-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.28435)] [[Code](https://github.com/Ryenhails/rerank-as-decision)]  
+  Position paper asking a VLM one choice question over the top 16 candidates and ranking by label probabilities from one forward pass. On MMEB-V2 image retrieval the choice scores 5.4 to 7.3 hit@1 above a per-candidate yes/no question; it matches Reranker-8B on visual documents (84.79 vs 84.78 nDCG@5).
+
+- **[System1-Arena: Which Decisions Can Be Left to System 1?](https://arxiv.org/abs/2610.21244)**  
+  Tianyu Chen, Xinyang Liu, Ruyi An, Zhendong Wang, et al. · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.21244)] [[Code](https://github.com/TianyuCodings/S1-Arena)] [[Project](https://tianyucodings.github.io/S1-Arena)] [[Model](https://huggingface.co/datasets/C-Tianyu/S1-Arena)]  
+  92k questions across 105 tasks from 268 public sources plus 138 closed-loop environments, evaluating 30 models. The largest System-1 models match or exceed fast closed LLMs on non-agentic accuracy with better-calibrated probabilities at one-quarter of the latency; in closed loops small System-1 models rarely succeed.
+
+- **[Does System One Transfer? Calibrated Typed-Decision Models, Label Budgets, and Translation for Indonesian Regional Languages](https://arxiv.org/abs/2610.14112)**  
+  Romi Fadli, Rusdah, Wahyu Ramadani Putri Utami, Zulfa Malika Amana · *Preprint* · 2026-10-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.14112)] [[Code](https://github.com/tnromy/evaluating-system-one-models-for-indonesian-regional-languages)]  
+  Evaluates Jev and Laya-multilingual on NusaX and NusaTranslation sets. Presenting the Indonesian translation raises Jev's accuracy by up to 37.2 points; retrained classifiers need over 500 labels per language to match zero-shot Jev in 9 of 10 languages. A confidence-gated cascade to a local IndoBERT matches the better system.
+
+- **[Specialized Decision Models vs. General-Purpose LLMs: Benchmarking Jev Across Knowledge, Reasoning, and Multilingual Tasks](https://arxiv.org/abs/2610.11978)**  
+  Dalian Maritime University · *Preprint* · 2026-10-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.11978)]  
+  Evaluates Jev on 13 multiple-choice benchmarks against 19 LLMs. It is competitive with frontier LLMs on knowledge and commonsense and best on MMLU-Redux and ARC-Challenge, but on MathQA it is 17.7 points below the frontier median and below all 19 LLMs.
+
+- **[Can a System-One LLM Perform Knowledge Tracing When Few or No Learners Are Logged?](https://arxiv.org/abs/2610.11135)**  
+  Unggi Lee, Haeun Park · *Preprint* · 2026-10-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.11135)]  
+  On seven datasets, zero-data Jev reaches a mean AUC of .706, above the best of 28 deep KT models trained on 8 learners (.689) and above System-Two Thinking-KT (.650) at about 1/100 of its API cost. Adding examples (JevKT) raises it to .722.
+
+- **[Estimating Uncoded Crash Factors with Tabular Foundation and System One Models: Kumo Tabular and Jev](https://arxiv.org/abs/2610.10321)**  
+  Texas State University · *Preprint* · 2026-10-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.10321)] [[Code](https://github.com/pozapas/kumo-jev-crash-records)]  
+  Combines a tabular foundation model reading coded fields and Jev reading narratives of two samples, with human recalibration and a debiasing estimator, over 5,601,890 Texas crashes. For phone use the narrative documents 15,074 injury crashes against 7,340 coded; a ranked re-read list finds discordance 7 to 58 times as often as random.
+
+- **[Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses](https://arxiv.org/abs/2610.02267)**  
+  Jiawei Li · *Preprint* · 2026-10-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.02267)] [[Code](https://github.com/David-DL-Space/sys1-eval)]  
+  Evaluates Laya and Jev on 11 agent decision points from 18 public sources (7,283 base cases plus 6,640 variants). Jev is significantly more accurate on 9 of 11 points (+10.8 to +46.0 pp); Laya changes 30% of answers when option order is reversed. Self-audit corrected a reported 23.9% saving to 4.3%.
+
+- **[Jev in the Wild: A Data-Driven Analysis of the Jev Model's Functionality, Applications and Ecosystem](https://arxiv.org/abs/2609.30216)**  
+  Guoming Ling, Muen Xue, Zijian Ye · *Preprint* · 2026-09-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.30216)] [[Code](https://github.com/godxue1/Jev_in_the_wild)]  
+  Analyzes 2,170 public Jev projects on GitHub as of September 22, 2026. Finds rapid early growth, use for multiple decision purposes across domains, and public attention concentrated in routing and interface agents rather than tracking project counts.
+
+- **[Prophetlab/JevPokerBench](https://github.com/Prophetlab/JevPokerBench)**  
+  ProphetLab · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/Prophetlab/JevPokerBench)] ![GitHub stars](https://img.shields.io/github/stars/Prophetlab/JevPokerBench?style=social)  
+  A Texas Hold'em benchmark and playground for decision models with separate cash and sit-and-go leaderboards, replays, a hand advisor and human-versus-model tables, using seven local model routes and official Jev.
+
+- **[wdobry/laya-playground](https://github.com/wdobry/laya-playground)**  
+  wdobry · *GitHub* · 2026-09-20 · `💻 code / results`  
+  [[Code](https://github.com/wdobry/laya-playground)] [[Project](https://brainfunctioncollapse.com/laya)] ![GitHub stars](https://img.shields.io/github/stars/wdobry/laya-playground?style=social)  
+  A website, three games, a benchmark and an agent skill for Laya. The benchmark compares Laya and hosted Jev on the same 500 labelled examples with the same questions and no tuning; Jev is more accurate out of the box, Laya matches it on simple questions and answers faster from a laptop.
+
+</details>
+
+<a id="calibration--reliability"></a>
+
+<details>
+<summary><b>Calibration & Reliability (25)</b></summary>
+
+- **[S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937)**  
+  Kaixiang Wang, Junjie Li, Zhaojiacheng Zhou, Jiong Lou, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.16937)]  
+  A self-evolving attack framework that perturbs untrusted fields through contract-aware evidence channels and distills verified flips into experience cards. Across four benchmarks and three S1 models it reaches 71.99% mean ASR and 57.47% high-confidence ASR on jev-1.14, and up to 24.00% end-to-end agent violations.
+
+- **[Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521)**  
+  Julien Delaunay · *Preprint* · 2026-11-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.12521)] [[Code](https://github.com/j2launay/jev-decision-models-xai)]  
+  An open audit of five open-weight System 1 models (0.8B to 27B) covering perturbation calibration, cross-question interference and attribution faithfulness. Bundling questions induces 11.7% to 22.4% flips on Tev1-0.8B vs 0.1% to 0.2% on Tev1-4B; models ≥4B reach 0.988 to 0.998 AUROC on prompt-injection defense.
+
+- **[Nudging Decision Models: Do Digital Nudges Steer Fast, Generation-Free AI Agents?](https://arxiv.org/abs/2611.09264)**  
+  Paderborn University · *Preprint* · 2026-11-06 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.09264)]  
+  Adapts an online shopping experiment to three decision models (Jev, Decision-1, d1). Across 600 runs per model, they chose a preselected default in 97.5-99.9% of choices and a product with social influence information in 75-96%, versus 47-49% in the control. Automatic nudges had the stronger effect.
+
+- **[Same Facts, Different Remedy: Linguistic Profiling and Arbitrariness in LLM and System One Decisions](https://arxiv.org/abs/2611.08995)**  
+  Colin Priest · *Preprint* · 2026-11-06 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.08995)] [[Code](https://github.com/colinpriest/llm-jev-linguistic-profiling)]  
+  Audits GPT-4o-mini, GPT-5-mini and Jev on sociolinguistic rewrites of consumer complaints. Group gaps in monetary remedies are within 0.5 percentage points; two style versions of the same complaint receive different monetary decisions 2.6-6.3% of the time. Style standardisation did not make individual decisions more stable for the probabilistic model.
+
+- **[Fast, Cheap, and Fair? Evaluating Decision Models](https://arxiv.org/abs/2611.04510)**  
+  Muhammad Uzair Ul Haq, Davide Rigoni, Alessandro Sperduti, Flavia Fabris · *Preprint* · 2026-11-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.04510)]  
+  A systematic bias and fairness audit of Jev for recruitment screening, evaluating how explicit demographic attributes and implicit cues influence scores, rankings and shortlisting against a noise floor from name substitutions and typos. Counterfactual CV datasets and evaluation code are released.
+
+- **[IJev: Order-Invariant Decisions via Iterated Cyclic Reordering](https://arxiv.org/abs/2611.01015)**  
+  Youzhi Zhang · *Preprint* · 2026-10-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.01015)]  
+  Repeatedly reorders options by the cyclic-averaged, label-prior-corrected distribution and runs another cyclic average, making every iterate exactly input-order-invariant. On five benchmarks and five models the flip rate is zero in every cell, and uniform averaging over T=20 rounds substantially improves calibration.
+
+- **[Swap, Replicate, Read the Mass: A Protocol for Auditing Demographic Bias in System One Decision Models](https://arxiv.org/abs/2611.00496)**  
+  Alejandro Mozo Quesada, Sergio Gálvez Rojas, Francisco López Valverde · *Preprint* · 2026-10-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.00496)]  
+  Audits twelve models plus a no-thinking ablation on BBQ, CrowS-Pairs and SilverSpoon adapted to the typed interface, over 1,638,000 decisions. Option swaps flip 0.0% to 72.6% of choices; in BBQ, 97 of 143 model-by-category scores are significant and 94 aligned with stereotypes.
+
+- **[Decision and System One models in rheumatology: accuracy and calibration on specialty-training examination questions and diagnostic case vignettes](https://arxiv.org/abs/2610.40318)**  
+  Alfredo Madrid-García, Diego Benavent, Fabian Lechner, Phillip Kremer, et al. · *Preprint* · 2026-10-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.40318)]  
+  Compares four System One models and GPT-6 Luna with generative models. On RheumaMIR Jev reaches 93.0% (Spanish) and 91.9% (English); on RheumBench accuracy falls to 50.0% and Jev is overconfident (mean probability 0.659). Its answers with probability ≥0.90 are 98.5% correct on exams but 84.6% on vignettes.
+
+- **[Understanding Jev-Style System One Models: Does Structure Reduce Selection Bias?](https://arxiv.org/abs/2610.35826)**  
+  Mingyang Song, Mao Zheng, Zhiyuan Ma, Xinpeng Zhou · *Preprint* · 2026-10-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.35826)]  
+  Shuffles options across eight presentations for two Jev versions, twelve reproductions and six LLMs on 1,700 questions. Jev's accuracy varies by less than two points, yet its cumulative failure set expands by 27.3-28.5% relative to the original order.
+
+- **[Commit or Abstain? System One Decision Models, LLMs, and Missing Legal Authority](https://arxiv.org/abs/2610.29961)**  
+  University at Albany, SUNY · *Preprint* · 2026-10-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.29961)] [[Code](https://github.com/mmikaildemir/commit-or-abstain)]  
+  Extends CaseHOLD with an abstention condition and compares four decision models with six LLMs. With no correct option, LLMs still pick one in 38-86% of items; the most cautious decision model does so in 30%. A decision model matches the best LLM on CaseHOLD (88.1% vs 88.2%) at 1/55 of the cost; distillation yields a calibrated Qwen3-8B.
+
+- **[Claim Laundering: When Agent Decision Models Trust Records Over Reality](https://arxiv.org/abs/2610.25947)**  
+  Tina Khezresmaeilzadeh, Seyedarmin Azizi, Erfan Baghaei Potraghloo, Mehdi Kamal, et al. · *Preprint* · 2026-10-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.25947)]  
+  Across Android traces, ALFWorld and WebShop, records have a larger effect than observations on commitment decisions in all 12 model-domain configurations; after claimed-but-failed steps models still commit in 53-100% of cases. EviGate, an intermediate-layer veto, improves task success by 18.7 points in live ALFWorld agents.
+
+- **[What Can't Jev Decide? Probing the Limits of One-Pass Decision Models](https://arxiv.org/abs/2610.24929)**  
+  Wang Yang, Xinpeng Li, Yanyan Zhang, Chuang Ma, et al. · *Preprint* · 2026-10-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.24929)]  
+  Finds Jev cannot decide what an LLM decides only by writing intermediate steps: accuracy falls to 53-80% at sixteen updates of one user, and it answers 97.5% of items one LLM forward pass solves but only 74% of others. Its confidence flags its own errors but not those inherited from stale input.
+
+- **[Prism-1: Position- and Rival-Independent Scoring for System One Models](https://arxiv.org/abs/2610.22066)**  
+  Yao Long Teng, Jianguo Huang, Jiayi Cai, Yanchen Deng, et al. · *Preprint* · 2026-10-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.22066)]  
+  Reads each option in its own block at shared positions in one forward pass so order and added options cannot change other options' odds. SCQ prompting changes 7% of answers under one shuffle; Prism-1 changes none, stays within one point of its accuracy, and is 2-4 points more accurate on order-surviving answers.
+
+- **[Calibration and Risk-Budgeted Decisions with System One Models](https://arxiv.org/abs/2610.19811)**  
+  Soundouss Messoudi, Youness Mansar · *Preprint* · 2026-10-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.19811)]  
+  Studies binary allow/block-style decisions using System One scores with a conservative fallback and a controlled false omission risk. Across six datasets, naive threshold selection exceeds the target risk in roughly half of settings, versus 7.8% for Learn Then Test.
+
+- **[Are AI Decision Models Biased? A Case Study of Jev](https://arxiv.org/abs/2610.19619)**  
+  Bocconi University · *Preprint* · 2026-10-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.19619)]  
+  Evaluates Jev with 41,500 responses on cognitive reflection tasks, five bias paradigms and a pricing experiment. Selected answers avoid most human biases, but judgments are sensitive to irrelevant numbers and option order; Jev violates the conjunction rule in 54% of responses on 30 conjunction tasks.
+
+- **[Nudge the Judge: Uncovering Program Decision Hijacking in Real-World Jev Applications](https://arxiv.org/abs/2610.18612)**  
+  Yang Luo, Tiantian Ji, Zifeng Kang, Yucheng Wang, et al. · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18612)] [[Code](https://github.com/xiaoxiaohg8d/JevProbe-)]  
+  Presents JevProbe to evaluate Jev Program Decision Hijacking. Across 228 real-world Jev applications and 2,273 test cases, 81.5% exhibit decision flips, of which 98.6% lead to potential downstream security impacts; existing defenses offer limited protection.
+
+- **[How Reliable Are System-One Decisions in Medicine? A Comparative Study of Jev, Jev-like Models, and LLMs](https://arxiv.org/abs/2610.18529)**  
+  Yanrui Du, Danyang Zhao, Sendong Zhao, Wenhao Li, et al. · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18529)]  
+  Compares decision models across 15 medical datasets (8,742 instances) on accuracy, decision stability and recognition of unreliable decisions. Jev is strong on text-driven tasks, weaker on numerically driven ones; most models fail at recognizing missing correct answers.
+
+- **[Consider, Then Choose: Order-Invariant Decisions in System One Models](https://arxiv.org/abs/2610.18233)**  
+  Nanyang Technological University · *Preprint* · 2026-10-13 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.18233)]  
+  Runoff scores each option alone to keep a few candidates, then compares them in listings where each takes every position; training-free, two forward passes. It changes no answer under shuffling, against 9.3% for cyclic averaging, and is three to four times faster with 20 options.
+
+- **[DICE: Tilting the Odds through Interface Attacks on System One Model](https://arxiv.org/abs/2610.14404)**  
+  Ben Dong, Tianyi Lu, Zhonghao Guo, Qian Wang · *Preprint* · 2026-10-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.14404)]  
+  Studies bounded substitutions at three adapter outputs (state extraction, question generation, output interpretation) in a Jev-based pipeline. Across three small synthetic studies each adapter can change the final decision; checks binding state, question and evidence to the source stopped the tested interventions.
+
+- **[TypedBench: A Benchmark for Calibration, Framing Sensitivity, and Cost in System One Decision Models](https://arxiv.org/abs/2610.11392)**  
+  Rahul Sharma, Andrew B. Duncan, Gaétan Marceau Caron, Sebastian J. Vollmer · *Preprint* · 2026-10-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.11392)]  
+  A benchmark built from seven policy-labelled generators and nine suites, reporting accuracy across paraphrases, calibration error relative to a noise floor, selective prediction and realised cost. Evaluates a hosted model, an open encoder and open decoders (0.8B-9B); the hosted model is wording-sensitive and underconfident.
+
+- **[One Word Opens the Gate: The Option-Channel Attack on Typed Decision Models as Agent Guardrails](https://arxiv.org/abs/2610.12292)**  
+  University of Southern California · *Preprint* · 2026-10-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.12292)]  
+  Evaluates seven open-weight models as guardrails; allow/block accuracy ranges from 36% to 72% against 50% chance. Six lines of irrelevant log text raise one gate's fail-open rate from 0% to 63%, and misleadingly naming the permissive option raises it to 93-100% on four models.
+
+- **[Permutation-Robust Decision Modeling with Candidate-Independent Block-Causal Attention](https://arxiv.org/abs/2610.01601)**  
+  Guy Amit · *Preprint* · 2026-10-01 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.01601)]  
+  Candidate-independent block-causal attention blocks cross-candidate information flow and resets candidate positions. Compared across Gemma 3 1B, Qwen3 1.7B and Qwen3 4B, it consistently reduces permutation sensitivity while retaining competitive decision quality.
+
+- **[JevOut: Natural Context Can Flip Decision Models](https://arxiv.org/abs/2609.30243)**  
+  Zixiang Xu, Zirui Song, Chiyu Zhang, Xiuying Chen, et al. · *Preprint* · 2026-09-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.30243)] [[Code](https://github.com/xzx34/JevOut)] [[Project](https://xzx34.github.io/jevout/)]  
+  On four decision systems including Jev across seven datasets, short natural context additions redirect 61.4%-73.2% of initially correct decisions toward a wrong option. In blinded evaluation, 91.6% of 250 sampled contexts are judged natural and answer-preserving.
+
+- **[Decision Hijacking: Prompt Injection Attacks on Jev's Typed Probabilistic Decisions](https://arxiv.org/abs/2609.28613)**  
+  Tiantong Wu, Wei Yang Bryan Lim · *Preprint* · 2026-09-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.28613)]  
+  Uses 510 reconstructed InjecAgent cases. Malicious content shifts action probabilities but rarely causes Jev to select the attacker's target. Adaptive attacks with score feedback double the mean attacker-target probability found, while success on fresh validation calls rises from 1.8% to 3.5%.
+
+- **[Whom Do AI Agents Serve? Role-Induced Sponsorship Bias in Decision Models and Generative LLMs](https://arxiv.org/abs/2609.17989)**  
+  Davood Wadi, Yu Ma · *Preprint* · 2026-09-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2609.17989)]  
+  Across six LLMs and six decision models, consumer-delegated agents penalize sponsored listings, whereas naming a booking platform as principal attenuates this penalty. Stricter disclosure wording fails to eliminate it; consumer-aligned fine-tuning eliminates sponsorship bias.
+
+</details>
+
+## 📚 Foundations and Related Fields
+
+*Earlier work the field builds on.*
+
+<details>
+<summary><b>4 entries</b></summary>
+
+- **[The Hitchhiker's Guide to System 1 Models: Fast Decision-Making Beyond LLMS](https://arxiv.org/abs/2610.33775)**  
+  Haggai Roitman · *Preprint* · 2026-10-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2610.33775)]  
+  A practitioner-oriented guide proposing a five-family taxonomy (encoder classifiers, reward models, non-autoregressive decision engines, contrastive decision models, extraction models). Covers calibration theory, RLCD, System 1 + System 2 cascades, 18 application domains and 190 references.
+
+- **[andyrewlee/awesome-system-one](https://github.com/andyrewlee/awesome-system-one)**  
+  andyrewlee · *GitHub* · 2026-09-19 · `💻 code / results`  
+  [[Code](https://github.com/andyrewlee/awesome-system-one)] [[Project](https://system-one-models.com)] ![GitHub stars](https://img.shields.io/github/stars/andyrewlee/awesome-system-one?style=social)  
+  A list of System One (decision) models, with open and hosted alternatives to Jev, agents, tools, SDKs and benchmarks.
+
+- **[yibie/awesome-jev](https://github.com/yibie/awesome-jev)**  
+  yibie · *GitHub* · 2026-09-17 · `💻 code / results`  
+  [[Code](https://github.com/yibie/awesome-jev)] ![GitHub stars](https://img.shields.io/github/stars/yibie/awesome-jev?style=social)  
+  A curated list of public projects, integrations and discussions built on Jev, TypeSafe AI's System One model for typed decisions, organized by application domain.
+
+- **[OmniJev/awesome-jev-gallery](https://github.com/OmniJev/awesome-jev-gallery)**  
+  OmniJev · *GitHub* · 2026-09-17 · `💻 code / results`  
+  [[Code](https://github.com/OmniJev/awesome-jev-gallery)] [[Project](https://omnijev.github.io/awesome-jev-gallery/)] ![GitHub stars](https://img.shields.io/github/stars/OmniJev/awesome-jev-gallery?style=social)  
+  A curated collection of papers, open models, evaluations, benchmarks, projects and lineage behind System One models and Jev, organized by category.
+
+</details>
 
 ## Legend
 
