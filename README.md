@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-154-blue)
+![Entries](https://img.shields.io/badge/entries-155-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
 - **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
 - **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
 - **2026-11-15** · [S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence](https://arxiv.org/abs/2611.17705) (Distillation & Adaptive Computation)
@@ -29,16 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-15** · [S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937) (Calibration & Reliability)
 - **2026-11-15** · [SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777) (Capability Spectrum)
 - **2026-11-15** · [Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592) (Distillation & Adaptive Computation)
-- **2026-11-15** · [MMDM: Measuring Massive Multitask Decision Making](https://arxiv.org/abs/2611.14309) (Capability Spectrum)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (47)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (35)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (12)
-- [🤖 Roles in Agents](#-roles-in-agents) (47)
+- [🤖 Roles in Agents](#-roles-in-agents) (48)
   - [Actor](#actor) (23)
-  - [Judge / Verifier](#judge--verifier) (23)
+  - [Judge / Verifier](#judge--verifier) (24)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (8)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -436,7 +436,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (23)</b></summary>
+<summary><b>Judge / Verifier (24)</b></summary>
 
 - **[hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges)**  
   hersh-gupta · *GitHub* · 2026-11-14 · `💻 code / results`  
@@ -537,6 +537,11 @@ Models that make structured, probabilistic choices among query-specified options
   semanticpolicy · *GitHub* · 2026-09-20 · `💻 code / results`  
   [[Code](https://github.com/semanticpolicy/semantic-policy)] ![GitHub stars](https://img.shields.io/github/stars/semanticpolicy/semantic-policy?style=social)  
   Alpha .NET library for semantic decisions answered by a decision model. Rules map provider probabilities to Allow, Warn, Abstain, Escalate or Deny with per-provider thresholds and margin gates. An evaluation CLI measures rules on labelled examples with precision, recall and threshold sweeps. Providers include TypeSafe Jev and System One.
+
+- **[clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp)**  
+  clouatre-labs · *GitHub* · 2026-09-20 · `💻 code / results`  
+  [[Code](https://github.com/clouatre-labs/decisions-judge-mcp)] ![GitHub stars](https://img.shields.io/github/stars/clouatre-labs/decisions-judge-mcp?style=social)  
+  MCP server that gives agents typed decisions about JSON application state in one request: yes/no probability (noul), choice among options, and score on ordered levels. Backed by the TypeSafe System One model (Jev) through its SDK, with an optional Cloudflare Workers AI provider. Includes a fallback envelope when the model is unreachable.
 
 - **[thruwire/foreman](https://github.com/thruwire/foreman)**  
   thruwire · *GitHub* · 2026-09-17 · `💻 code / results`  
