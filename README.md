@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-163-blue)
+![Entries](https://img.shields.io/badge/entries-164-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -24,21 +24,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-17** · [System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053) (Actor)
 - **2026-11-17** · [When Should Decision Models Compare Candidates?](https://arxiv.org/abs/2611.20335) (Actor)
 - **2026-11-17** · [Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers](https://arxiv.org/abs/2611.20191) (Capability Spectrum)
+- **2026-11-17** · [atvari-eu/opencode-decisions](https://github.com/atvari-eu/opencode-decisions) (Judge / Verifier)
 - **2026-11-16** · [decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench) (Capability Spectrum)
 - **2026-11-16** · [psantillan/uniselector](https://github.com/psantillan/uniselector) (Judge / Verifier)
 - **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
 - **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
 - **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
-- **2026-11-15** · [S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence](https://arxiv.org/abs/2611.17705) (Distillation & Adaptive Computation)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (48)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (36)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (12)
-- [🤖 Roles in Agents](#-roles-in-agents) (52)
+- [🤖 Roles in Agents](#-roles-in-agents) (53)
   - [Actor](#actor) (25)
-  - [Judge / Verifier](#judge--verifier) (26)
+  - [Judge / Verifier](#judge--verifier) (27)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (8)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -451,7 +451,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (26)</b></summary>
+<summary><b>Judge / Verifier (27)</b></summary>
 
 - **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
   psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
@@ -507,6 +507,11 @@ Models that make structured, probabilistic choices among query-specified options
   Jiarong Liang, Xueguang Ma, Dongfu Jiang, Yuxuan Zhang, et al. · *Preprint* · 2026-10-18 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.25525)] [[Code](https://github.com/TIGER-AI-Lab/StopLoss)]  
   A small fine-tuned language-model monitor scores recent tool steps in a single forward pass and a calibrated threshold triggers aborting likely-failing coding runs. Lowers cost per retained solve by 4.5% on SWE-bench Verified while preserving 99% of successful runs, and by up to 31% on a Pro subset.
+
+- **[atvari-eu/opencode-decisions](https://github.com/atvari-eu/opencode-decisions)**  
+  atvari-eu · *GitHub* · 2026-10-17 · `💻 code / results`  
+  [[Code](https://github.com/atvari-eu/opencode-decisions)] ![GitHub stars](https://img.shields.io/github/stars/atvari-eu/opencode-decisions?style=social)  
+  OpenCode plugin that connects System One decision-model judgments (default model Jev) to agent sessions. Covers screening tool results for junk and prompt injection, judgment tools, model routing, done-checks, approvals, semantic search and verdict-based context compaction. No benchmark numbers reported.
 
 - **[Jev-as-a-Judge for Brazilian Portuguese Information Retrieval: Relevance Assessment and Reranking](https://arxiv.org/abs/2610.23346)**  
   Leandro Carísio Fernandes, Jayr Pereira · *Preprint* · 2026-10-16 · `📝 preprint`  
