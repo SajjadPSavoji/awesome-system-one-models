@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-155-blue)
+![Entries](https://img.shields.io/badge/entries-157-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-16** · [decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench) (Capability Spectrum)
+- **2026-11-16** · [psantillan/uniselector](https://github.com/psantillan/uniselector) (Judge / Verifier)
 - **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
 - **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
 - **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
@@ -28,23 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-15** · [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167) (Teacher for RL)
 - **2026-11-15** · [The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961) (Hybrid Fast/Slow Decision Making)
 - **2026-11-15** · [S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937) (Calibration & Reliability)
-- **2026-11-15** · [SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777) (Capability Spectrum)
-- **2026-11-15** · [Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592) (Distillation & Adaptive Computation)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (47)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (35)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (12)
-- [🤖 Roles in Agents](#-roles-in-agents) (48)
+- [🤖 Roles in Agents](#-roles-in-agents) (49)
   - [Actor](#actor) (23)
-  - [Judge / Verifier](#judge--verifier) (24)
+  - [Judge / Verifier](#judge--verifier) (25)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (8)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (1)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (47)
-  - [Capability Spectrum](#capability-spectrum) (22)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (48)
+  - [Capability Spectrum](#capability-spectrum) (23)
   - [Calibration & Reliability](#calibration--reliability) (25)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (4)
@@ -436,7 +436,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (24)</b></summary>
+<summary><b>Judge / Verifier (25)</b></summary>
+
+- **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
+  psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
+  [[Code](https://github.com/psantillan/uniselector)] ![GitHub stars](https://img.shields.io/github/stars/psantillan/uniselector?style=social)  
+  Coding-agent supervisor: objects run with no model, and a decision model wakes the agent only when an essential variable leaves its limits. On a 200 s feed task the agent used 18 turns versus 93 alone, at 25% of the cost; the decision model cost 0.13% to 0.86% of the agent's cost.
 
 - **[hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges)**  
   hersh-gupta · *GitHub* · 2026-11-14 · `💻 code / results`  
@@ -637,7 +642,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (22)</b></summary>
+<summary><b>Capability Spectrum (23)</b></summary>
+
+- **[decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench)**  
+  decido-ai · *GitHub* · 2026-11-17 · `💻 code / results`  
+  [[Code](https://github.com/decido-ai/browser-agent-decision-bench)] ![GitHub stars](https://img.shields.io/github/stars/decido-ai/browser-agent-decision-bench?style=social)  
+  Replays 1,500 human-recorded Multimodal-Mind2Web steps through Jev Ultrafast's request builder and scores whether a decision model picks the recorded operation and element. Step accuracy: Decido-1 (web-trained) 78.6, Jev 1.14 59.9, Jev 1.13 54.4, Decido-1 (released) 42.5. Includes bootstrap confidence intervals.
 
 - **[SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777)**  
   Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, et al. · *Preprint* · 2026-11-11 · `📝 preprint`  
