@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-157-blue)
+![Entries](https://img.shields.io/badge/entries-163-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,33 +18,33 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-17** · [MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992) (Distillation & Adaptive Computation)
+- **2026-11-17** · [A First Look at System One Decision Models for Malware Detection](https://arxiv.org/abs/2611.20699) (Capability Spectrum)
+- **2026-11-17** · [Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?](https://arxiv.org/abs/2611.21155) (Judge / Verifier)
+- **2026-11-17** · [System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053) (Actor)
+- **2026-11-17** · [When Should Decision Models Compare Candidates?](https://arxiv.org/abs/2611.20335) (Actor)
+- **2026-11-17** · [Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers](https://arxiv.org/abs/2611.20191) (Capability Spectrum)
 - **2026-11-16** · [decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench) (Capability Spectrum)
 - **2026-11-16** · [psantillan/uniselector](https://github.com/psantillan/uniselector) (Judge / Verifier)
 - **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
 - **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
 - **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
 - **2026-11-15** · [S1Pert: Scalable Target-Specific Gene Response Prediction with System-One Intelligence](https://arxiv.org/abs/2611.17705) (Distillation & Adaptive Computation)
-- **2026-11-15** · [Marimba: A System One Model for Speech](https://arxiv.org/abs/2611.18330) (Speech & Audio)
-- **2026-11-15** · [TianTian2005cn/structured-decision-workflows](https://github.com/TianTian2005cn/structured-decision-workflows) (Actor)
-- **2026-11-15** · [From Large Language Models to Efficient System One Models via Adaptive Computation](https://arxiv.org/abs/2611.16321) (Distillation & Adaptive Computation)
-- **2026-11-15** · [Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167) (Teacher for RL)
-- **2026-11-15** · [The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961) (Hybrid Fast/Slow Decision Making)
-- **2026-11-15** · [S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937) (Calibration & Reliability)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (47)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (35)
+- [🧠 Models & Methods](#-models--methods) (48)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (36)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (12)
-- [🤖 Roles in Agents](#-roles-in-agents) (49)
-  - [Actor](#actor) (23)
-  - [Judge / Verifier](#judge--verifier) (25)
+- [🤖 Roles in Agents](#-roles-in-agents) (52)
+  - [Actor](#actor) (25)
+  - [Judge / Verifier](#judge--verifier) (26)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (8)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (1)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (48)
-  - [Capability Spectrum](#capability-spectrum) (23)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (50)
+  - [Capability Spectrum](#capability-spectrum) (25)
   - [Calibration & Reliability](#calibration--reliability) (25)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (4)
@@ -61,7 +61,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (35)</b></summary>
+<summary><b>Distillation & Adaptive Computation (36)</b></summary>
+
+- **[MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992)**  
+  Fan Zhang, Hao Wu, Jinyang Wu, Hongyu Qu, et al. · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.20992)]  
+  MedJev maps medical images, questions and candidate answers to decisions in one multimodal forward pass. It removes the upper language layers and generative output, and adds a query-key decision head with an MLP residual. MedJev-4B, built on Qwen3.5-4B, gains 7.93% absolute accuracy and 6.04x end-to-end speedup across four medical benchmarks.
 
 - **[UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867)**  
   Astarag Mohapatra · *Preprint* · 2026-11-13 · `📝 preprint`  
@@ -314,7 +319,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (23)</b></summary>
+<summary><b>Actor (25)</b></summary>
+
+- **[System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053)**  
+  Eleftherios Tzanis, Michail E. Klontzas · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.21053)] [[Code](https://github.com/eltzanis/SystemOneAgents)] ![GitHub stars](https://img.shields.io/github/stars/eltzanis/SystemOneAgents?style=social)  
+  A deterministic compiler turns each tool's schema and request into multiple-choice questions answered by a one-pass decision model, so agents call tools without generating text. On 1,952 requests to 157 biomedical tools, the best System 1 agent chose the right tool or declined correctly for 97.0%, against 95.2% for the best local LLM agent.
+
+- **[When Should Decision Models Compare Candidates?](https://arxiv.org/abs/2611.20335)**  
+  Fangzhi Li, Quan Shi, Wenting Yang, Yueqiao Chen, et al. · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.20335)]  
+  Compares Pointwise scoring, Setwise scoring and Candidate Attention for decision models selecting agent actions such as tools and web elements. Across five agent-decision benchmarks, Pointwise stays competitive, Setwise is better on some tool-selection and binary tasks, and Candidate Attention does not consistently beat Pointwise. Two synthetic tasks test candidate dependencies.
 
 - **[TianTian2005cn/structured-decision-workflows](https://github.com/TianTian2005cn/structured-decision-workflows)**  
   TianTian2005cn · *GitHub* · 2026-11-13 · `💻 code / results`  
@@ -436,12 +451,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (25)</b></summary>
+<summary><b>Judge / Verifier (26)</b></summary>
 
 - **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
   psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
   [[Code](https://github.com/psantillan/uniselector)] ![GitHub stars](https://img.shields.io/github/stars/psantillan/uniselector?style=social)  
   Coding-agent supervisor: objects run with no model, and a decision model wakes the agent only when an essential variable leaves its limits. On a 200 s feed task the agent used 18 turns versus 93 alone, at 25% of the cost; the decision model cost 0.13% to 0.86% of the agent's cost.
+
+- **[Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?](https://arxiv.org/abs/2611.21155)**  
+  Daisuke Kikuta · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.21155)] [[Code](https://github.com/ntt-dkiku/llm-edit-recommendation)]  
+  Introduces EditRecBench, built from WildChat-4.8M logs, for predicting user edit requests to LLM agent artifacts. Adds decision model-based gating that filters predictions unlikely to be correct. The trained model outperforms existing decision models and raises pass@5 among shown suggestions by 12-25 points at a gating threshold.
 
 - **[hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges)**  
   hersh-gupta · *GitHub* · 2026-11-14 · `💻 code / results`  
@@ -642,12 +662,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (23)</b></summary>
+<summary><b>Capability Spectrum (25)</b></summary>
 
 - **[decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench)**  
   decido-ai · *GitHub* · 2026-11-17 · `💻 code / results`  
   [[Code](https://github.com/decido-ai/browser-agent-decision-bench)] ![GitHub stars](https://img.shields.io/github/stars/decido-ai/browser-agent-decision-bench?style=social)  
   Replays 1,500 human-recorded Multimodal-Mind2Web steps through Jev Ultrafast's request builder and scores whether a decision model picks the recorded operation and element. Step accuracy: Decido-1 (web-trained) 78.6, Jev 1.14 59.9, Jev 1.13 54.4, Decido-1 (released) 42.5. Includes bootstrap confidence intervals.
+
+- **[A First Look at System One Decision Models for Malware Detection](https://arxiv.org/abs/2611.20699)**  
+  Pier Mattia Basciano, Giovanni Farina, Salvatore Monteleone · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.20699)]  
+  Evaluates System One decision models on Windows PE malware detection with three readouts (verdict probability, 32 atomic questions with gradient-boosted trees, embedding heads). Proposes S1Mal, an ensemble using CLM-8B. On BODMAS, S1Mal reaches 0.9946 AUROC and detects 93.47% of malware at a realized FPR of 1.45%.
+
+- **[Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers](https://arxiv.org/abs/2611.20191)**  
+  Marek Šuppa, Jaroslav Kopčan · *Preprint* · 2026-11-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.20191)]  
+  Swaps the predictors of 24 ACL-venue papers for Jev, a typed decision model, keeping each paper's splits and metric; the 46 test sets form TDM-Gauntlet. Zero-shot Jev directly replaced the paper's predictor on 12 of 46 test sets. With 500 labels, calibration and prompt optimization closed a median 72% of the gap.
 
 - **[SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777)**  
   Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, et al. · *Preprint* · 2026-11-11 · `📝 preprint`  
