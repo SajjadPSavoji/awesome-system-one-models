@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-164-blue)
+![Entries](https://img.shields.io/badge/entries-165-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -25,11 +25,11 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-17** · [When Should Decision Models Compare Candidates?](https://arxiv.org/abs/2611.20335) (Actor)
 - **2026-11-17** · [Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers](https://arxiv.org/abs/2611.20191) (Capability Spectrum)
 - **2026-11-17** · [atvari-eu/opencode-decisions](https://github.com/atvari-eu/opencode-decisions) (Judge / Verifier)
+- **2026-11-17** · [elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions) (APIs & Specifications)
 - **2026-11-16** · [decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench) (Capability Spectrum)
 - **2026-11-16** · [psantillan/uniselector](https://github.com/psantillan/uniselector) (Judge / Verifier)
 - **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
 - **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
-- **2026-11-15** · [UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867) (Distillation & Adaptive Computation)
 
 ## Contents
 
@@ -40,9 +40,9 @@ Models that make structured, probabilistic choices among query-specified options
   - [Actor](#actor) (25)
   - [Judge / Verifier](#judge--verifier) (27)
   - [Teacher for RL](#teacher-for-rl) (1)
-- [⚙️ Inference Systems](#-inference-systems) (8)
+- [⚙️ Inference Systems](#-inference-systems) (9)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
-  - [APIs & Specifications](#apis--specifications) (1)
+  - [APIs & Specifications](#apis--specifications) (2)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (50)
   - [Capability Spectrum](#capability-spectrum) (25)
   - [Calibration & Reliability](#calibration--reliability) (25)
@@ -651,12 +651,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (1)</b></summary>
+<summary><b>APIs & Specifications (2)</b></summary>
 
 - **[opensystemoneorg/opensystemone](https://github.com/opensystemoneorg/opensystemone)**  
   opensystemoneorg · *GitHub* · 2026-11-07 · `💻 code / results`  
   [[Code](https://github.com/opensystemoneorg/opensystemone)] ![GitHub stars](https://img.shields.io/github/stars/opensystemoneorg/opensystemone?style=social)  
   Open specification for System One model APIs: a request/response contract (model, state, questions, assets) with decision and extraction question types, dated immutable releases, standard errors and file assets. A superset of TypeSafe's format. Includes a conformance suite that checks a live endpoint.
+
+- **[elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions)**  
+  elbruno · *GitHub* · 2026-09-22 · `💻 code / results`  
+  [[Code](https://github.com/elbruno/ElBruno.AI.Decisions)] ![GitHub stars](https://img.shields.io/github/stars/elbruno/ElBruno.AI.Decisions?style=social)  
+  .NET 10 SDK for classification, routing, rubric scoring and proposition assessment that returns probability distributions instead of generated text. Provides one IDecisionClient API with packages for Microsoft Foundry (Microsoft-Decision-1), local Ollama System One models and the TypeSafe AI Jev SDK. Version 0.8.0 is published on NuGet.
 
 </details>
 
