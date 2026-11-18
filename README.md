@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-181-blue)
+![Entries](https://img.shields.io/badge/entries-183-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -20,6 +20,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
 - **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
+- **2026-11-18** · [Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision) (Judge / Verifier)
 - **2026-11-18** · [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949) (Capability Spectrum)
 - **2026-11-18** · [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) (Hybrid Fast/Slow Decision Making)
 - **2026-11-18** · [ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider) (Hybrid Fast/Slow Decision Making)
@@ -29,16 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-18** · [ooo-hq/zils-agent-skills](https://github.com/ooo-hq/zils-agent-skills) (Distillation & Adaptive Computation)
 - **2026-11-18** · [DialogWright/dialogwright](https://github.com/DialogWright/dialogwright) (Actor)
 - **2026-11-18** · [Blackteaxx/DecisionForge](https://github.com/Blackteaxx/DecisionForge) (Distillation & Adaptive Computation)
-- **2026-11-18** · [aishwary-dongre/jev-xray](https://github.com/aishwary-dongre/jev-xray) (Calibration & Reliability)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (54)
+- [🧠 Models & Methods](#-models--methods) (55)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (39)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (15)
-- [🤖 Roles in Agents](#-roles-in-agents) (60)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (16)
+- [🤖 Roles in Agents](#-roles-in-agents) (61)
   - [Actor](#actor) (26)
-  - [Judge / Verifier](#judge--verifier) (33)
+  - [Judge / Verifier](#judge--verifier) (34)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (9)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -263,7 +263,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (15)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (16)</b></summary>
 
 - **[allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya)**  
   allenporter · *GitHub* · 2026-11-17 · `💻 code / results`  
@@ -294,6 +294,11 @@ Models that make structured, probabilistic choices among query-specified options
   Tanguille · *GitHub* · 2026-11-03 · `💻 code / results`  
   [[Code](https://github.com/Tanguille/8-ball)] ![GitHub stars](https://img.shields.io/github/stars/Tanguille/8-ball?style=social)  
   Rust tool serving typed yes/no, choice and score judgments over MCP, REST and CLI to gate and triage agent work, with an unsure verdict and caching. A 1,119-case public benchmark reports d3 as accurate as Qwen3.8 27B on the cases it decides, at 15 times the speed; the 27B handles unsure cases.
+
+- **[semantic-router/dsh-system-one-plugin](https://github.com/semantic-router/dsh-system-one-plugin)**  
+  semantic-router · *GitHub* · 2026-11-03 · `💻 code / results`  
+  [[Code](https://github.com/semantic-router/dsh-system-one-plugin)] ![GitHub stars](https://img.shields.io/github/stars/semantic-router/dsh-system-one-plugin?style=social)  
+  Plugin for DeepSeek Harness that adds a System One layer of fast decision models to the agent loop. They triage requests, guard tool calls, shield, mask and check each step, while System Two (vllm-sr/auto) does the slower reasoning. Distributed as an npm package with a live demo.
 
 - **[CovNav: Conformal Prediction-Guided Adaptive Inference for Object Goal Navigation](https://arxiv.org/abs/2610.27677)**  
   Pengying Wu, Zhejia Wen, Kang Ding, Kangjie Zhou, et al. · *Preprint* · 2026-10-20 · `📝 preprint`  
@@ -486,7 +491,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (33)</b></summary>
+<summary><b>Judge / Verifier (34)</b></summary>
 
 - **[brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene)**  
   brianbell-x · *GitHub* · 2026-11-18 · `💻 code / results`  
@@ -497,6 +502,11 @@ Models that make structured, probabilistic choices among query-specified options
   factbag · *GitHub* · 2026-11-18 · `💻 code / results`  
   [[Code](https://github.com/factbag/factbag)] ![GitHub stars](https://img.shields.io/github/stars/factbag/factbag?style=social)  
   TypeScript library where Jev assesses whether document passages support, contradict or are irrelevant to declared claims. Assessments become evidence in a knowledge base with user rules; conclusions can be true, false, conflicted or unknown, with source passages retained. Early alpha.
+
+- **[Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision)**  
+  Tusharaws · *GitHub* · 2026-11-18 · `💻 code / results`  
+  [[Code](https://github.com/Tusharaws/jepa-agent-decision)] ![GitHub stars](https://img.shields.io/github/stars/Tusharaws/jepa-agent-decision?style=social)  
+  Tests whether judging a JEPA-style predicted tool result beats judging the call alone, on ALFWorld and AgentProcessBench. On held-out tau2, AUC rises from 0.489 to 0.662 with CLM-style heads and from 0.724 to 0.827 with a plain MLP. On ALFWorld, a learned selector raises games won from 63.4% to 72.4%.
 
 - **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
   psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
