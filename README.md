@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-165-blue)
+![Entries](https://img.shields.io/badge/entries-181-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,34 +18,34 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
-- **2026-11-17** · [MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992) (Distillation & Adaptive Computation)
-- **2026-11-17** · [A First Look at System One Decision Models for Malware Detection](https://arxiv.org/abs/2611.20699) (Capability Spectrum)
-- **2026-11-17** · [Edit Recommendation: Can LLMs Anticipate Edit Requests from Users, and When?](https://arxiv.org/abs/2611.21155) (Judge / Verifier)
-- **2026-11-17** · [System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053) (Actor)
-- **2026-11-17** · [When Should Decision Models Compare Candidates?](https://arxiv.org/abs/2611.20335) (Actor)
-- **2026-11-17** · [Do We Still Need Fine-Tuned Classifiers? Swapping Typed Decision Models into 24 ACL-Venue Papers](https://arxiv.org/abs/2611.20191) (Capability Spectrum)
-- **2026-11-17** · [atvari-eu/opencode-decisions](https://github.com/atvari-eu/opencode-decisions) (Judge / Verifier)
-- **2026-11-17** · [elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions) (APIs & Specifications)
-- **2026-11-16** · [decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench) (Capability Spectrum)
-- **2026-11-16** · [psantillan/uniselector](https://github.com/psantillan/uniselector) (Judge / Verifier)
-- **2026-11-16** · [clouatre-labs/decisions-judge-mcp](https://github.com/clouatre-labs/decisions-judge-mcp) (Judge / Verifier)
-- **2026-11-15** · [hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges) (Judge / Verifier)
+- **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
+- **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
+- **2026-11-18** · [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949) (Capability Spectrum)
+- **2026-11-18** · [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) (Hybrid Fast/Slow Decision Making)
+- **2026-11-18** · [ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider) (Hybrid Fast/Slow Decision Making)
+- **2026-11-18** · [webtyp/agenteval](https://github.com/webtyp/agenteval) (Calibration & Reliability)
+- **2026-11-18** · [Teloplex-Inc/reflex](https://github.com/Teloplex-Inc/reflex) (Distillation & Adaptive Computation)
+- **2026-11-18** · [nosial/FederationJevGuard](https://github.com/nosial/FederationJevGuard) (Judge / Verifier)
+- **2026-11-18** · [ooo-hq/zils-agent-skills](https://github.com/ooo-hq/zils-agent-skills) (Distillation & Adaptive Computation)
+- **2026-11-18** · [DialogWright/dialogwright](https://github.com/DialogWright/dialogwright) (Actor)
+- **2026-11-18** · [Blackteaxx/DecisionForge](https://github.com/Blackteaxx/DecisionForge) (Distillation & Adaptive Computation)
+- **2026-11-18** · [aishwary-dongre/jev-xray](https://github.com/aishwary-dongre/jev-xray) (Calibration & Reliability)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (48)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (36)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (12)
-- [🤖 Roles in Agents](#-roles-in-agents) (53)
-  - [Actor](#actor) (25)
-  - [Judge / Verifier](#judge--verifier) (27)
+- [🧠 Models & Methods](#-models--methods) (54)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (39)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (15)
+- [🤖 Roles in Agents](#-roles-in-agents) (60)
+  - [Actor](#actor) (26)
+  - [Judge / Verifier](#judge--verifier) (33)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (9)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (2)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (50)
-  - [Capability Spectrum](#capability-spectrum) (25)
-  - [Calibration & Reliability](#calibration--reliability) (25)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (53)
+  - [Capability Spectrum](#capability-spectrum) (26)
+  - [Calibration & Reliability](#calibration--reliability) (27)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (4)
 - [Legend](#legend)
@@ -61,12 +61,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (36)</b></summary>
+<summary><b>Distillation & Adaptive Computation (39)</b></summary>
 
 - **[MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992)**  
   Fan Zhang, Hao Wu, Jinyang Wu, Hongyu Qu, et al. · *Preprint* · 2026-11-16 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.20992)]  
   MedJev maps medical images, questions and candidate answers to decisions in one multimodal forward pass. It removes the upper language layers and generative output, and adds a query-key decision head with an MLP residual. MedJev-4B, built on Qwen3.5-4B, gains 7.93% absolute accuracy and 6.04x end-to-end speedup across four medical benchmarks.
+
+- **[Teloplex-Inc/reflex](https://github.com/Teloplex-Inc/reflex)**  
+  Teloplex-Inc · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/Teloplex-Inc/reflex)] ![GitHub stars](https://img.shields.io/github/stars/Teloplex-Inc/reflex?style=social)  
+  Open learning layer for agent stacks. Reads agent traces into a local ledger, finds recurring work, and is designed to move it to code and small calibrated decision models once outcome evidence supports it. Trace ledger, importers and analysis are built; decision models run in shadow. Pre-1.0.
+
+- **[ooo-hq/zils-agent-skills](https://github.com/ooo-hq/zils-agent-skills)**  
+  ooo-hq · *GitHub* · 2026-11-14 · `💻 code / results`  
+  [[Code](https://github.com/ooo-hq/zils-agent-skills)] ![GitHub stars](https://img.shields.io/github/stars/ooo-hq/zils-agent-skills?style=social)  
+  Claude Code and Cursor plugin with zils-fit and zils-train skills, plus an MCP server. It finds decision calls in a repository, measures Zils on them, prepares data, trains a custom Zils decision model under an approved cost limit, and calls it.
 
 - **[UltraBERT-JEV: Encoder models for System One Applications](https://arxiv.org/abs/2611.17867)**  
   Astarag Mohapatra · *Preprint* · 2026-11-13 · `📝 preprint`  
@@ -82,6 +92,11 @@ Models that make structured, probabilistic choices among query-specified options
   Minh-Anh Nguyen · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.16321)] [[Code](https://github.com/minhkks/NestOne)]  
   Finds decision information concentrated in intermediate layers, with the final six layers removable without loss. Proposes NestOne, which jointly trains a full model with prefix sub-models sharing a decision head via self-distillation, plus a gate at each exit. Matches or outperforms independently trained models at every depth across seven decision benchmarks.
+
+- **[Blackteaxx/DecisionForge](https://github.com/Blackteaxx/DecisionForge)**  
+  Blackteaxx · *GitHub* · 2026-11-12 · `💻 code / results`  
+  [[Code](https://github.com/Blackteaxx/DecisionForge)] ![GitHub stars](https://img.shields.io/github/stars/Blackteaxx/DecisionForge?style=social)  
+  Turns a decision scenario into JEV-format Choice, Noul and Score data with checker-based repair, trains native decision models (Unsloth, ms-swift, Laya, OpenJev) and evaluates them against Jev, LLM2Jev, AnyJev and chat baselines over 7 domains and 15 benchmarks. Driven by coding-agent skills.
 
 - **[Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models](https://arxiv.org/abs/2611.15592)**  
   Ritvik Rastogi · *Preprint* · 2026-11-11 · `📝 preprint`  
@@ -248,12 +263,27 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (12)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (15)</b></summary>
+
+- **[allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya)**  
+  allenporter · *GitHub* · 2026-11-17 · `💻 code / results`  
+  [[Code](https://github.com/allenporter/home-assistant-laya)] ![GitHub stars](https://img.shields.io/github/stars/allenporter/home-assistant-laya?style=social)  
+  Home Assistant Assist conversation agent on Laya, a non-autoregressive decision model, scoring intents and exposed entities in one forward pass locally. Compound or open-ended requests escalate to a fallback LLM. Reports about 100–250 ms on GPU in the full Assist pipeline.
+
+- **[ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider)**  
+  ziptie-soft · *GitHub* · 2026-11-17 · `💻 code / results`  
+  [[Code](https://github.com/ziptie-soft/local-decider)] ![GitHub stars](https://img.shields.io/github/stars/ziptie-soft/local-decider?style=social)  
+  Local gateway where a small System One decision model answers routine coding-agent questions: permission prompts, command risk, model routing and turn outcomes. YAML policies turn confident answers into actions; uncertain cases fall through to the user or large model. Works with Paseo, Claude Code and Codex; policies start in shadow mode.
 
 - **[The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961)**  
   Zhengxu Yu, Ke Xu, Meng Fang, Haitham Ammar, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.16961)] [[Code](https://github.com/zhengxuyu/HDM-code)]  
   A hybrid decision model where one frozen backbone serves a zero-token fast mode and full autoregressive reasoning, chosen by a self-routing block estimating the value of thinking. On JevBench HDM-4B scores 0.857 vs Jev's 0.851 at median 0.179 s vs 0.652 s; on MiniWoB HDM-27B cuts token cost by 80.1%.
+
+- **[Xunzhuo/dsh-system-one-plugin](https://github.com/Xunzhuo/dsh-system-one-plugin)**  
+  Xunzhuo · *GitHub* · 2026-11-12 · `💻 code / results`  
+  [[Code](https://github.com/Xunzhuo/dsh-system-one-plugin)] ![GitHub stars](https://img.shields.io/github/stars/Xunzhuo/dsh-system-one-plugin?style=social)  
+  @vllm-sr/dsh plugin for DeepSeek Harness. Fast decision models triage requests, guard risky tool calls, shield and mask data and check each step, while vllm-sr/auto acts as System Two. Demo cards show triage of an unclear request and a guard score of 2.00 of 3 on a dangerous command.
 
 - **[LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](https://arxiv.org/abs/2611.11234)**  
   Yu Liu, Xingbang Du · *Preprint* · 2026-11-08 · `📝 preprint`  
@@ -319,7 +349,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (25)</b></summary>
+<summary><b>Actor (26)</b></summary>
 
 - **[System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053)**  
   Eleftherios Tzanis, Michail E. Klontzas · *Preprint* · 2026-11-16 · `📝 preprint`  
@@ -335,6 +365,11 @@ Models that make structured, probabilistic choices among query-specified options
   TianTian2005cn · *GitHub* · 2026-11-13 · `💻 code / results`  
   [[Code](https://github.com/TianTian2005cn/structured-decision-workflows)] ![GitHub stars](https://img.shields.io/github/stars/TianTian2005cn/structured-decision-workflows?style=social)  
   Replication code, frozen protocols and per-item results for a paper evaluating structured decision models in multi-tool agent workflows. Includes a decision pipeline with constraint-aware decoding, pre-registered one-shot tests on two workflow domains, frontier-planner and open-weights baselines, and request caches for offline reproduction.
+
+- **[DialogWright/dialogwright](https://github.com/DialogWright/dialogwright)**  
+  DialogWright · *GitHub* · 2026-11-13 · `💻 code / results`  
+  [[Code](https://github.com/DialogWright/dialogwright)] ![GitHub stars](https://img.shields.io/github/stars/DialogWright/dialogwright?style=social)  
+  TypeScript framework for voice and chat agents. A fast decision model answers typed questions about what the caller said, every spoken line is pre-approved, code decides next steps, and each action passes a policy gate with a hash-chained audit log. Ships a clinic example with regression and adversarial suites.
 
 - **[Track or Follow? A Jev-Compatible Multi-Agent Trading System When Web News Lags the Market](https://arxiv.org/abs/2611.10414)**  
   Yebo Feng, Guangyan Gan, Liangrui Pan, Ruichao Liang, et al. · *Preprint* · 2026-11-07 · `📝 preprint`  
@@ -451,7 +486,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (27)</b></summary>
+<summary><b>Judge / Verifier (33)</b></summary>
+
+- **[brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene)**  
+  brianbell-x · *GitHub* · 2026-11-18 · `💻 code / results`  
+  [[Code](https://github.com/brianbell-x/codehygiene)] ![GitHub stars](https://img.shields.io/github/stars/brianbell-x/codehygiene?style=social)  
+  A 23.84 KiB, 1.58-bit System One model for code readability. 35 ternary tensors are compiled deterministically without training data or gradient descent and run in NumPy or the browser across 20+ languages. Outputs a score, archetype probabilities and line-level squiggles; includes an rl_reward for GRPO/PPO loops.
+
+- **[factbag/factbag](https://github.com/factbag/factbag)**  
+  factbag · *GitHub* · 2026-11-18 · `💻 code / results`  
+  [[Code](https://github.com/factbag/factbag)] ![GitHub stars](https://img.shields.io/github/stars/factbag/factbag?style=social)  
+  TypeScript library where Jev assesses whether document passages support, contradict or are irrelevant to declared claims. Assessments become evidence in a knowledge base with user rules; conclusions can be true, false, conflicted or unknown, with source passages retained. Early alpha.
 
 - **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
   psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
@@ -467,6 +512,11 @@ Models that make structured, probabilistic choices among query-specified options
   hersh-gupta · *GitHub* · 2026-11-14 · `💻 code / results`  
   [[Code](https://github.com/hersh-gupta/agent-safety-judges)] ![GitHub stars](https://img.shields.io/github/stars/hersh-gupta/agent-safety-judges?style=social)  
   Tests untuned Clef 27B as a one-pass judge of agent traces with four yes/no questions. AUROC is 0.909 on ControlArena (7,500 traces), 0.882 and 0.916 on two ATBench questions (1,000 traces) and 0.783 on MALT (172 runs). Reports length and bag-of-words baselines, and a tuned adapter that helped on one question of four.
+
+- **[nosial/FederationJevGuard](https://github.com/nosial/FederationJevGuard)**  
+  nosial · *GitHub* · 2026-11-14 · `💻 code / results`  
+  [[Code](https://github.com/nosial/FederationJevGuard)] ![GitHub stars](https://img.shields.io/github/stars/nosial/FederationJevGuard?style=social)  
+  FederationLib plugin that reviews reports, evidence, entities and content scans with a System One model, by default Jev, to combat spam and scams. It closes reports, classifies evidence and temporarily blacklists repeat offenders only when the model is confident and its answers agree.
 
 - **[LEASH: Stay Safe in Agentic Robotics](https://arxiv.org/abs/2611.14115)**  
   Xi'an Jiaotong-Liverpool University; Duke Kunshan University · *Preprint* · 2026-11-10 · `📝 preprint`  
@@ -503,6 +553,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/tractian/talos)] ![GitHub stars](https://img.shields.io/github/stars/tractian/talos?style=social)  
   An open System One model in a single gate for Modbus and OPC UA requests from agents and humans, deciding allow, cache, defer or deny in about 5 ms on a laptop CPU. On an unseen plant type and three unseen agent types it catches 98% of bad requests with 0.6% good requests blocked.
 
+- **[mani-aiml/jev-demos](https://github.com/mani-aiml/jev-demos)**  
+  mani-aiml · *GitHub* · 2026-10-19 · `💻 code / results`  
+  [[Code](https://github.com/mani-aiml/jev-demos)] ![GitHub stars](https://img.shields.io/github/stars/mani-aiml/jev-demos?style=social)  
+  Demo folders for Jev and other System One models. Jev and Laya grade the same 500 AI-written answers zero-shot, then Laya and Strands Decider 2B are fine-tuned on the same split. Also covers prompt injection of a review gate (Jev vs Claude Haiku 4.5) and a listing-photo checker.
+
 - **[StopLoss: Teaching Agents to Predict Failure and Stop Early](https://arxiv.org/abs/2610.25525)**  
   Jiarong Liang, Xueguang Ma, Dongfu Jiang, Yuxuan Zhang, et al. · *Preprint* · 2026-10-18 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.25525)] [[Code](https://github.com/TIGER-AI-Lab/StopLoss)]  
@@ -512,6 +567,11 @@ Models that make structured, probabilistic choices among query-specified options
   atvari-eu · *GitHub* · 2026-10-17 · `💻 code / results`  
   [[Code](https://github.com/atvari-eu/opencode-decisions)] ![GitHub stars](https://img.shields.io/github/stars/atvari-eu/opencode-decisions?style=social)  
   OpenCode plugin that connects System One decision-model judgments (default model Jev) to agent sessions. Covers screening tool results for junk and prompt injection, judgment tools, model routing, done-checks, approvals, semantic search and verdict-based context compaction. No benchmark numbers reported.
+
+- **[DelvisorLabs/Pyro](https://github.com/DelvisorLabs/Pyro)**  
+  DelvisorLabs · *GitHub* · 2026-10-17 · `💻 code / results`  
+  [[Code](https://github.com/DelvisorLabs/Pyro)] ![GitHub stars](https://img.shields.io/github/stars/DelvisorLabs/Pyro?style=social)  
+  Self-hosted monitoring harness for System One models. Policies combine pattern checks with semantic questions answered by TypeSafe and return allow, review or block. Includes a CLI, a dashboard with policy playground and trace view, an evaluation lab, a review inbox and an API.
 
 - **[Jev-as-a-Judge for Brazilian Portuguese Information Retrieval: Relevance Assessment and Reranking](https://arxiv.org/abs/2610.23346)**  
   Leandro Carísio Fernandes, Jayr Pereira · *Preprint* · 2026-10-16 · `📝 preprint`  
@@ -572,6 +632,11 @@ Models that make structured, probabilistic choices among query-specified options
   clouatre-labs · *GitHub* · 2026-09-20 · `💻 code / results`  
   [[Code](https://github.com/clouatre-labs/decisions-judge-mcp)] ![GitHub stars](https://img.shields.io/github/stars/clouatre-labs/decisions-judge-mcp?style=social)  
   MCP server that gives agents typed decisions about JSON application state in one request: yes/no probability (noul), choice among options, and score on ordered levels. Backed by the TypeSafe System One model (Jev) through its SDK, with an optional Cloudflare Workers AI provider. Includes a fallback envelope when the model is unreachable.
+
+- **[theyashwanthsai/jevals](https://github.com/theyashwanthsai/jevals)**  
+  theyashwanthsai · *GitHub* · 2026-09-18 · `💻 code / results`  
+  [[Code](https://github.com/theyashwanthsai/jevals)] ![GitHub stars](https://img.shields.io/github/stars/theyashwanthsai/jevals?style=social)  
+  Eval framework that grades saved LLM or agent output against code-defined yes/no, choice and score checks using Jev, returning a confidence with each result. Low-confidence results can be routed to a human or larger model. Research preview; 32 answers cost about $0.0002.
 
 - **[thruwire/foreman](https://github.com/thruwire/foreman)**  
   thruwire · *GitHub* · 2026-09-17 · `💻 code / results`  
@@ -672,12 +737,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (25)</b></summary>
+<summary><b>Capability Spectrum (26)</b></summary>
 
 - **[decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench)**  
   decido-ai · *GitHub* · 2026-11-17 · `💻 code / results`  
   [[Code](https://github.com/decido-ai/browser-agent-decision-bench)] ![GitHub stars](https://img.shields.io/github/stars/decido-ai/browser-agent-decision-bench?style=social)  
   Replays 1,500 human-recorded Multimodal-Mind2Web steps through Jev Ultrafast's request builder and scores whether a decision model picks the recorded operation and element. Step accuracy: Decido-1 (web-trained) 78.6, Jev 1.14 59.9, Jev 1.13 54.4, Decido-1 (released) 42.5. Includes bootstrap confidence intervals.
+
+- **[Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949)**  
+  Md Tahmid Rahman Laskar, Xue-Yong Fu, Shashi Bhushan TN · *Preprint* · 2026-11-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.22949)]  
+  Compares nine decision models with thirteen generative LLMs, zero-shot, on eight contact center use cases (six classification, two judging). Many decision models match frontier LLMs on classification. Most rarely choose the no-answer option. Judging quality drops sharply for smaller models, which also show more position bias.
 
 - **[A First Look at System One Decision Models for Malware Detection](https://arxiv.org/abs/2611.20699)**  
   Pier Mattia Basciano, Giovanni Farina, Salvatore Monteleone · *Preprint* · 2026-11-16 · `📝 preprint`  
@@ -804,12 +874,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (25)</b></summary>
+<summary><b>Calibration & Reliability (27)</b></summary>
+
+- **[webtyp/agenteval](https://github.com/webtyp/agenteval)**  
+  webtyp · *GitHub* · 2026-11-16 · `💻 code / results`  
+  [[Code](https://github.com/webtyp/agenteval)] ![GitHub stars](https://img.shields.io/github/stars/webtyp/agenteval?style=social)  
+  Go framework that runs each agent scenario N times against local models (a decision model as decider, a small writer model) and reports a success rate. Deterministic checks plus a local decision-model judge score each run; scenarios set a minimum pass count.
 
 - **[S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937)**  
   Kaixiang Wang, Junjie Li, Zhaojiacheng Zhou, Jiong Lou, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.16937)]  
   A self-evolving attack framework that perturbs untrusted fields through contract-aware evidence channels and distills verified flips into experience cards. Across four benchmarks and three S1 models it reaches 71.99% mean ASR and 57.47% high-confidence ASR on jev-1.14, and up to 24.00% end-to-end agent violations.
+
+- **[aishwary-dongre/jev-xray](https://github.com/aishwary-dongre/jev-xray)**  
+  aishwary-dongre · *GitHub* · 2026-11-12 · `💻 code / results`  
+  [[Code](https://github.com/aishwary-dongre/jev-xray)] [[Project](https://aishwary-dongre.github.io/jev-xray/)] ![GitHub stars](https://img.shields.io/github/stars/aishwary-dongre/jev-xray?style=social)  
+  Decision forensics for System One models: ablates parts of the state, re-asks the same typed question and measures answer shifts, with leave-one-out and Shapley estimators and a request ledger. On a support ticket, a hosted decision model answered 0.988, and 0.963 with the whole message deleted.
 
 - **[Can the Confidence and Decisions of System 1 Models Be Trusted? An Explainability and Perturbation Audit of Jev-Style Decision Models](https://arxiv.org/abs/2611.12521)**  
   Julien Delaunay · *Preprint* · 2026-11-09 · `📝 preprint`  
