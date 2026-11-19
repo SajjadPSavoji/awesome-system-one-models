@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-183-blue)
+![Entries](https://img.shields.io/badge/entries-184-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,6 +21,7 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
 - **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
 - **2026-11-18** · [Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision) (Judge / Verifier)
+- **2026-11-18** · [Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700) (Actor)
 - **2026-11-18** · [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949) (Capability Spectrum)
 - **2026-11-18** · [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) (Hybrid Fast/Slow Decision Making)
 - **2026-11-18** · [ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider) (Hybrid Fast/Slow Decision Making)
@@ -29,15 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-18** · [nosial/FederationJevGuard](https://github.com/nosial/FederationJevGuard) (Judge / Verifier)
 - **2026-11-18** · [ooo-hq/zils-agent-skills](https://github.com/ooo-hq/zils-agent-skills) (Distillation & Adaptive Computation)
 - **2026-11-18** · [DialogWright/dialogwright](https://github.com/DialogWright/dialogwright) (Actor)
-- **2026-11-18** · [Blackteaxx/DecisionForge](https://github.com/Blackteaxx/DecisionForge) (Distillation & Adaptive Computation)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (55)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (39)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (16)
-- [🤖 Roles in Agents](#-roles-in-agents) (61)
-  - [Actor](#actor) (26)
+- [🤖 Roles in Agents](#-roles-in-agents) (62)
+  - [Actor](#actor) (27)
   - [Judge / Verifier](#judge--verifier) (34)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (9)
@@ -354,7 +354,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (26)</b></summary>
+<summary><b>Actor (27)</b></summary>
+
+- **[Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700)**  
+  University of Pennsylvania; RWTH Aachen University · *Preprint* · 2026-11-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.23700)]  
+  Decision2Care is a text-free clinical agent. A decision model assigns a probability to each permitted EHR action, and fixed rules execute the most probable one. On 546 emergency admissions across 12 diseases it reached 86.5% diagnostic accuracy versus 86.1% for MIRA-v2, with a median of 2.2 s per work-up versus 92-100 s.
 
 - **[System 1 agents: a method for local, reliable and fast agentic AI](https://arxiv.org/abs/2611.21053)**  
   Eleftherios Tzanis, Michail E. Klontzas · *Preprint* · 2026-11-16 · `📝 preprint`  
