@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-184-blue)
+![Entries](https://img.shields.io/badge/entries-187-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-19** · [Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738) (Distillation & Adaptive Computation)
+- **2026-11-19** · [Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](https://arxiv.org/abs/2611.23917) (Judge / Verifier)
+- **2026-11-19** · [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) (Judge / Verifier)
 - **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
 - **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
 - **2026-11-18** · [Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision) (Judge / Verifier)
@@ -27,18 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-18** · [ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider) (Hybrid Fast/Slow Decision Making)
 - **2026-11-18** · [webtyp/agenteval](https://github.com/webtyp/agenteval) (Calibration & Reliability)
 - **2026-11-18** · [Teloplex-Inc/reflex](https://github.com/Teloplex-Inc/reflex) (Distillation & Adaptive Computation)
-- **2026-11-18** · [nosial/FederationJevGuard](https://github.com/nosial/FederationJevGuard) (Judge / Verifier)
-- **2026-11-18** · [ooo-hq/zils-agent-skills](https://github.com/ooo-hq/zils-agent-skills) (Distillation & Adaptive Computation)
-- **2026-11-18** · [DialogWright/dialogwright](https://github.com/DialogWright/dialogwright) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (55)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (39)
+- [🧠 Models & Methods](#-models--methods) (56)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (40)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (16)
-- [🤖 Roles in Agents](#-roles-in-agents) (62)
+- [🤖 Roles in Agents](#-roles-in-agents) (64)
   - [Actor](#actor) (27)
-  - [Judge / Verifier](#judge--verifier) (34)
+  - [Judge / Verifier](#judge--verifier) (36)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (9)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -61,7 +61,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (39)</b></summary>
+<summary><b>Distillation & Adaptive Computation (40)</b></summary>
+
+- **[Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738)**  
+  National University of Singapore · *Preprint* · 2026-11-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.24738)] [[Code](https://github.com/Carol-lyh/Jeveration)]  
+  Builds on a frozen vision-language model and conditions all positions on a shared random state, so one checkpoint does text-to-image, image-to-image and dense prediction, each in one forward pass. Generates a 512x512 image in 78 ms, up to 122x faster than existing unified models, with competitive image quality.
 
 - **[MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992)**  
   Fan Zhang, Hao Wu, Jinyang Wu, Hongyu Qu, et al. · *Preprint* · 2026-11-16 · `📝 preprint`  
@@ -496,7 +501,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (34)</b></summary>
+<summary><b>Judge / Verifier (36)</b></summary>
 
 - **[brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene)**  
   brianbell-x · *GitHub* · 2026-11-18 · `💻 code / results`  
@@ -513,6 +518,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/Tusharaws/jepa-agent-decision)] ![GitHub stars](https://img.shields.io/github/stars/Tusharaws/jepa-agent-decision?style=social)  
   Tests whether judging a JEPA-style predicted tool result beats judging the call alone, on ALFWorld and AgentProcessBench. On held-out tau2, AUC rises from 0.489 to 0.662 with CLM-style heads and from 0.724 to 0.827 with a plain MLP. On ALFWorld, a learned selector raises games won from 63.4% to 72.4%.
 
+- **[Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](https://arxiv.org/abs/2611.23917)**  
+  Hanqi Mao, Jiajun Fan, Ruihan Guo, Shuaike Shen, et al. · *Preprint* · 2026-11-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.23917)]  
+  Training-free judge: a general decision model, with the screenshot in view, gives each candidate step from a small draft model a probability of being right in one forward pass. The best candidate is kept above a threshold, otherwise the large model writes the step. On web, mobile and embodied agents, a 2B draft is at least as accurate as its 8B target.
+
 - **[psantillan/uniselector](https://github.com/psantillan/uniselector)**  
   psantillan · *GitHub* · 2026-11-16 · `💻 code / results`  
   [[Code](https://github.com/psantillan/uniselector)] ![GitHub stars](https://img.shields.io/github/stars/psantillan/uniselector?style=social)  
@@ -522,6 +532,11 @@ Models that make structured, probabilistic choices among query-specified options
   Daisuke Kikuta · *Preprint* · 2026-11-16 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.21155)] [[Code](https://github.com/ntt-dkiku/llm-edit-recommendation)]  
   Introduces EditRecBench, built from WildChat-4.8M logs, for predicting user edit requests to LLM agent artifacts. Adds decision model-based gating that filters predictions unlikely to be correct. The trained model outperforms existing decision models and raises pass@5 among shown suggestions by 12-25 points at a gating threshold.
+
+- **[Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478)**  
+  University of Science and Technology of China (USTC) · *Preprint* · 2026-11-16 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.21478)] [[Code](https://github.com/imlrz/Jetriever)]  
+  Replaces similarity search with full-pool utility scoring: the Jev decision model gives each stored memory a probability of being useful. On InMind's 125 indirect-query tasks the gold exchange ranks first in 84.8% of cases (1.6% for BM25), with 76.0% end-to-end Application. MemoryAgentBench four-dimension average rises from 44.3% to 55.4%.
 
 - **[hersh-gupta/agent-safety-judges](https://github.com/hersh-gupta/agent-safety-judges)**  
   hersh-gupta · *GitHub* · 2026-11-14 · `💻 code / results`  
