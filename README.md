@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-192-blue)
+![Entries](https://img.shields.io/badge/entries-195-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -22,27 +22,27 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
 - **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
 - **2026-11-20** · [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) (Hybrid Fast/Slow Decision Making)
+- **2026-11-20** · [nace-ai/langchain-nace](https://github.com/nace-ai/langchain-nace) (APIs & Specifications)
+- **2026-11-20** · [aws-samples/sample-decision-models-on-amazon-eks](https://github.com/aws-samples/sample-decision-models-on-amazon-eks) (Hybrid Fast/Slow Decision Making)
+- **2026-11-20** · [romain-cll/reflex-rag](https://github.com/romain-cll/reflex-rag) (Judge / Verifier)
 - **2026-11-20** · [OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) (Foundations and Related Fields)
 - **2026-11-19** · [Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738) (Distillation & Adaptive Computation)
 - **2026-11-19** · [Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](https://arxiv.org/abs/2611.23917) (Judge / Verifier)
 - **2026-11-19** · [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) (Judge / Verifier)
 - **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
-- **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
-- **2026-11-18** · [Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision) (Judge / Verifier)
-- **2026-11-18** · [Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (58)
+- [🧠 Models & Methods](#-models--methods) (59)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (40)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (18)
-- [🤖 Roles in Agents](#-roles-in-agents) (65)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (19)
+- [🤖 Roles in Agents](#-roles-in-agents) (66)
   - [Actor](#actor) (28)
-  - [Judge / Verifier](#judge--verifier) (36)
+  - [Judge / Verifier](#judge--verifier) (37)
   - [Teacher for RL](#teacher-for-rl) (1)
-- [⚙️ Inference Systems](#-inference-systems) (9)
+- [⚙️ Inference Systems](#-inference-systems) (10)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
-  - [APIs & Specifications](#apis--specifications) (2)
+  - [APIs & Specifications](#apis--specifications) (3)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (54)
   - [Capability Spectrum](#capability-spectrum) (26)
   - [Calibration & Reliability](#calibration--reliability) (28)
@@ -268,7 +268,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (18)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (19)</b></summary>
 
 - **[Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363)**  
   Zeming Yu, Huamin Ma, Yingyu Chen, Yuan Sun, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
@@ -314,6 +314,11 @@ Models that make structured, probabilistic choices among query-specified options
   semantic-router · *GitHub* · 2026-11-03 · `💻 code / results`  
   [[Code](https://github.com/semantic-router/dsh-system-one-plugin)] ![GitHub stars](https://img.shields.io/github/stars/semantic-router/dsh-system-one-plugin?style=social)  
   Plugin for DeepSeek Harness that adds a System One layer of fast decision models to the agent loop. They triage requests, guard tool calls, shield, mask and check each step, while System Two (vllm-sr/auto) does the slower reasoning. Distributed as an npm package with a live demo.
+
+- **[aws-samples/sample-decision-models-on-amazon-eks](https://github.com/aws-samples/sample-decision-models-on-amazon-eks)**  
+  AWS · *GitHub* · 2026-10-26 · `💻 code / results`  
+  [[Code](https://github.com/aws-samples/sample-decision-models-on-amazon-eks)] ![GitHub stars](https://img.shields.io/github/stars/aws-samples/sample-decision-models-on-amazon-eks?style=social)  
+  Sample that runs the Strands Decider 2B decision model on Amazon EKS Auto Mode, on Graviton or optional GPU nodes. A Strands triage agent escalates low-confidence answers to Amazon Bedrock. Reported on the routing-100 test set: 0.81 route accuracy, about 0.47 s per decision on CPU and about 0.16 s on an A10G GPU.
 
 - **[CovNav: Conformal Prediction-Guided Adaptive Inference for Object Goal Navigation](https://arxiv.org/abs/2610.27677)**  
   Pengying Wu, Zhejia Wen, Kang Ding, Kangjie Zhou, et al. · *Preprint* · 2026-10-20 · `📝 preprint`  
@@ -516,7 +521,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (36)</b></summary>
+<summary><b>Judge / Verifier (37)</b></summary>
 
 - **[brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene)**  
   brianbell-x · *GitHub* · 2026-11-18 · `💻 code / results`  
@@ -648,6 +653,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/madxmike/gallant)] ![GitHub stars](https://img.shields.io/github/stars/madxmike/gallant?style=social)  
   A customizable Go CLI linter that uses decision models (Jev, Clef and other System One models) to apply fuzzy rules to code, documents and other text files, with provider and rule configuration.
 
+- **[romain-cll/reflex-rag](https://github.com/romain-cll/reflex-rag)**  
+  romain-cll · *GitHub* · 2026-10-08 · `💻 code / results`  
+  [[Code](https://github.com/romain-cll/reflex-rag)] ![GitHub stars](https://img.shields.io/github/stars/romain-cll/reflex-rag?style=social)  
+  Replaces the LLM judge in an agent retrieval loop with a system-one decision model (Jev). On a 60-question held-out test split, it matches the Claude Haiku 5.5 low-effort loop (86.8% context complete). Median retrieval is about 10x faster (0.68 s vs 6.45 s) and 58% cheaper. Includes evals, traces and a measured fallback fix.
+
 - **[everafterlabs/jes](https://github.com/everafterlabs/jes)**  
   everafterlabs · *GitHub* · 2026-09-29 · `💻 code / results`  
   [[Code](https://github.com/everafterlabs/jes)] ![GitHub stars](https://img.shields.io/github/stars/everafterlabs/jes?style=social)  
@@ -761,12 +771,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (2)</b></summary>
+<summary><b>APIs & Specifications (3)</b></summary>
 
 - **[opensystemoneorg/opensystemone](https://github.com/opensystemoneorg/opensystemone)**  
   opensystemoneorg · *GitHub* · 2026-11-07 · `💻 code / results`  
   [[Code](https://github.com/opensystemoneorg/opensystemone)] ![GitHub stars](https://img.shields.io/github/stars/opensystemoneorg/opensystemone?style=social)  
   Open specification for System One model APIs: a request/response contract (model, state, questions, assets) with decision and extraction question types, dated immutable releases, standard errors and file assets. A superset of TypeSafe's format. Includes a conformance suite that checks a live endpoint.
+
+- **[nace-ai/langchain-nace](https://github.com/nace-ai/langchain-nace)**  
+  Nace · *GitHub* · 2026-10-29 · `💻 code / results`  
+  [[Code](https://github.com/nace-ai/langchain-nace)] ![GitHub stars](https://img.shields.io/github/stars/nace-ai/langchain-nace?style=social)  
+  LangChain integration for Drex, Nace's decision models. It provides a classifier, router, LangGraph edge and agent middleware. Drex answers typed questions (yes/no, choice, score) with a probability for every option instead of generated text. Used to route requests, pick models, or check tool calls before they run.
 
 - **[elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions)**  
   elbruno · *GitHub* · 2026-09-22 · `💻 code / results`  
