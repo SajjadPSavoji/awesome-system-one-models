@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-187-blue)
+![Entries](https://img.shields.io/badge/entries-192-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-20** · [MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557) (Calibration & Reliability)
+- **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
+- **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
+- **2026-11-20** · [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) (Hybrid Fast/Slow Decision Making)
+- **2026-11-20** · [OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) (Foundations and Related Fields)
 - **2026-11-19** · [Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738) (Distillation & Adaptive Computation)
 - **2026-11-19** · [Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](https://arxiv.org/abs/2611.23917) (Judge / Verifier)
 - **2026-11-19** · [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) (Judge / Verifier)
@@ -25,29 +30,24 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-18** · [factbag/factbag](https://github.com/factbag/factbag) (Judge / Verifier)
 - **2026-11-18** · [Tusharaws/jepa-agent-decision](https://github.com/Tusharaws/jepa-agent-decision) (Judge / Verifier)
 - **2026-11-18** · [Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700) (Actor)
-- **2026-11-18** · [Can Decision Models Replace LLMs in Real-World Contact Center Classification and Judging Tasks?](https://arxiv.org/abs/2611.22949) (Capability Spectrum)
-- **2026-11-18** · [allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya) (Hybrid Fast/Slow Decision Making)
-- **2026-11-18** · [ziptie-soft/local-decider](https://github.com/ziptie-soft/local-decider) (Hybrid Fast/Slow Decision Making)
-- **2026-11-18** · [webtyp/agenteval](https://github.com/webtyp/agenteval) (Calibration & Reliability)
-- **2026-11-18** · [Teloplex-Inc/reflex](https://github.com/Teloplex-Inc/reflex) (Distillation & Adaptive Computation)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (56)
+- [🧠 Models & Methods](#-models--methods) (58)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (40)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (16)
-- [🤖 Roles in Agents](#-roles-in-agents) (64)
-  - [Actor](#actor) (27)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (18)
+- [🤖 Roles in Agents](#-roles-in-agents) (65)
+  - [Actor](#actor) (28)
   - [Judge / Verifier](#judge--verifier) (36)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (9)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (2)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (53)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (54)
   - [Capability Spectrum](#capability-spectrum) (26)
-  - [Calibration & Reliability](#calibration--reliability) (27)
+  - [Calibration & Reliability](#calibration--reliability) (28)
 - [🧪 Speech & Audio](#-speech--audio) (1)
-- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (4)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -268,7 +268,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (16)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (18)</b></summary>
+
+- **[Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363)**  
+  Zeming Yu, Huamin Ma, Yingyu Chen, Yuan Sun, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.25363)]  
+  LoopRoute lets the decision model act by default and hands control to an LLM when recurring state-action pairs signal a stall, then returns control. It needs no training or confidence calibration. Across three benchmarks and seven LLMs, mean gains over standalone Jev are 21.0% (ALFWorld), 60.1% (MapReader) and 30.1% (TextWorld cooking).
+
+- **[FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071)**  
+  Meenakshi Rajpurohit, Anna Phan, Ravikumar Komandur Narayanan, Gunanidhi Ramakrishnan, et al. · *Preprint* · 2026-11-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.25071)] [[Code](https://github.com/SJSU-CMPE259/AI-Stock-Research-and-Earnings-Assistant)]  
+  A financial QA prototype where a compact typed-decision model (Laya) routes questions and screens advice requests, Python computes numbers, and Mistral-7B writes cited answers. In live experiments Laya routed better than Mistral-7B (0.85 vs. 0.52; overall 0.86 vs. 0.68). DeepSeek-R1-8B decided better (0.79 vs. 0.68) but about 9.9 times more slowly.
 
 - **[allenporter/home-assistant-laya](https://github.com/allenporter/home-assistant-laya)**  
   allenporter · *GitHub* · 2026-11-17 · `💻 code / results`  
@@ -359,7 +369,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (27)</b></summary>
+<summary><b>Actor (28)</b></summary>
+
+- **[System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007)**  
+  Alibaba Token Foundry · *Preprint* · 2026-11-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.26007)]  
+  A decision model maps visual observations to structured judgments and a decision tree converts them to timed actions online. Offline, reasoning agents revise prompts and tree and train the model. With a 27B decision model, mean Snake score rises from 1.30 to 7.35. Also tested in Zenless Zone Zero and Black Myth: Wukong.
 
 - **[Auditable Clinical Support with Decision Agents](https://arxiv.org/abs/2611.23700)**  
   University of Pennsylvania; RWTH Aachen University · *Preprint* · 2026-11-18 · `📝 preprint`  
@@ -904,7 +919,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (27)</b></summary>
+<summary><b>Calibration & Reliability (28)</b></summary>
+
+- **[MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557)**  
+  Jinzhe Li, Qi Wang, Dandan Guo, Li Liu, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.26557)]  
+  Evaluates 13 models on 5,323 original instances from nine public datasets and 11 task scenarios, using six paired interventions (option order, option label, external judgment, image-text description, irrelevant information, rating scale). Decision models are more stable than their backbones under option-label, irrelevant-information and rating-scale changes in all seven pairs.
 
 - **[webtyp/agenteval](https://github.com/webtyp/agenteval)**  
   webtyp · *GitHub* · 2026-11-16 · `💻 code / results`  
@@ -1062,12 +1082,17 @@ Models that make structured, probabilistic choices among query-specified options
 *Earlier work the field builds on.*
 
 <details>
-<summary><b>4 entries</b></summary>
+<summary><b>5 entries</b></summary>
 
 - **[The Hitchhiker's Guide to System 1 Models: Fast Decision-Making Beyond LLMS](https://arxiv.org/abs/2610.33775)**  
   Haggai Roitman · *Preprint* · 2026-10-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.33775)]  
   A practitioner-oriented guide proposing a five-family taxonomy (encoder classifiers, reward models, non-autoregressive decision engines, contrastive decision models, extraction models). Covers calibration theory, RLCD, System 1 + System 2 cascades, 18 application domains and 190 references.
+
+- **[OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers)**  
+  OmniJev · *GitHub* · 2026-09-28 · `💻 code / results`  
+  [[Code](https://github.com/OmniJev/awesome-jev-papers)] ![GitHub stars](https://img.shields.io/github/stars/OmniJev/awesome-jev-papers?style=social)  
+  Curated list of research papers on Jev, TypeSafe's System One model, and open models built in its shape. Sections cover surveys, open decision models, benchmarks, judges, calibration, robustness, agents and applications. README reports 228 papers.
 
 - **[andyrewlee/awesome-system-one](https://github.com/andyrewlee/awesome-system-one)**  
   andyrewlee · *GitHub* · 2026-09-19 · `💻 code / results`  
