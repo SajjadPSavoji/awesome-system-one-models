@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-195-blue)
+![Entries](https://img.shields.io/badge/entries-201-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,31 +18,31 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
+- **2026-11-21** · [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) (Actor)
+- **2026-11-21** · [Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router) (Hybrid Fast/Slow Decision Making)
+- **2026-11-21** · [JEV InvariantOne: Order-Equivariant Decision Model & Zero-Bias Action Routing for AI Agents](https://github.com/tradertanmay/InvariantOne) (Distillation & Adaptive Computation)
+- **2026-11-21** · [jev-search](https://github.com/AnthonyDavidAdams/jev-search) (Actor)
+- **2026-11-21** · [laya-forge](https://github.com/devjothish/laya-forge) (Distillation & Adaptive Computation)
 - **2026-11-20** · [MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557) (Calibration & Reliability)
 - **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
 - **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
 - **2026-11-20** · [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) (Hybrid Fast/Slow Decision Making)
 - **2026-11-20** · [nace-ai/langchain-nace](https://github.com/nace-ai/langchain-nace) (APIs & Specifications)
 - **2026-11-20** · [aws-samples/sample-decision-models-on-amazon-eks](https://github.com/aws-samples/sample-decision-models-on-amazon-eks) (Hybrid Fast/Slow Decision Making)
-- **2026-11-20** · [romain-cll/reflex-rag](https://github.com/romain-cll/reflex-rag) (Judge / Verifier)
-- **2026-11-20** · [OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers) (Foundations and Related Fields)
-- **2026-11-19** · [Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738) (Distillation & Adaptive Computation)
-- **2026-11-19** · [Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents](https://arxiv.org/abs/2611.23917) (Judge / Verifier)
-- **2026-11-19** · [Jetriever: Shifting Agent Memory Retrieval from Similarity to Utility](https://arxiv.org/abs/2611.21478) (Judge / Verifier)
-- **2026-11-18** · [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) (Judge / Verifier)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (59)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (40)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (19)
-- [🤖 Roles in Agents](#-roles-in-agents) (66)
-  - [Actor](#actor) (28)
+- [🧠 Models & Methods](#-models--methods) (62)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (20)
+- [🤖 Roles in Agents](#-roles-in-agents) (68)
+  - [Actor](#actor) (30)
   - [Judge / Verifier](#judge--verifier) (37)
   - [Teacher for RL](#teacher-for-rl) (1)
-- [⚙️ Inference Systems](#-inference-systems) (10)
+- [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
-  - [APIs & Specifications](#apis--specifications) (3)
+  - [APIs & Specifications](#apis--specifications) (4)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (54)
   - [Capability Spectrum](#capability-spectrum) (26)
   - [Calibration & Reliability](#calibration--reliability) (28)
@@ -61,7 +61,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (40)</b></summary>
+<summary><b>Distillation & Adaptive Computation (42)</b></summary>
 
 - **[Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738)**  
   National University of Singapore · *Preprint* · 2026-11-18 · `📝 preprint`  
@@ -153,6 +153,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Paper](https://arxiv.org/abs/2610.25553)]  
   Describes small, organization-specific decision models with a prefix-tree serialization and block attention mask so answers are invariant to option order and independent of other questions. A first instance trained on real legal documents agrees with the production LLM classifier on 91% of held-out documents.
 
+- **[JEV InvariantOne: Order-Equivariant Decision Model & Zero-Bias Action Routing for AI Agents](https://github.com/tradertanmay/InvariantOne)**  
+  tradertanmay · *GitHub* · 2026-10-17 · `💻 code / results`  
+  [[Code](https://github.com/tradertanmay/InvariantOne)] [[Model](https://huggingface.co/TanmaySah/InvariantOne-v1)] ![GitHub stars](https://img.shields.io/github/stars/tradertanmay/InvariantOne?style=social)  
+  Decision model that encodes each candidate option independently on a Qwen3.5-4B-Base backbone with LoRA and a comparative head, so scores are permutation-equivariant by construction. Audit: distributional TVD 0.000000 across tested permutations; 1.56% top-choice flip rate in tied cases. Output probabilities use a frozen temperature of 1.0091.
+
 - **[MJev-Spatial: System One Spatial Intelligence via Native Attention Matching](https://arxiv.org/abs/2610.22276)**  
   Luozheng Qin, Yuhan Zhu, Changhai Zhou, Qian Qiao, et al. · *Preprint* · 2026-10-15 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.22276)] [[Code](https://github.com/Fr0zenCrane/MJev-Spatial)]  
@@ -238,6 +243,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/adventists-ai/duplexjev)] ![GitHub stars](https://img.shields.io/github/stars/adventists-ai/duplexjev?style=social)  
   DuplexJev-32B and 4B, speech System One models that take raw audio and return typed decisions (turn end, interruption, emotion) in one forward pass via a single-token readout from a frozen speech LLM, served with vLLM. Reports 10 decisions in 92 ms and Pipecat and LiveKit plugins.
 
+- **[laya-forge](https://github.com/devjothish/laya-forge)**  
+  devjothish · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/devjothish/laya-forge)] [[Model](https://huggingface.co/Jojoarumugam/laya-agentguard)] ![GitHub stars](https://img.shields.io/github/stars/devjothish/laya-forge?style=social)  
+  One-command loop to fine-tune, temperature-calibrate and threshold-fit Laya, an open-weights System One model, on your own decisions. A gate against stock Laya on a holdout fails the run if the model is not good enough. Exports a checkpoint and a guard that allows, escalates or blocks agent tool calls; laya-agentguard is published.
+
 - **[Shanghua-Gao/RSI-Jev](https://github.com/Shanghua-Gao/RSI-Jev)**  
   Shanghua-Gao · *GitHub* · 2026-09-22 · `💻 code / results`  
   [[Code](https://github.com/Shanghua-Gao/RSI-Jev)] ![GitHub stars](https://img.shields.io/github/stars/Shanghua-Gao/RSI-Jev?style=social)  
@@ -268,7 +278,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (19)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (20)</b></summary>
+
+- **[Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router)**  
+  Leito2 · *GitHub* · 2026-11-20 · `💻 code / results`  
+  [[Code](https://github.com/Leito2/smart-request-router)] ![GitHub stars](https://img.shields.io/github/stars/Leito2/smart-request-router?style=social)  
+  Fintech support router where a calibrated decision model answers confident cases and escalates the rest to a LangGraph agent. SetFit System 1 resolves 53-66% of messages at about 87-88% selective accuracy, p95 about 50 ms. Fine-tuned Laya did not beat SetFit (test coverage 54% vs 66%); a small local LLM as System 2 did not significantly beat System 1.
 
 - **[Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363)**  
   Zeming Yu, Huamin Ma, Yingyu Chen, Yuan Sun, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
@@ -374,7 +389,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (28)</b></summary>
+<summary><b>Actor (30)</b></summary>
+
+- **[karpo-browser](https://github.com/machinepulse-ai/karpo-browser)**  
+  machinepulse-ai · *GitHub* · 2026-11-20 · `💻 code / results`  
+  [[Code](https://github.com/machinepulse-ai/karpo-browser)] ![GitHub stars](https://img.shields.io/github/stars/machinepulse-ai/karpo-browser?style=social)  
+  Browser for AI agents that splits work in two: a decision model (System 1) picks one choice per step among the page's numbered options over the System One protocol, while the agent's LLM (System 2) plans, reads and answers. Ships as a TypeScript library, CLI, MCP server and Claude Code plugin.
 
 - **[System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007)**  
   Alibaba Token Foundry · *Preprint* · 2026-11-19 · `📝 preprint`  
@@ -480,6 +500,11 @@ Models that make structured, probabilistic choices among query-specified options
   Technical University of Darmstadt · *Preprint* · 2026-09-28 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2609.34963)]  
   Compares Jev with six open-weight models and GPT-5.6-Sol on 50-way CWE classification over 1,916 CyberSecEval examples; Jev has 6.27x lower median API latency and 55.9x lower estimated cost than GPT-5.6-Sol. A Jev-guided repair agent raises the security pass rate from 63.5% to 70.7%.
+
+- **[jev-search](https://github.com/AnthonyDavidAdams/jev-search)**  
+  AnthonyDavidAdams · *GitHub* · 2026-09-25 · `💻 code / results`  
+  [[Code](https://github.com/AnthonyDavidAdams/jev-search)] ![GitHub stars](https://img.shields.io/github/stars/AnthonyDavidAdams/jev-search?style=social)  
+  Python library and CLI for agentic search where pages are fetched and parsed deterministically and a calibrated decision model (Jev, or Laya locally) scores only candidate links as options, with 'none of these' allowed. Two pilots: 847 pages walked for $0.38; 311 policy classifications at 99.4% agreement with human review for $0.0066.
 
 - **[Jev-Mobile: Jev as an Executor for Mobile GUI Agents](https://arxiv.org/abs/2609.30186)**  
   Linghua Zhang · *Preprint* · 2026-09-24 · `📝 preprint`  
@@ -771,7 +796,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (3)</b></summary>
+<summary><b>APIs & Specifications (4)</b></summary>
+
+- **[judgment](https://github.com/chussenot/judgment)**  
+  chussenot · *GitHub* · 2026-11-21 · `💻 code / results`  
+  [[Code](https://github.com/chussenot/judgment)] ![GitHub stars](https://img.shields.io/github/stars/chussenot/judgment?style=social)  
+  Rust crate and jud CLI for typed judgments from System One models. A decision is a .jud rubric file or Rust types; answers are verified before reading, probabilities typed, and decisions testable without a key via recorded answers. jud record, eval and tune grade recordings against labels and propose gate thresholds. Includes a Claude Code plugin.
 
 - **[opensystemoneorg/opensystemone](https://github.com/opensystemoneorg/opensystemone)**  
   opensystemoneorg · *GitHub* · 2026-11-07 · `💻 code / results`  
