@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-201-blue)
+![Entries](https://img.shields.io/badge/entries-203-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
+- **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
 - **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
 - **2026-11-21** · [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) (Actor)
 - **2026-11-21** · [Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router) (Hybrid Fast/Slow Decision Making)
@@ -28,23 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
 - **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
 - **2026-11-20** · [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) (Hybrid Fast/Slow Decision Making)
-- **2026-11-20** · [nace-ai/langchain-nace](https://github.com/nace-ai/langchain-nace) (APIs & Specifications)
-- **2026-11-20** · [aws-samples/sample-decision-models-on-amazon-eks](https://github.com/aws-samples/sample-decision-models-on-amazon-eks) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (62)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (20)
-- [🤖 Roles in Agents](#-roles-in-agents) (68)
-  - [Actor](#actor) (30)
+- [🤖 Roles in Agents](#-roles-in-agents) (69)
+  - [Actor](#actor) (31)
   - [Judge / Verifier](#judge--verifier) (37)
   - [Teacher for RL](#teacher-for-rl) (1)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (54)
-  - [Capability Spectrum](#capability-spectrum) (26)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (55)
+  - [Capability Spectrum](#capability-spectrum) (27)
   - [Calibration & Reliability](#calibration--reliability) (28)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -389,7 +389,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (30)</b></summary>
+<summary><b>Actor (31)</b></summary>
 
 - **[karpo-browser](https://github.com/machinepulse-ai/karpo-browser)**  
   machinepulse-ai · *GitHub* · 2026-11-20 · `💻 code / results`  
@@ -520,6 +520,11 @@ Models that make structured, probabilistic choices among query-specified options
   ThinkFlowLab · *GitHub* · 2026-09-22 · `💻 code / results`  
   [[Code](https://github.com/ThinkFlowLab/system1-agents)] ![GitHub stars](https://img.shields.io/github/stars/ThinkFlowLab/system1-agents?style=social)  
   Runs prebuilt agents for browser use, computer use, robotics and games on System 1 decision models (Jev, Laya, Cua-S1 Nano). Reports up to 6x faster and 25x cheaper than a chat model at the same score, with side-by-side replays.
+
+- **[the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent)**  
+  the-sof · *GitHub* · 2026-09-22 · `💻 code / results`  
+  [[Code](https://github.com/the-sof/home-assistant-typesafe-conversation-agent)] ![GitHub stars](https://img.shields.io/github/stars/the-sof/home-assistant-typesafe-conversation-agent?style=social)  
+  Home Assistant voice conversation agent that resolves device commands and home questions from typed answers of a System One decision model (TypeSafe hosted, or local via Ollama) instead of an LLM. The README reports about 250 ms per command versus 2–8 s for an LLM turn, and the agent asks when uncertain.
 
 - **[ChenneyZhuang/laya-browser-agent](https://github.com/ChenneyZhuang/laya-browser-agent)**  
   ChenneyZhuang · *GitHub* · 2026-09-21 · `💻 code / results`  
@@ -827,7 +832,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (26)</b></summary>
+<summary><b>Capability Spectrum (27)</b></summary>
 
 - **[decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench)**  
   decido-ai · *GitHub* · 2026-11-17 · `💻 code / results`  
@@ -948,6 +953,11 @@ Models that make structured, probabilistic choices among query-specified options
   Guoming Ling, Muen Xue, Zijian Ye · *Preprint* · 2026-09-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2609.30216)] [[Code](https://github.com/godxue1/Jev_in_the_wild)]  
   Analyzes 2,170 public Jev projects on GitHub as of September 22, 2026. Finds rapid early growth, use for multiple decision purposes across domains, and public attention concentrated in routing and interface agents rather than tracking project counts.
+
+- **[ReflexBench](https://github.com/brida-ai/reflexbench)**  
+  brida-ai · *GitHub* · 2026-09-23 · `💻 code / results`  
+  [[Code](https://github.com/brida-ai/reflexbench)] ![GitHub stars](https://img.shields.io/github/stars/brida-ai/reflexbench?style=social)  
+  Open benchmark and evaluation harness for System One models on typed Choice, Score and Binary decisions. On a frozen 111-case public-hard cohort, TypeSafe Jev reaches 73.0% raw semantic accuracy versus 41.4% for upstream Reflex/Qwen3.5-2B. It also reports calibration, option-order stability and a separate deterministic-policy ablation.
 
 - **[Prophetlab/JevPokerBench](https://github.com/Prophetlab/JevPokerBench)**  
   ProphetLab · *GitHub* · 2026-09-21 · `💻 code / results`  
