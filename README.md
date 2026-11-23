@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-204-blue)
+![Entries](https://img.shields.io/badge/entries-206-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,8 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
+- **2026-11-23** · [Decision models review](https://github.com/Katawwr/decision-models-review) (Calibration & Reliability)
+- **2026-11-23** · [agent-ix/sapho](https://github.com/agent-ix/sapho) (Hybrid Fast/Slow Decision Making)
 - **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
 - **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
 - **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
@@ -28,14 +30,12 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-21** · [jev-search](https://github.com/AnthonyDavidAdams/jev-search) (Actor)
 - **2026-11-21** · [laya-forge](https://github.com/devjothish/laya-forge) (Distillation & Adaptive Computation)
 - **2026-11-20** · [MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557) (Calibration & Reliability)
-- **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
-- **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (62)
+- [🧠 Models & Methods](#-models--methods) (63)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (20)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (21)
 - [🤖 Roles in Agents](#-roles-in-agents) (69)
   - [Actor](#actor) (31)
   - [Judge / Verifier](#judge--verifier) (37)
@@ -43,9 +43,9 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (56)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (57)
   - [Capability Spectrum](#capability-spectrum) (27)
-  - [Calibration & Reliability](#calibration--reliability) (29)
+  - [Calibration & Reliability](#calibration--reliability) (30)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -278,7 +278,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (20)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (21)</b></summary>
 
 - **[Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router)**  
   Leito2 · *GitHub* · 2026-11-20 · `💻 code / results`  
@@ -374,6 +374,11 @@ Models that make structured, probabilistic choices among query-specified options
   firelex · *GitHub* · 2026-10-01 · `💻 code / results`  
   [[Code](https://github.com/firelex/jeff-code)] ![GitHub stars](https://img.shields.io/github/stars/firelex/jeff-code?style=social)  
   A fork of Pi where Jeff, a 0.8B decision model, takes routine steps itself and decides whether Qwen 3.8-27B needs full thinking on each turn. In paired runs pass rate is 62.4% vs 62.8%, with time per task 0.68x on average.
+
+- **[agent-ix/sapho](https://github.com/agent-ix/sapho)**  
+  agent-ix · *GitHub* · 2026-09-30 · `💻 code / results`  
+  [[Code](https://github.com/agent-ix/sapho)] ![GitHub stars](https://img.shields.io/github/stars/agent-ix/sapho?style=social)  
+  Rust library and CLI for compound decisions with System One models such as Jev. It splits a decision into small questions, gets answer probabilities from the model, and combines them with user-written rules (and, or, min, max) in a YAML or JSON decision graph. It keeps a trace of intermediate results.
 
 - **[Mnemon: Raw Records, Fast Judgments, Slow Thoughts](https://arxiv.org/abs/2609.36059)**  
   Guangren Wang · *Preprint* · 2026-09-28 · `📝 preprint`  
@@ -974,7 +979,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (29)</b></summary>
+<summary><b>Calibration & Reliability (30)</b></summary>
 
 - **[Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models)**  
   TomatenMarc · *GitHub* · 2026-11-20 · `💻 code / results`  
@@ -985,6 +990,11 @@ Models that make structured, probabilistic choices among query-specified options
   Jinzhe Li, Qi Wang, Dandan Guo, Li Liu, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.26557)]  
   Evaluates 13 models on 5,323 original instances from nine public datasets and 11 task scenarios, using six paired interventions (option order, option label, external judgment, image-text description, irrelevant information, rating scale). Decision models are more stable than their backbones under option-label, irrelevant-information and rating-scale changes in all seven pairs.
+
+- **[Decision models review](https://github.com/Katawwr/decision-models-review)**  
+  Katawwr · *GitHub* · 2026-11-19 · `💻 code / results`  
+  [[Code](https://github.com/Katawwr/decision-models-review)] ![GitHub stars](https://img.shields.io/github/stars/Katawwr/decision-models-review?style=social)  
+  Harness, data and raw run records comparing Gemini Decision 1, Jev 1.14 and Clef on deciding whether an agent's tool call should go ahead. It uses 1,019 analysed rows from Fusion First plus a 116-row hard tier. It measures errors, Brier score, rewording flips, determinism, latency and cost, using paired tests.
 
 - **[webtyp/agenteval](https://github.com/webtyp/agenteval)**  
   webtyp · *GitHub* · 2026-11-16 · `💻 code / results`  
