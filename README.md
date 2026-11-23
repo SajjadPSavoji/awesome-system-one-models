@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-206-blue)
+![Entries](https://img.shields.io/badge/entries-211-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,32 +19,32 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
+- **2026-11-23** · [Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489) (Actor)
+- **2026-11-23** · [Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910) (Judge / Verifier)
+- **2026-11-23** · [Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222) (Judge / Verifier)
+- **2026-11-23** · [Decision Models Are General-Purpose Process Reward Models](https://arxiv.org/abs/2611.27068) (Teacher for RL)
+- **2026-11-23** · [soh-arch/percentile-ranked-triage](https://github.com/soh-arch/percentile-ranked-triage) (Capability Spectrum)
 - **2026-11-23** · [Decision models review](https://github.com/Katawwr/decision-models-review) (Calibration & Reliability)
 - **2026-11-23** · [agent-ix/sapho](https://github.com/agent-ix/sapho) (Hybrid Fast/Slow Decision Making)
 - **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
 - **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
 - **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
 - **2026-11-21** · [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) (Actor)
-- **2026-11-21** · [Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router) (Hybrid Fast/Slow Decision Making)
-- **2026-11-21** · [JEV InvariantOne: Order-Equivariant Decision Model & Zero-Bias Action Routing for AI Agents](https://github.com/tradertanmay/InvariantOne) (Distillation & Adaptive Computation)
-- **2026-11-21** · [jev-search](https://github.com/AnthonyDavidAdams/jev-search) (Actor)
-- **2026-11-21** · [laya-forge](https://github.com/devjothish/laya-forge) (Distillation & Adaptive Computation)
-- **2026-11-20** · [MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557) (Calibration & Reliability)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (63)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (21)
-- [🤖 Roles in Agents](#-roles-in-agents) (69)
-  - [Actor](#actor) (31)
-  - [Judge / Verifier](#judge--verifier) (37)
-  - [Teacher for RL](#teacher-for-rl) (1)
+- [🤖 Roles in Agents](#-roles-in-agents) (73)
+  - [Actor](#actor) (32)
+  - [Judge / Verifier](#judge--verifier) (39)
+  - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (57)
-  - [Capability Spectrum](#capability-spectrum) (27)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (58)
+  - [Capability Spectrum](#capability-spectrum) (28)
   - [Calibration & Reliability](#calibration--reliability) (30)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -394,12 +394,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (31)</b></summary>
+<summary><b>Actor (32)</b></summary>
 
 - **[karpo-browser](https://github.com/machinepulse-ai/karpo-browser)**  
   machinepulse-ai · *GitHub* · 2026-11-20 · `💻 code / results`  
   [[Code](https://github.com/machinepulse-ai/karpo-browser)] ![GitHub stars](https://img.shields.io/github/stars/machinepulse-ai/karpo-browser?style=social)  
   Browser for AI agents that splits work in two: a decision model (System 1) picks one choice per step among the page's numbered options over the System One protocol, while the agent's LLM (System 2) plans, reads and answers. Ships as a TypeScript library, CLI, MCP server and Claude Code plugin.
+
+- **[Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489)**  
+  Oliver Schön, Adrien Banse, John Lygeros, Lars Lindemann · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27489)]  
+  Breaks natural-language-to-LTL translation into questions with pre-defined answers and answers them with a System-One classifier instead of generating text. On three benchmarks it matches or exceeds the accuracy of the best local LLMs at up to one order of magnitude lower runtime and energy. It generalizes to unseen atomic propositions and temporal patterns.
 
 - **[System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007)**  
   Alibaba Token Foundry · *Preprint* · 2026-11-19 · `📝 preprint`  
@@ -556,7 +561,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (37)</b></summary>
+<summary><b>Judge / Verifier (39)</b></summary>
+
+- **[Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910)**  
+  Aadharsh Kannan, Robert Bruckner, Philip A. Bernstein · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27910)]  
+  Builds embeddings from decision columns, each holding a decision model's calibrated yes/no/not-stated answer to a natural-language question. Similarity decomposes into per-question contributions. On WDC Products and STaRK-Amazon, question-space retrieval matches dense candidate generation in a retrieve-then-verify matcher. A small network predicts the vector from a dense embedding at roughly 1/200 the cost.
+
+- **[Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222)**  
+  Jiajun Fan, Ziwen Wang, Zhaoyu Zhu, Changyi Yang, et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27222)]  
+  Marks each candidate action on its own copy of the screenshot and asks a decision model for the probability that executing it is right. It overrides greedy decoding only when greedy scores below a threshold. It beats greedy, voting, CATTS and GUI-Critic-R1 on recorded GUI steps, and raises live AndroidWorld and MiniWoB++ success and robot-pointing success.
 
 - **[brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene)**  
   brianbell-x · *GitHub* · 2026-11-18 · `💻 code / results`  
@@ -748,7 +763,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="teacher-for-rl"></a>
 
 <details>
-<summary><b>Teacher for RL (1)</b></summary>
+<summary><b>Teacher for RL (2)</b></summary>
+
+- **[Decision Models Are General-Purpose Process Reward Models](https://arxiv.org/abs/2611.27068)**  
+  Jiajun Fan, Qinglong Zheng, Ziwen Wang, Bangji Yang, et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.27068)]  
+  DM-PRM asks a yes/no decision model one question per step and adds the standardised answers to the advantage, with no step labels, fine-tuning or critic. With Qwen2.5-1.5B it lifts GRPO by over twenty points on ALFWorld and over ten on WebShop. It also improves GiGPO and GraphGPO.
 
 - **[Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents](https://arxiv.org/abs/2611.17167)**  
   Zhejiang University; Baidu · *Preprint* · 2026-11-12 · `📝 preprint`  
@@ -837,7 +857,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (27)</b></summary>
+<summary><b>Capability Spectrum (28)</b></summary>
+
+- **[soh-arch/percentile-ranked-triage](https://github.com/soh-arch/percentile-ranked-triage)**  
+  soh-arch · *GitHub* · 2026-11-20 · `💻 code / results`  
+  [[Code](https://github.com/soh-arch/percentile-ranked-triage)] ![GitHub stars](https://img.shields.io/github/stars/soh-arch/percentile-ranked-triage?style=social)  
+  Uses System One models (decider 0.8b, 2b, 4b) to rank many cases by urgency. On 30 EC inquiries with 3 urgency levels, pairwise order agreement was 97.9% (4b) and 95.1% (2b and 0.8b). Per-item time was 690, 304 and 209 ms. The repo also covers question wording and label language, and includes a demo and an implementation guide.
 
 - **[decido-ai/browser-agent-decision-bench](https://github.com/decido-ai/browser-agent-decision-bench)**  
   decido-ai · *GitHub* · 2026-11-17 · `💻 code / results`  
