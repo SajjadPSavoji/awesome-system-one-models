@@ -70,7 +70,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **[MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding](https://arxiv.org/abs/2611.20992)**  
   Fan Zhang, Hao Wu, Jinyang Wu, Hongyu Qu, et al. · *Preprint* · 2026-11-16 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.20992)]  
+  [[Paper](https://arxiv.org/abs/2611.20992)] [[Code](https://github.com/zfkarl/MedJev)] ![GitHub stars](https://img.shields.io/github/stars/zfkarl/MedJev?style=social)  
   MedJev maps medical images, questions and candidate answers to decisions in one multimodal forward pass. It removes the upper language layers and generative output, and adds a query-key decision head with an MLP residual. MedJev-4B, built on Qwen3.5-4B, gains 7.93% absolute accuracy and 6.04x end-to-end speedup across four medical benchmarks.
 
 - **[Teloplex-Inc/reflex](https://github.com/Teloplex-Inc/reflex)**  
@@ -1132,7 +1132,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **[Marimba: A System One Model for Speech](https://arxiv.org/abs/2611.18330)**  
   charcot.ai · *Preprint* · 2026-11-13 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.18330)] [[Model](https://huggingface.co/charcot-ai/marimba)]  
+  [[Paper](https://arxiv.org/abs/2611.18330)] [[Code](https://github.com/Charcot-AI/marimba-api)] [[Model](https://huggingface.co/charcot-ai/marimba)] ![GitHub stars](https://img.shields.io/github/stars/Charcot-AI/marimba-api?style=social)  
   Typed speech decisions (term presence, turn completion, language, speaker change and count) on frozen Qwen3-ASR 0.6B features. Decoder AUROC is 0.80-0.92 on private conversational sets and 0.92-0.97 on public read speech. Speech Commands four-way accuracy is 0.93. The turn-end readout reaches AUROC 0.930 versus Smart Turn v3.2 at 0.982.
 
 </details>
