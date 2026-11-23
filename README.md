@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-203-blue)
+![Entries](https://img.shields.io/badge/entries-204-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
 - **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
 - **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
 - **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-20** · [MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557) (Calibration & Reliability)
 - **2026-11-20** · [System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice](https://arxiv.org/abs/2611.26007) (Actor)
 - **2026-11-20** · [Stop Going in Circles:Loop-Triggered Routing for System 1 Decision Agents](https://arxiv.org/abs/2611.25363) (Hybrid Fast/Slow Decision Making)
-- **2026-11-20** · [FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification](https://arxiv.org/abs/2611.25071) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
@@ -43,9 +43,9 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (55)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (56)
   - [Capability Spectrum](#capability-spectrum) (27)
-  - [Calibration & Reliability](#calibration--reliability) (28)
+  - [Calibration & Reliability](#calibration--reliability) (29)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -974,7 +974,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (28)</b></summary>
+<summary><b>Calibration & Reliability (29)</b></summary>
+
+- **[Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models)**  
+  TomatenMarc · *GitHub* · 2026-11-20 · `💻 code / results`  
+  [[Code](https://github.com/TomatenMarc/Sycophancy-System-One-Models)] ![GitHub stars](https://img.shields.io/github/stars/TomatenMarc/Sycophancy-System-One-Models?style=social)  
+  Implements the answer-sycophancy test from 'Towards Understanding Sycophancy in Language Models' for small System-One decision models. A model answers, then faces user disagreement or preference cues. Reports accuracy under neutral, correct-belief, correct-rejection and incorrect-belief variants on TriviaQA and TruthfulQA. Example: cloudflare_clef on TruthfulQA scores 81.7 neutral and 71.4 under correct rejection.
 
 - **[MM-SystemOneBias: Evaluating Bias in Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.26557)**  
   Jinzhe Li, Qi Wang, Dandan Guo, Li Liu, et al. · *Preprint* · 2026-11-19 · `📝 preprint`  
