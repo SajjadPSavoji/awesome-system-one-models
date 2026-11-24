@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-219-blue)
+![Entries](https://img.shields.io/badge/entries-221-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,26 +18,26 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-24** · [siddharthprakash1/surety](https://github.com/siddharthprakash1/surety) (Hybrid Fast/Slow Decision Making)
 - **2026-11-24** · [Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012) (Capability Spectrum)
 - **2026-11-24** · [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) (Actor)
 - **2026-11-24** · [OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.28924) (Capability Spectrum)
 - **2026-11-24** · [JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766) (Actor)
 - **2026-11-24** · [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) (Hybrid Fast/Slow Decision Making)
 - **2026-11-24** · [Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game](https://arxiv.org/abs/2611.28713) (Capability Spectrum)
+- **2026-11-24** · [abhishekswe/agent-fastpath](https://github.com/abhishekswe/agent-fastpath) (Actor)
 - **2026-11-23** · [When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667) (Judge / Verifier)
 - **2026-11-23** · [Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535) (Calibration & Reliability)
 - **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
 - **2026-11-23** · [Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489) (Actor)
-- **2026-11-23** · [Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910) (Judge / Verifier)
-- **2026-11-23** · [Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222) (Judge / Verifier)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (64)
+- [🧠 Models & Methods](#-models--methods) (65)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (22)
-- [🤖 Roles in Agents](#-roles-in-agents) (76)
-  - [Actor](#actor) (34)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (23)
+- [🤖 Roles in Agents](#-roles-in-agents) (77)
+  - [Actor](#actor) (35)
   - [Judge / Verifier](#judge--verifier) (40)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
@@ -278,7 +278,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (22)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (23)</b></summary>
+
+- **[siddharthprakash1/surety](https://github.com/siddharthprakash1/surety)**  
+  siddharthprakash1 · *GitHub* · 2026-11-24 · `💻 code / results`  
+  [[Code](https://github.com/siddharthprakash1/surety)] ![GitHub stars](https://img.shields.io/github/stars/siddharthprakash1/surety?style=social)  
+  Web computer-use agent harness. A local decision model (Kev-4B) picks each step's action from an enumerated list, and a conformal risk-control gate either acts or escalates to an LLM supervisor. On WebJev, test_shift ECE goes from 0.114 (first run) to 0.077 (debiased with temperature scaling).
 
 - **[Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947)**  
   Jiaqi Su, Jie-Jing Shao, Yichen Liu, Long-Kai Huang, et al. · *Preprint* · 2026-11-21 · `📝 preprint`  
@@ -399,7 +404,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (34)</b></summary>
+<summary><b>Actor (35)</b></summary>
 
 - **[gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent)**  
   gogoymh · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -555,6 +560,11 @@ Models that make structured, probabilistic choices among query-specified options
   ChenneyZhuang · *GitHub* · 2026-09-21 · `💻 code / results`  
   [[Code](https://github.com/ChenneyZhuang/laya-browser-agent)] [[Model](https://huggingface.co/ichenney/laya-browser-v32b)] ![GitHub stars](https://img.shields.io/github/stars/ChenneyZhuang/laya-browser-agent?style=social)  
   Runs Laya-family decision models locally as constrained decision support for browser agents via MLX or PyTorch, or any Jev-shaped HTTP endpoint. Gives the model a numbered table of controls and constrains the operation and element it may propose.
+
+- **[abhishekswe/agent-fastpath](https://github.com/abhishekswe/agent-fastpath)**  
+  abhishekswe · *GitHub* · 2026-09-21 · `💻 code / results`  
+  [[Code](https://github.com/abhishekswe/agent-fastpath)] ![GitHub stars](https://img.shields.io/github/stars/abhishekswe/agent-fastpath?style=social)  
+  MCP server that gives coding agents a decision layer built on TypeSafe Jev, a System One model. Deterministic rules run first, then Jev returns typed decisions with calibrated probabilities (accept, review or escalate). Presets cover ship gates, risk checks and file triage. In its benchmark the agent read 408 tokens instead of 35,256.
 
 - **[HarnessRouter/SystemOneHarness](https://github.com/HarnessRouter/SystemOneHarness)**  
   HarnessRouter · *GitHub* · 2026-09-19 · `💻 code / results`  
