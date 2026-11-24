@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-211-blue)
+![Entries](https://img.shields.io/badge/entries-213-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-23** · [When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667) (Judge / Verifier)
+- **2026-11-23** · [Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535) (Calibration & Reliability)
 - **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
 - **2026-11-23** · [Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489) (Actor)
 - **2026-11-23** · [Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910) (Judge / Verifier)
@@ -28,24 +30,22 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-23** · [agent-ix/sapho](https://github.com/agent-ix/sapho) (Hybrid Fast/Slow Decision Making)
 - **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
 - **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
-- **2026-11-21** · [judgment](https://github.com/chussenot/judgment) (APIs & Specifications)
-- **2026-11-21** · [karpo-browser](https://github.com/machinepulse-ai/karpo-browser) (Actor)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (63)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (21)
-- [🤖 Roles in Agents](#-roles-in-agents) (73)
+- [🤖 Roles in Agents](#-roles-in-agents) (74)
   - [Actor](#actor) (32)
-  - [Judge / Verifier](#judge--verifier) (39)
+  - [Judge / Verifier](#judge--verifier) (40)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (58)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (59)
   - [Capability Spectrum](#capability-spectrum) (28)
-  - [Calibration & Reliability](#calibration--reliability) (30)
+  - [Calibration & Reliability](#calibration--reliability) (31)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -561,7 +561,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (39)</b></summary>
+<summary><b>Judge / Verifier (40)</b></summary>
+
+- **[When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667)**  
+  Southeast University; The Hong Kong University of Science and Technology; University of Sheffield · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28667)]  
+  Adaptive harness for LLM-generated RTL that uses a specialized decision model to accept high-scoring initial implementations, allocate repair versus regeneration, and rank candidates. With DeepSeek, mean Pass@1 improves by 5.4–7.1 points over initial implementations on three benchmarks. Estimated inference cost falls 11.0–14.3% versus a testbench-guided repair baseline.
 
 - **[Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910)**  
   Aadharsh Kannan, Robert Bruckner, Philip A. Bernstein · *Preprint* · 2026-11-20 · `📝 preprint`  
@@ -1004,7 +1009,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (30)</b></summary>
+<summary><b>Calibration & Reliability (31)</b></summary>
+
+- **[Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535)**  
+  Youzhi Zhang · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28535)]  
+  Measures how image placement (prefix, pre-question, pre-options, suffix) affects Jev-style system-1 decision models that read a choice from a single prefill. Suffix placement flips 41.0% of decisions and lowers accuracy by 18.6 points. Proposes prefix–question averaging (P+Q), a two-forward readout at least as accurate as prefix.
 
 - **[Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models)**  
   TomatenMarc · *GitHub* · 2026-11-20 · `💻 code / results`  
