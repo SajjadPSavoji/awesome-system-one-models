@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-213-blue)
+![Entries](https://img.shields.io/badge/entries-219-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,33 +18,33 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-24** · [Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012) (Capability Spectrum)
+- **2026-11-24** · [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) (Actor)
+- **2026-11-24** · [OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.28924) (Capability Spectrum)
+- **2026-11-24** · [JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766) (Actor)
+- **2026-11-24** · [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) (Hybrid Fast/Slow Decision Making)
+- **2026-11-24** · [Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game](https://arxiv.org/abs/2611.28713) (Capability Spectrum)
 - **2026-11-23** · [When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667) (Judge / Verifier)
 - **2026-11-23** · [Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535) (Calibration & Reliability)
 - **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
 - **2026-11-23** · [Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489) (Actor)
 - **2026-11-23** · [Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search](https://arxiv.org/abs/2611.27910) (Judge / Verifier)
 - **2026-11-23** · [Bel: Step-Level Policy Improvement of Visual Agents Without Training](https://arxiv.org/abs/2611.27222) (Judge / Verifier)
-- **2026-11-23** · [Decision Models Are General-Purpose Process Reward Models](https://arxiv.org/abs/2611.27068) (Teacher for RL)
-- **2026-11-23** · [soh-arch/percentile-ranked-triage](https://github.com/soh-arch/percentile-ranked-triage) (Capability Spectrum)
-- **2026-11-23** · [Decision models review](https://github.com/Katawwr/decision-models-review) (Calibration & Reliability)
-- **2026-11-23** · [agent-ix/sapho](https://github.com/agent-ix/sapho) (Hybrid Fast/Slow Decision Making)
-- **2026-11-22** · [ReflexBench](https://github.com/brida-ai/reflexbench) (Capability Spectrum)
-- **2026-11-22** · [the-sof/home-assistant-typesafe-conversation-agent](https://github.com/the-sof/home-assistant-typesafe-conversation-agent) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (63)
+- [🧠 Models & Methods](#-models--methods) (64)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (21)
-- [🤖 Roles in Agents](#-roles-in-agents) (74)
-  - [Actor](#actor) (32)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (22)
+- [🤖 Roles in Agents](#-roles-in-agents) (76)
+  - [Actor](#actor) (34)
   - [Judge / Verifier](#judge--verifier) (40)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (59)
-  - [Capability Spectrum](#capability-spectrum) (28)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (62)
+  - [Capability Spectrum](#capability-spectrum) (31)
   - [Calibration & Reliability](#calibration--reliability) (31)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -278,7 +278,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (21)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (22)</b></summary>
+
+- **[Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947)**  
+  Jiaqi Su, Jie-Jing Shao, Yichen Liu, Long-Kai Huang, et al. · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28947)]  
+  NightWatch pairs a VLM computer-use agent with NightWatch-0.8B, a System-1 model that monitors the interface stream and wakes or interrupts the agent. On OSWorld-Verified it cuts non-reasoning wall-clock time by 33% and wasted time by 53% at on-par success; DynaCU-Bench success rises from 39.5% to 44.2%.
 
 - **[Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router)**  
   Leito2 · *GitHub* · 2026-11-20 · `💻 code / results`  
@@ -394,7 +399,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (32)</b></summary>
+<summary><b>Actor (34)</b></summary>
+
+- **[gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent)**  
+  gogoymh · *GitHub* · 2026-11-23 · `💻 code / results`  
+  [[Code](https://github.com/gogoymh/git-ontology-agent)] ![GitHub stars](https://img.shields.io/github/stars/gogoymh/git-ontology-agent?style=social)  
+  Agent where each user request is a git branch and an ontology decides what to redo and how to merge. A decision model judges how a new request relates to the one in progress: supplement, correction, independent, cancel or progress. Supports Typesafe Jev, OpenAI, Gemini and Cloudflare decision models.
+
+- **[JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766)**  
+  Yonghuang Wu, Zhenyang Liang, Pengfei Wang, Yize Ma, et al. · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28766)]  
+  2B-parameter agent predicting distributions over decision spaces in one forward pass (0 generated tokens), with factorized stopping, candidate and answer heads, offline counterfactual alignment and online Traj-GRPO. On Clean Visual WSI-VQA it reaches 51.57% multi-scale overall accuracy at 5.63s vs. 66.64-70.04s for frontier APIs; CAMELYON16 localization 22.45%.
 
 - **[karpo-browser](https://github.com/machinepulse-ai/karpo-browser)**  
   machinepulse-ai · *GitHub* · 2026-11-20 · `💻 code / results`  
@@ -862,7 +877,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (28)</b></summary>
+<summary><b>Capability Spectrum (31)</b></summary>
+
+- **[Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012)**  
+  Marvin Kopka, Austen El-Osta, Christoph Kollwitz, Felix Balzer, et al. · *Preprint* · 2026-11-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.31012)]  
+  Evaluates 16 decision models (14 open-weight, 2 proprietary) that assign a probability to each triage category, on 233 synthetic and 10,000 real-world cases (163,728 assessments). Best models triaged 72.1% of synthetic cases correctly and agreed with an existing algorithm in 56.1% of real-world cases. Best model reached AUROC 0.87 for early emergency recognition.
+
+- **[OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.28924)**  
+  Tianxiang Gao, Jinzhe Li, Yue Zhou, Dandan Guo, et al. · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28924)]  
+  Benchmark of multimodal System One models: 45 datasets (192,975 records), five capability families, twelve angles, four typed interfaces, scoring accuracy and candidate-probability calibration. Across three System One models and two general VLMs, Jev 1.14 reaches 80.14% accuracy and 4.50% ECE15; general VLMs lead ordinal grading. Adds diagnostics on presentation, evidence and dataset shift.
+
+- **[Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game](https://arxiv.org/abs/2611.28713)**  
+  Federico Lucca · *Preprint* · 2026-11-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.28713)]  
+  Pre-registered benchmark on hexfolk, a new two-player strategy game. Two small open language models lose every game to a rule player; two native decision models never play an invalid move and both beat random, one losing all 50 games to the rule player. A free 60 ms-per-move search outplays every paid model.
 
 - **[soh-arch/percentile-ranked-triage](https://github.com/soh-arch/percentile-ranked-triage)**  
   soh-arch · *GitHub* · 2026-11-20 · `💻 code / results`  
