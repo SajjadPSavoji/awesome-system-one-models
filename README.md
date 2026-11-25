@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-221-blue)
+![Entries](https://img.shields.io/badge/entries-226-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,11 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-25** · [SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917) (Judge / Verifier)
+- **2026-11-25** · [EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100) (Capability Spectrum)
+- **2026-11-25** · [The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365) (Actor)
+- **2026-11-25** · [yogur/contextual-guard](https://github.com/yogur/contextual-guard) (Judge / Verifier)
+- **2026-11-25** · [Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613) (Distillation & Adaptive Computation)
 - **2026-11-24** · [siddharthprakash1/surety](https://github.com/siddharthprakash1/surety) (Hybrid Fast/Slow Decision Making)
 - **2026-11-24** · [Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012) (Capability Spectrum)
 - **2026-11-24** · [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) (Actor)
@@ -25,26 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-24** · [JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766) (Actor)
 - **2026-11-24** · [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) (Hybrid Fast/Slow Decision Making)
 - **2026-11-24** · [Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game](https://arxiv.org/abs/2611.28713) (Capability Spectrum)
-- **2026-11-24** · [abhishekswe/agent-fastpath](https://github.com/abhishekswe/agent-fastpath) (Actor)
-- **2026-11-23** · [When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667) (Judge / Verifier)
-- **2026-11-23** · [Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535) (Calibration & Reliability)
-- **2026-11-23** · [Sycophancy in System-One Decision Models](https://github.com/TomatenMarc/Sycophancy-System-One-Models) (Calibration & Reliability)
-- **2026-11-23** · [Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI](https://arxiv.org/abs/2611.27489) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (65)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (42)
+- [🧠 Models & Methods](#-models--methods) (66)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (23)
-- [🤖 Roles in Agents](#-roles-in-agents) (77)
-  - [Actor](#actor) (35)
-  - [Judge / Verifier](#judge--verifier) (40)
+- [🤖 Roles in Agents](#-roles-in-agents) (80)
+  - [Actor](#actor) (36)
+  - [Judge / Verifier](#judge--verifier) (42)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (62)
-  - [Capability Spectrum](#capability-spectrum) (31)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (63)
+  - [Capability Spectrum](#capability-spectrum) (32)
   - [Calibration & Reliability](#calibration--reliability) (31)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -61,7 +61,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (42)</b></summary>
+<summary><b>Distillation & Adaptive Computation (43)</b></summary>
+
+- **[Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613)**  
+  McGill University · *Preprint* · 2026-11-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.31613)]  
+  Updates decision-model (System One) weights on historical respondent-level choice microdata by conditional maximum likelihood, without target-study data. Across three model scales, training on two discrete choice experiments lowers treatment-effect error by 22% to 89% on four held-out studies from new domains. A small choice-trained model beats a larger off-the-shelf model on three of four.
 
 - **[Jeveration: System One Models Now Generate](https://arxiv.org/abs/2611.24738)**  
   National University of Singapore · *Preprint* · 2026-11-18 · `📝 preprint`  
@@ -404,7 +409,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (35)</b></summary>
+<summary><b>Actor (36)</b></summary>
+
+- **[The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365)**  
+  Zhikai Cheng, Shuanghu Wang, Li Jiang · *Preprint* · 2026-11-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.32365)]  
+  Evaluates a heterogeneous agent architecture in which Jev, a specialized System 1 decision model, controls finite actions while Sol generates documents. Across four software tasks (480 valid runs), full routing cut mean cost by 49.6% and elapsed time by 33.2% on the initial task, where control-flow routing was 42.5% of baseline reference cost.
 
 - **[gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent)**  
   gogoymh · *GitHub* · 2026-11-23 · `💻 code / results`  
@@ -586,7 +596,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (40)</b></summary>
+<summary><b>Judge / Verifier (42)</b></summary>
+
+- **[SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917)**  
+  University of Waterloo; Thomson Reuters Labs; University of Guelph · *Preprint* · 2026-11-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.32917)]  
+  Training-free framework that uses a System One model for fast, calibrated relevance estimation in deep search agents. It selects passages and reranks candidates in a single call at each search step. On BrowseComp-Plus, GPT-5.4 Mini accuracy rises from 73.9% to 84.7% and search calls fall from 23 to 14.
+
+- **[yogur/contextual-guard](https://github.com/yogur/contextual-guard)**  
+  yogur · *GitHub* · 2026-11-24 · `💻 code / results`  
+  [[Code](https://github.com/yogur/contextual-guard)] ![GitHub stars](https://img.shields.io/github/stars/yogur/contextual-guard?style=social)  
+  Python library that uses System One decision models (hosted Jev, local Clef-Flash) to label proposed agent actions authorized, unauthorized or insufficient_evidence. It ships a benchmark on AgentDojo traces. Both models completed 10,357 static replay decisions. On 691 adjudicated disagreements, Jev allowed 130/171 unauthorized actions and Clef allowed 112/171.
 
 - **[When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667)**  
   Southeast University; The Hong Kong University of Science and Technology; University of Sheffield · *Preprint* · 2026-11-21 · `📝 preprint`  
@@ -887,7 +907,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (31)</b></summary>
+<summary><b>Capability Spectrum (32)</b></summary>
+
+- **[EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100)**  
+  Dengzhe Hou, Kazunori D. Yamada · *Preprint* · 2026-11-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.32100)] [[Code](https://github.com/dengzhe-hou/EEGJev)] ![GitHub stars](https://img.shields.io/github/stars/dengzhe-hou/EEGJev?style=social)  
+  Fast decision model that scores candidate answers to EEG questions in one pass, released with EEGJev-Bench (six question types, 19 public EEG sources). Across 13 test sources it selected a label for the requested attribute with 99.70% accuracy (49.20% under uniform choice). Balanced accuracy for the specific answer was 62.04%.
 
 - **[Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012)**  
   Marvin Kopka, Austen El-Osta, Christoph Kollwitz, Felix Balzer, et al. · *Preprint* · 2026-11-23 · `📝 preprint`  
