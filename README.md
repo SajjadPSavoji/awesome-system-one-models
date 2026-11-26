@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-226-blue)
+![Entries](https://img.shields.io/badge/entries-229-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-26** · [Jev builds](https://github.com/EventumAI/jev-builds) (Capability Spectrum)
+- **2026-11-26** · [LISA: Leak, Injection & Simplicity Auditor](https://github.com/turenlabs/lisa) (Judge / Verifier)
+- **2026-11-26** · [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) (Judge / Verifier)
 - **2026-11-25** · [SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917) (Judge / Verifier)
 - **2026-11-25** · [EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100) (Capability Spectrum)
 - **2026-11-25** · [The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365) (Actor)
@@ -27,24 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-24** · [Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012) (Capability Spectrum)
 - **2026-11-24** · [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) (Actor)
 - **2026-11-24** · [OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.28924) (Capability Spectrum)
-- **2026-11-24** · [JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology](https://arxiv.org/abs/2611.28766) (Actor)
-- **2026-11-24** · [Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947) (Hybrid Fast/Slow Decision Making)
-- **2026-11-24** · [Legal Is Not Good: A Pre-Registered Benchmark of Low-Cost Language and Decision Models on a New Strategy Game](https://arxiv.org/abs/2611.28713) (Capability Spectrum)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (66)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (23)
-- [🤖 Roles in Agents](#-roles-in-agents) (80)
+- [🤖 Roles in Agents](#-roles-in-agents) (82)
   - [Actor](#actor) (36)
-  - [Judge / Verifier](#judge--verifier) (42)
+  - [Judge / Verifier](#judge--verifier) (44)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (63)
-  - [Capability Spectrum](#capability-spectrum) (32)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (64)
+  - [Capability Spectrum](#capability-spectrum) (33)
   - [Calibration & Reliability](#calibration--reliability) (31)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -596,7 +596,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (42)</b></summary>
+<summary><b>Judge / Verifier (44)</b></summary>
 
 - **[SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917)**  
   University of Waterloo; Thomson Reuters Labs; University of Guelph · *Preprint* · 2026-11-24 · `📝 preprint`  
@@ -607,6 +607,16 @@ Models that make structured, probabilistic choices among query-specified options
   yogur · *GitHub* · 2026-11-24 · `💻 code / results`  
   [[Code](https://github.com/yogur/contextual-guard)] ![GitHub stars](https://img.shields.io/github/stars/yogur/contextual-guard?style=social)  
   Python library that uses System One decision models (hosted Jev, local Clef-Flash) to label proposed agent actions authorized, unauthorized or insufficient_evidence. It ships a benchmark on AgentDojo traces. Both models completed 10,357 static replay decisions. On 691 adjudicated disagreements, Jev allowed 130/171 unauthorized actions and Clef allowed 112/171.
+
+- **[LISA: Leak, Injection & Simplicity Auditor](https://github.com/turenlabs/lisa)**  
+  turenlabs · *GitHub* · 2026-11-24 · `💻 code / results`  
+  [[Code](https://github.com/turenlabs/lisa)] ![GitHub stars](https://img.shields.io/github/stars/turenlabs/lisa?style=social)  
+  GitHub Action that asks Jev yes/no questions about each part of a pull request diff: added secrets, security vulnerabilities, unneeded complexity and prompt injection. It also compares files that look duplicated. It comments on the exact line and fails the check on findings. Repositories can add custom questions.
+
+- **[decision-agent-kit](https://github.com/urzuahq/decision-agent-kit)**  
+  urzuahq · *GitHub* · 2026-11-23 · `💻 code / results`  
+  [[Code](https://github.com/urzuahq/decision-agent-kit)] ![GitHub stars](https://img.shields.io/github/stars/urzuahq/decision-agent-kit?style=social)  
+  Tooling that lets Claude Code and Codex harnesses ask a decision model about a session. A stop check asks whether a turn is really done, after rules read edits and test results. Trimming tool output and a shell risk gate were replayed over recorded sessions and parked.
 
 - **[When to Test, Repair, or Regenerate: Decision-Guided Efficient RTL Generation](https://arxiv.org/abs/2611.28667)**  
   Southeast University; The Hong Kong University of Science and Technology; University of Sheffield · *Preprint* · 2026-11-21 · `📝 preprint`  
@@ -907,7 +917,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (32)</b></summary>
+<summary><b>Capability Spectrum (33)</b></summary>
+
+- **[Jev builds](https://github.com/EventumAI/jev-builds)**  
+  EventumAI · *GitHub* · 2026-11-25 · `💻 code / results`  
+  [[Code](https://github.com/EventumAI/jev-builds)] ![GitHub stars](https://img.shields.io/github/stars/EventumAI/jev-builds?style=social)  
+  Index of builds that put Jev on one decision and measure it against another approach. A PDF table-of-contents search returned supporting pages in 59 of 60 runs at about 13x lower cost than gpt-6.1-sol. A clause filter skipped 31.5% of clauses and lost 4 of 378 provisions.
 
 - **[EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100)**  
   Dengzhe Hou, Kazunori D. Yamada · *Preprint* · 2026-11-24 · `📝 preprint`  
