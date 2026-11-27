@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-229-blue)
+![Entries](https://img.shields.io/badge/entries-235-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,24 +18,24 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-27** · [awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security) (Calibration & Reliability)
+- **2026-11-27** · [loadout](https://github.com/erik-hedstrom/loadout) (Hybrid Fast/Slow Decision Making)
+- **2026-11-27** · [systemone (dm-bench)](https://github.com/Abhinand20/systemone) (Capability Spectrum)
+- **2026-11-27** · [typed-decision-models](https://github.com/AdityaThakare72/typed-decision-models) (Capability Spectrum)
+- **2026-11-27** · [llm-model-router](https://github.com/dmoonat/llm-model-router) (Hybrid Fast/Slow Decision Making)
+- **2026-11-27** · [jev-harness](https://github.com/PromtEngineer/jev-harness) (Hybrid Fast/Slow Decision Making)
 - **2026-11-26** · [Jev builds](https://github.com/EventumAI/jev-builds) (Capability Spectrum)
 - **2026-11-26** · [LISA: Leak, Injection & Simplicity Auditor](https://github.com/turenlabs/lisa) (Judge / Verifier)
 - **2026-11-26** · [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) (Judge / Verifier)
 - **2026-11-25** · [SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917) (Judge / Verifier)
 - **2026-11-25** · [EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100) (Capability Spectrum)
 - **2026-11-25** · [The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365) (Actor)
-- **2026-11-25** · [yogur/contextual-guard](https://github.com/yogur/contextual-guard) (Judge / Verifier)
-- **2026-11-25** · [Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613) (Distillation & Adaptive Computation)
-- **2026-11-24** · [siddharthprakash1/surety](https://github.com/siddharthprakash1/surety) (Hybrid Fast/Slow Decision Making)
-- **2026-11-24** · [Triage Accuracy of Jev and Open-Weight System One Decision Models and Their Use for Early Emergency Recognition in Symptom-Assessment Applications](https://arxiv.org/abs/2611.31012) (Capability Spectrum)
-- **2026-11-24** · [gogoymh/git-ontology-agent](https://github.com/gogoymh/git-ontology-agent) (Actor)
-- **2026-11-24** · [OmniDecisionBench: Evaluating and Benchmarking the Multimodal Jev-Style System One Decision Models](https://arxiv.org/abs/2611.28924) (Capability Spectrum)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (66)
+- [🧠 Models & Methods](#-models--methods) (69)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (23)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
 - [🤖 Roles in Agents](#-roles-in-agents) (82)
   - [Actor](#actor) (36)
   - [Judge / Verifier](#judge--verifier) (44)
@@ -43,9 +43,9 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (4)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (64)
-  - [Capability Spectrum](#capability-spectrum) (33)
-  - [Calibration & Reliability](#calibration--reliability) (31)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (67)
+  - [Capability Spectrum](#capability-spectrum) (35)
+  - [Calibration & Reliability](#calibration--reliability) (32)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -283,7 +283,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (23)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (26)</b></summary>
 
 - **[siddharthprakash1/surety](https://github.com/siddharthprakash1/surety)**  
   siddharthprakash1 · *GitHub* · 2026-11-24 · `💻 code / results`  
@@ -320,6 +320,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/ziptie-soft/local-decider)] ![GitHub stars](https://img.shields.io/github/stars/ziptie-soft/local-decider?style=social)  
   Local gateway where a small System One decision model answers routine coding-agent questions: permission prompts, command risk, model routing and turn outcomes. YAML policies turn confident answers into actions; uncertain cases fall through to the user or large model. Works with Paseo, Claude Code and Codex; policies start in shadow mode.
 
+- **[loadout](https://github.com/erik-hedstrom/loadout)**  
+  erik-hedstrom · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/erik-hedstrom/loadout)] ![GitHub stars](https://img.shields.io/github/stars/erik-hedstrom/loadout?style=social)  
+  Uses Jev to pick skills, MCP servers and a model tier for each coding-agent session from a large library. Benchmarks report that 50 installed skills added 8,049 input tokens per Claude Code request, and routing costs about $0.001 per decision. Tier-choice quality is not evaluated.
+
 - **[The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961)**  
   Zhengxu Yu, Ke Xu, Meng Fang, Haitham Ammar, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.16961)] [[Code](https://github.com/zhengxuyu/HDM-code)]  
@@ -329,6 +334,11 @@ Models that make structured, probabilistic choices among query-specified options
   Xunzhuo · *GitHub* · 2026-11-12 · `💻 code / results`  
   [[Code](https://github.com/Xunzhuo/dsh-system-one-plugin)] ![GitHub stars](https://img.shields.io/github/stars/Xunzhuo/dsh-system-one-plugin?style=social)  
   @vllm-sr/dsh plugin for DeepSeek Harness. Fast decision models triage requests, guard risky tool calls, shield and mask data and check each step, while vllm-sr/auto acts as System Two. Demo cards show triage of an unclear request and a guard score of 2.00 of 3 on a dangerous command.
+
+- **[llm-model-router](https://github.com/dmoonat/llm-model-router)**  
+  dmoonat · *GitHub* · 2026-11-12 · `💻 code / results`  
+  [[Code](https://github.com/dmoonat/llm-model-router)] ![GitHub stars](https://img.shields.io/github/stars/dmoonat/llm-model-router?style=social)  
+  Google ADK plugins that route each request between gemini-3.1-flash-lite and gemini-3.1-pro-preview with zero output tokens, using local Laya (about 103ms) or hosted gemini-decision-1 (about 607ms). Includes a 5-arm multi-agent evaluation suite and report.
 
 - **[LoMASA: A Local Multi-Agent Sales Assistant with Confidence-Gated Delegation for B2B Quoting](https://arxiv.org/abs/2611.11234)**  
   Yu Liu, Xingbang Du · *Preprint* · 2026-11-08 · `📝 preprint`  
@@ -399,6 +409,11 @@ Models that make structured, probabilistic choices among query-specified options
   Guangren Wang · *Preprint* · 2026-09-28 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2609.36059)] [[Code](https://github.com/Grivn/mnemon-memory-agent)]  
   A memory agent where an LLM plans searches over raw dated records and Jev judges what they return, with rules turning judgments into a small View. With gpt-4.1-mini answering, it scores 91.7% on LoCoMo and 83.8% on LongMemEval-S from under 4k context tokens per question.
+
+- **[jev-harness](https://github.com/PromtEngineer/jev-harness)**  
+  PromtEngineer · *GitHub* · 2026-09-24 · `💻 code / results`  
+  [[Code](https://github.com/PromtEngineer/jev-harness)] ![GitHub stars](https://img.shields.io/github/stars/PromtEngineer/jev-harness?style=social)  
+  Pi agent harness using TypeSafe Jev for four decisions: model-tier router, runbook context picker, tool-call gate (allow, checkpoint, ask, block) and report verifier. Tested on a Postgres store with a Neon branch per run. Includes the benchmark, a dashboard and results.
 
 </details>
 
@@ -917,7 +932,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (33)</b></summary>
+<summary><b>Capability Spectrum (35)</b></summary>
 
 - **[Jev builds](https://github.com/EventumAI/jev-builds)**  
   EventumAI · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -968,6 +983,16 @@ Models that make structured, probabilistic choices among query-specified options
   Marek Šuppa, Jaroslav Kopčan · *Preprint* · 2026-11-15 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.20191)]  
   Swaps the predictors of 24 ACL-venue papers for Jev, a typed decision model, keeping each paper's splits and metric; the 46 test sets form TDM-Gauntlet. Zero-shot Jev directly replaced the paper's predictor on 12 of 46 test sets. With 500 labels, calibration and prompt optimization closed a median 72% of the gap.
+
+- **[systemone (dm-bench)](https://github.com/Abhinand20/systemone)**  
+  Abhinand20 · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/Abhinand20/systemone)] ![GitHub stars](https://img.shields.io/github/stars/Abhinand20/systemone?style=social)  
+  Benchmark comparing typed decision models (jev-1.14.0, gemini-decision-1) with generative gemini-4-hydrogen on tic-tac-toe, Breakout and ViZDoom across pixel, text and hybrid inputs. Includes a seat-balanced head-to-head arena, cost caps, analysis and a trace viewer. No results reported in the README.
+
+- **[typed-decision-models](https://github.com/AdityaThakare72/typed-decision-models)**  
+  AdityaThakare72 · *GitHub* · 2026-11-15 · `💻 code / results`  
+  [[Code](https://github.com/AdityaThakare72/typed-decision-models)] ![GitHub stars](https://img.shields.io/github/stars/AdityaThakare72/typed-decision-models?style=social)  
+  Benchmark on 450 synthetic support tickets comparing Laya (zero-shot base, zero-shot typed-decisions, fine-tuned) with Random Forest, XGBoost and fine-tuned BERT on route, priority and human-needed outputs. Adds a LangGraph router comparing Laya, Gemini and a Laya-first hybrid for latency and cost.
 
 - **[SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777)**  
   Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, et al. · *Preprint* · 2026-11-11 · `📝 preprint`  
@@ -1089,7 +1114,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (31)</b></summary>
+<summary><b>Calibration & Reliability (32)</b></summary>
+
+- **[awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security)**  
+  Sarim-MBZUAI · *GitHub* · 2026-11-22 · `💻 code / results`  
+  [[Code](https://github.com/Sarim-MBZUAI/awesome-jev-security)] ![GitHub stars](https://img.shields.io/github/stars/Sarim-MBZUAI/awesome-jev-security?style=social)  
+  Curated list of papers on the security, robustness and safety of Jev and System One models. Sections cover attacks and adversarial robustness, privacy, Jev as a safety detector, security applications and reliability. Early entries include VisualJevBench, S1-Evo, JevBreak and FlipJev.
 
 - **[Where the Image Sits: Vision-Text Order Bias in Jev](https://arxiv.org/abs/2611.28535)**  
   Youzhi Zhang · *Preprint* · 2026-11-21 · `📝 preprint`  
