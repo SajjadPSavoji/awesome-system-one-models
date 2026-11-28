@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-236-blue)
+![Entries](https://img.shields.io/badge/entries-240-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-28** · [beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit) (Actor)
+- **2026-11-28** · [aosus/mirsad](https://github.com/aosus/mirsad) (Actor)
+- **2026-11-28** · [STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide) (APIs & Specifications)
+- **2026-11-28** · [HillPhelmuth/DecisionsDotNet](https://github.com/HillPhelmuth/DecisionsDotNet) (APIs & Specifications)
 - **2026-11-27** · [lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev) (Judge / Verifier)
 - **2026-11-27** · [awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security) (Calibration & Reliability)
 - **2026-11-27** · [loadout](https://github.com/erik-hedstrom/loadout) (Hybrid Fast/Slow Decision Making)
@@ -26,23 +30,19 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-27** · [llm-model-router](https://github.com/dmoonat/llm-model-router) (Hybrid Fast/Slow Decision Making)
 - **2026-11-27** · [jev-harness](https://github.com/PromtEngineer/jev-harness) (Hybrid Fast/Slow Decision Making)
 - **2026-11-26** · [Jev builds](https://github.com/EventumAI/jev-builds) (Capability Spectrum)
-- **2026-11-26** · [LISA: Leak, Injection & Simplicity Auditor](https://github.com/turenlabs/lisa) (Judge / Verifier)
-- **2026-11-26** · [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) (Judge / Verifier)
-- **2026-11-25** · [SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917) (Judge / Verifier)
-- **2026-11-25** · [EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100) (Capability Spectrum)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (69)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
-- [🤖 Roles in Agents](#-roles-in-agents) (83)
-  - [Actor](#actor) (36)
+- [🤖 Roles in Agents](#-roles-in-agents) (85)
+  - [Actor](#actor) (38)
   - [Judge / Verifier](#judge--verifier) (45)
   - [Teacher for RL](#teacher-for-rl) (2)
-- [⚙️ Inference Systems](#-inference-systems) (11)
+- [⚙️ Inference Systems](#-inference-systems) (13)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
-  - [APIs & Specifications](#apis--specifications) (4)
+  - [APIs & Specifications](#apis--specifications) (6)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (67)
   - [Capability Spectrum](#capability-spectrum) (35)
   - [Calibration & Reliability](#calibration--reliability) (32)
@@ -424,7 +424,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (36)</b></summary>
+<summary><b>Actor (38)</b></summary>
+
+- **[beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit)**  
+  beauwilliams · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/beauwilliams/subq-agent-kit)] ![GitHub stars](https://img.shields.io/github/stars/beauwilliams/subq-agent-kit?style=social)  
+  Tooling that lets coding-agent harnesses (Claude Code, Codex) ask a decision model about the session. Includes a stop check on whether a turn is really done, run in shadow mode by default. Output trimming and a shell-command risk gate were replayed over recorded sessions and parked; trimming did no better than keeping first and last lines.
+
+- **[aosus/mirsad](https://github.com/aosus/mirsad)**  
+  aosus · *GitHub* · 2026-11-25 · `💻 code / results`  
+  [[Code](https://github.com/aosus/mirsad)] ![GitHub stars](https://img.shields.io/github/stars/aosus/mirsad?style=social)  
+  Rust spam-moderation bot for Matrix rooms. Asks a decision model through the OpenRouter Decisions API whether each message from an untrusted sender is spam. Code thresholds the returned probabilities (spam at or above 0.9 enforces). Spam policy is defined in a JSON questions file. Newcomers can be banned; established members are protected.
 
 - **[The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365)**  
   Zhikai Cheng, Shuanghu Wang, Li Jiang · *Preprint* · 2026-11-24 · `📝 preprint`  
@@ -906,12 +916,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (4)</b></summary>
+<summary><b>APIs & Specifications (6)</b></summary>
 
 - **[judgment](https://github.com/chussenot/judgment)**  
   chussenot · *GitHub* · 2026-11-21 · `💻 code / results`  
   [[Code](https://github.com/chussenot/judgment)] ![GitHub stars](https://img.shields.io/github/stars/chussenot/judgment?style=social)  
   Rust crate and jud CLI for typed judgments from System One models. A decision is a .jud rubric file or Rust types; answers are verified before reading, probabilities typed, and decisions testable without a key via recorded answers. jud record, eval and tune grade recordings against labels and propose gate thresholds. Includes a Claude Code plugin.
+
+- **[STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide)**  
+  STAIxBWLB · *GitHub* · 2026-11-08 · `💻 code / results`  
+  [[Code](https://github.com/STAIxBWLB/agent-decide)] ![GitHub stars](https://img.shields.io/github/stars/STAIxBWLB/agent-decide?style=social)  
+  Decision layer (adec) for agents that returns typed choices over System One decision models. Reports probabilities, a top-1 minus top-2 margin and calibrated abstention with closed reasons, and keeps a content-free shadow log. Supports model routing behind policy files, and a logits provider that turns an OpenAI-compatible model into a decider. Has a CLI, loopback server and MCP server.
 
 - **[opensystemoneorg/opensystemone](https://github.com/opensystemoneorg/opensystemone)**  
   opensystemoneorg · *GitHub* · 2026-11-07 · `💻 code / results`  
@@ -922,6 +937,11 @@ Models that make structured, probabilistic choices among query-specified options
   Nace · *GitHub* · 2026-10-29 · `💻 code / results`  
   [[Code](https://github.com/nace-ai/langchain-nace)] ![GitHub stars](https://img.shields.io/github/stars/nace-ai/langchain-nace?style=social)  
   LangChain integration for Drex, Nace's decision models. It provides a classifier, router, LangGraph edge and agent middleware. Drex answers typed questions (yes/no, choice, score) with a probability for every option instead of generated text. Used to route requests, pick models, or check tool calls before they run.
+
+- **[HillPhelmuth/DecisionsDotNet](https://github.com/HillPhelmuth/DecisionsDotNet)**  
+  HillPhelmuth · *GitHub* · 2026-10-05 · `💻 code / results`  
+  [[Code](https://github.com/HillPhelmuth/DecisionsDotNet)] ![GitHub stars](https://img.shields.io/github/stars/HillPhelmuth/DecisionsDotNet?style=social)  
+  Type-safe .NET 10 SDK for LLM decision models. Asks yes/no, choice, score and bounding-box questions and returns calibrated probabilities as typed answers. Works with TypeSafe Jev, OpenRouter, OpenAI, Microsoft Foundry and Azure OpenAI. Add-on packages cover caching, test fakes and Microsoft.Extensions.AI tool, guardrail and workflow-routing integration.
 
 - **[elbruno/ElBruno.AI.Decisions](https://github.com/elbruno/ElBruno.AI.Decisions)**  
   elbruno · *GitHub* · 2026-09-22 · `💻 code / results`  
