@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-235-blue)
+![Entries](https://img.shields.io/badge/entries-236-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-27** · [lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev) (Judge / Verifier)
 - **2026-11-27** · [awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security) (Calibration & Reliability)
 - **2026-11-27** · [loadout](https://github.com/erik-hedstrom/loadout) (Hybrid Fast/Slow Decision Making)
 - **2026-11-27** · [systemone (dm-bench)](https://github.com/Abhinand20/systemone) (Capability Spectrum)
@@ -29,16 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-26** · [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) (Judge / Verifier)
 - **2026-11-25** · [SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917) (Judge / Verifier)
 - **2026-11-25** · [EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering](https://arxiv.org/abs/2611.32100) (Capability Spectrum)
-- **2026-11-25** · [The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows](https://arxiv.org/abs/2611.32365) (Actor)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (69)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
-- [🤖 Roles in Agents](#-roles-in-agents) (82)
+- [🤖 Roles in Agents](#-roles-in-agents) (83)
   - [Actor](#actor) (36)
-  - [Judge / Verifier](#judge--verifier) (44)
+  - [Judge / Verifier](#judge--verifier) (45)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (11)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -611,7 +611,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (44)</b></summary>
+<summary><b>Judge / Verifier (45)</b></summary>
+
+- **[lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev)**  
+  lmbgithub · *GitHub* · 2026-11-27 · `💻 code / results`  
+  [[Code](https://github.com/lmbgithub/ai-resume-screening-system-one-kev)] ![GitHub stars](https://img.shields.io/github/stars/lmbgithub/ai-resume-screening-system-one-kev?style=social)  
+  Compares Kev System One models (0.8B, 4B, 9B), which score fixed answer options in one forward pass, with a gemma4:e2b Ollama LLM judge for resume-requirement screening. Uses 64 hand-labelled decisions on an Apple M1 Max. Kev-4B batch reaches 0.797 accuracy against 0.828 baseline, at 0.9 s per CV against 29 s. Non-inferiority at a 5-point margin is inconclusive.
 
 - **[SOARS: System One Assisted Reranking for Agentic Search](https://arxiv.org/abs/2611.32917)**  
   University of Waterloo; Thomson Reuters Labs; University of Guelph · *Preprint* · 2026-11-24 · `📝 preprint`  
