@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-240-blue)
+![Entries](https://img.shields.io/badge/entries-241-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-28** · [banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router) (Actor)
 - **2026-11-28** · [beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit) (Actor)
 - **2026-11-28** · [aosus/mirsad](https://github.com/aosus/mirsad) (Actor)
 - **2026-11-28** · [STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide) (APIs & Specifications)
@@ -29,15 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-27** · [typed-decision-models](https://github.com/AdityaThakare72/typed-decision-models) (Capability Spectrum)
 - **2026-11-27** · [llm-model-router](https://github.com/dmoonat/llm-model-router) (Hybrid Fast/Slow Decision Making)
 - **2026-11-27** · [jev-harness](https://github.com/PromtEngineer/jev-harness) (Hybrid Fast/Slow Decision Making)
-- **2026-11-26** · [Jev builds](https://github.com/EventumAI/jev-builds) (Capability Spectrum)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (69)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
-- [🤖 Roles in Agents](#-roles-in-agents) (85)
-  - [Actor](#actor) (38)
+- [🤖 Roles in Agents](#-roles-in-agents) (86)
+  - [Actor](#actor) (39)
   - [Judge / Verifier](#judge--verifier) (45)
   - [Teacher for RL](#teacher-for-rl) (2)
 - [⚙️ Inference Systems](#-inference-systems) (13)
@@ -424,7 +424,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (38)</b></summary>
+<summary><b>Actor (39)</b></summary>
+
+- **[banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router)**  
+  gabrielrojasnyc · *GitHub* · 2026-11-28 · `💻 code / results`  
+  [[Code](https://github.com/gabrielrojasnyc/banking-intent-router)] ![GitHub stars](https://img.shields.io/github/stars/gabrielrojasnyc/banking-intent-router?style=social)  
+  Demo that routes a typed query to one of 210 agents with a single decision model call (Jev, TypeSafe AI, via Vercel AI Gateway). On 300 queries, 1,500 live calls: 97.3% routing accuracy, p50 latency 204 ms. On 50 queries, Jev scored 96% top-pick accuracy against 94% for Claude Haiku 5.5 with tools. p50 latency was 210 ms against 701 ms.
 
 - **[beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit)**  
   beauwilliams · *GitHub* · 2026-11-27 · `💻 code / results`  
