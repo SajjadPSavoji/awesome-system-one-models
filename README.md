@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-241-blue)
+![Entries](https://img.shields.io/badge/entries-243-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-29** · [The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning](https://arxiv.org/abs/2611.07934) (Teacher for RL)
+- **2026-11-29** · [webfold-ai/autofold](https://github.com/webfold-ai/autofold) (Distillation & Adaptive Computation)
 - **2026-11-28** · [banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router) (Actor)
 - **2026-11-28** · [beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit) (Actor)
 - **2026-11-28** · [aosus/mirsad](https://github.com/aosus/mirsad) (Actor)
@@ -28,18 +30,16 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-27** · [loadout](https://github.com/erik-hedstrom/loadout) (Hybrid Fast/Slow Decision Making)
 - **2026-11-27** · [systemone (dm-bench)](https://github.com/Abhinand20/systemone) (Capability Spectrum)
 - **2026-11-27** · [typed-decision-models](https://github.com/AdityaThakare72/typed-decision-models) (Capability Spectrum)
-- **2026-11-27** · [llm-model-router](https://github.com/dmoonat/llm-model-router) (Hybrid Fast/Slow Decision Making)
-- **2026-11-27** · [jev-harness](https://github.com/PromtEngineer/jev-harness) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (69)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (43)
+- [🧠 Models & Methods](#-models--methods) (70)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (44)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
-- [🤖 Roles in Agents](#-roles-in-agents) (86)
+- [🤖 Roles in Agents](#-roles-in-agents) (87)
   - [Actor](#actor) (39)
   - [Judge / Verifier](#judge--verifier) (45)
-  - [Teacher for RL](#teacher-for-rl) (2)
+  - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (13)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (6)
@@ -61,7 +61,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (43)</b></summary>
+<summary><b>Distillation & Adaptive Computation (44)</b></summary>
 
 - **[Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613)**  
   McGill University · *Preprint* · 2026-11-23 · `📝 preprint`  
@@ -277,6 +277,11 @@ Models that make structured, probabilistic choices among query-specified options
   S1LV3RJ1NX · *GitHub* · 2026-09-20 · `💻 code / results`  
   [[Code](https://github.com/S1LV3RJ1NX/openjev)] [[Model](https://huggingface.co/s1lv3rj1nx/openjev-general-lora)] ![GitHub stars](https://img.shields.io/github/stars/S1LV3RJ1NX/openjev?style=social)  
   Open System One models answering typed questions (choice, rubric score, yes/no probability) in one forward pass, trainable on your own data. Default is a rank-16 LoRA on Qwen3-1.7B, which won an architecture ablation against a ModernBERT encoder on all seven held-out benchmarks.
+
+- **[webfold-ai/autofold](https://github.com/webfold-ai/autofold)**  
+  webfold-ai · *GitHub* · 2026-07-23 · `💻 code / results`  
+  [[Code](https://github.com/webfold-ai/autofold)] ![GitHub stars](https://img.shields.io/github/stars/webfold-ai/autofold?style=social)  
+  Rust library that distills an agent or LLM's routing, classification and extraction behavior into a gradient-boosted-tree decision model. A split-conformal admission guard decides per input whether the distilled model may answer. It also has a determinism census, a ratchet and a contract gate. Preview build; the README says it does not reproduce the source paper's claims.
 
 </details>
 
@@ -858,7 +863,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="teacher-for-rl"></a>
 
 <details>
-<summary><b>Teacher for RL (2)</b></summary>
+<summary><b>Teacher for RL (3)</b></summary>
 
 - **[Decision Models Are General-Purpose Process Reward Models](https://arxiv.org/abs/2611.27068)**  
   Jiajun Fan, Qinglong Zheng, Ziwen Wang, Bangji Yang, et al. · *Preprint* · 2026-11-20 · `📝 preprint`  
@@ -869,6 +874,11 @@ Models that make structured, probabilistic choices among query-specified options
   Zhejiang University; Baidu · *Preprint* · 2026-11-12 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.17167)] [[Code](https://github.com/ZJU-REAL/decision-agents)]  
   Compares three decision models and three LLMs as actors and judges on ALFWorld, and uses JEV as an RL teacher. As a teacher, JEV raises a Qwen2.5-1.5B policy over GRPO from 72.8% to 82.9% success on ALFWorld and from 56.8% to 71.4% on WebShop.
+
+- **[The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning](https://arxiv.org/abs/2611.07934)**  
+  *Preprint* · 2026-11-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.07934)]  
+  Presents Decision Model-Guided Training (DMGT). Decision models given an environment and task description perform well on sparse-reward tasks but do not learn from reward. RL agents learn from reward but explore slowly. DMGT uses decision models to guide RL training in sparse-reward settings.
 
 </details>
 
