@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-252-blue)
+![Entries](https://img.shields.io/badge/entries-254-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,6 +21,8 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-30** · [Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms) (APIs & Specifications)
 - **2026-11-30** · [erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi) (Actor)
 - **2026-11-30** · [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) (Distillation & Adaptive Computation)
+- **2026-11-30** · [System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article) (Capability Spectrum)
+- **2026-11-30** · [Application of System One Models for Zero-Shot Network Anomaly Detection](https://github.com/hollosigergely/system1-paper-testbed) (Capability Spectrum)
 - **2026-11-30** · [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474) (Distillation & Adaptive Computation)
 - **2026-11-30** · [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375) (Actor)
 - **2026-11-30** · [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204) (Hybrid Fast/Slow Decision Making)
@@ -28,8 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-30** · [DevItaliya22/jev-chess](https://github.com/DevItaliya22/jev-chess) (Capability Spectrum)
 - **2026-11-30** · [oneryalcin/hunch](https://github.com/oneryalcin/hunch) (Calibration & Reliability)
 - **2026-11-29** · [The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning](https://arxiv.org/abs/2611.07934) (Teacher for RL)
-- **2026-11-29** · [webfold-ai/autofold](https://github.com/webfold-ai/autofold) (Distillation & Adaptive Computation)
-- **2026-11-28** · [banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router) (Actor)
 
 ## Contents
 
@@ -43,8 +43,8 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (14)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (7)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (70)
-  - [Capability Spectrum](#capability-spectrum) (36)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (72)
+  - [Capability Spectrum](#capability-spectrum) (38)
   - [Calibration & Reliability](#calibration--reliability) (34)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
@@ -1002,7 +1002,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (36)</b></summary>
+<summary><b>Capability Spectrum (38)</b></summary>
+
+- **[System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article)**  
+  opellius-ai · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/opellius-ai/som-vs-llm-article)] ![GitHub stars](https://img.shields.io/github/stars/opellius-ai/som-vs-llm-article?style=social)  
+  Resources for a four-part article series benchmarking System One decision models, general LLMs and specialized safety models as the entry-point gate of an AI system. Covers safety (MLCommons hazards) and security (OWASP LLM risks) labels, with result charts, model result cards and per-wording taxonomies.
+
+- **[Application of System One Models for Zero-Shot Network Anomaly Detection](https://github.com/hollosigergely/system1-paper-testbed)**  
+  hollosigergely · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/hollosigergely/system1-paper-testbed)] ![GitHub stars](https://img.shields.io/github/stars/hollosigergely/system1-paper-testbed?style=social)  
+  Testbed code for a paper on System One models for zero-shot network anomaly detection. An emulated Abilene backbone replays real traffic matrices with injected labelled faults. Telemetry becomes textual states sent to pplx-decider-v1.3, pplx-decider-flash-v1.3 and Jev. Answers are scored against ground truth at matched false-alarm rate.
 
 - **[Jev builds](https://github.com/EventumAI/jev-builds)**  
   EventumAI · *GitHub* · 2026-11-25 · `💻 code / results`  
