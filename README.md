@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-243-blue)
+![Entries](https://img.shields.io/badge/entries-252-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,34 +18,34 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-11-30** · [Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms) (APIs & Specifications)
+- **2026-11-30** · [erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi) (Actor)
+- **2026-11-30** · [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) (Distillation & Adaptive Computation)
+- **2026-11-30** · [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474) (Distillation & Adaptive Computation)
+- **2026-11-30** · [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375) (Actor)
+- **2026-11-30** · [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204) (Hybrid Fast/Slow Decision Making)
+- **2026-11-30** · [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493) (Calibration & Reliability)
+- **2026-11-30** · [DevItaliya22/jev-chess](https://github.com/DevItaliya22/jev-chess) (Capability Spectrum)
+- **2026-11-30** · [oneryalcin/hunch](https://github.com/oneryalcin/hunch) (Calibration & Reliability)
 - **2026-11-29** · [The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning](https://arxiv.org/abs/2611.07934) (Teacher for RL)
 - **2026-11-29** · [webfold-ai/autofold](https://github.com/webfold-ai/autofold) (Distillation & Adaptive Computation)
 - **2026-11-28** · [banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router) (Actor)
-- **2026-11-28** · [beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit) (Actor)
-- **2026-11-28** · [aosus/mirsad](https://github.com/aosus/mirsad) (Actor)
-- **2026-11-28** · [STAIxBWLB/agent-decide](https://github.com/STAIxBWLB/agent-decide) (APIs & Specifications)
-- **2026-11-28** · [HillPhelmuth/DecisionsDotNet](https://github.com/HillPhelmuth/DecisionsDotNet) (APIs & Specifications)
-- **2026-11-27** · [lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev) (Judge / Verifier)
-- **2026-11-27** · [awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security) (Calibration & Reliability)
-- **2026-11-27** · [loadout](https://github.com/erik-hedstrom/loadout) (Hybrid Fast/Slow Decision Making)
-- **2026-11-27** · [systemone (dm-bench)](https://github.com/Abhinand20/systemone) (Capability Spectrum)
-- **2026-11-27** · [typed-decision-models](https://github.com/AdityaThakare72/typed-decision-models) (Capability Spectrum)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (70)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (44)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (26)
-- [🤖 Roles in Agents](#-roles-in-agents) (87)
-  - [Actor](#actor) (39)
+- [🧠 Models & Methods](#-models--methods) (73)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (46)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (27)
+- [🤖 Roles in Agents](#-roles-in-agents) (89)
+  - [Actor](#actor) (41)
   - [Judge / Verifier](#judge--verifier) (45)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (13)
+- [⚙️ Inference Systems](#-inference-systems) (14)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
-  - [APIs & Specifications](#apis--specifications) (6)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (67)
-  - [Capability Spectrum](#capability-spectrum) (35)
-  - [Calibration & Reliability](#calibration--reliability) (32)
+  - [APIs & Specifications](#apis--specifications) (7)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (70)
+  - [Capability Spectrum](#capability-spectrum) (36)
+  - [Calibration & Reliability](#calibration--reliability) (34)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -61,7 +61,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (44)</b></summary>
+<summary><b>Distillation & Adaptive Computation (46)</b></summary>
+
+- **[izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith)**  
+  izam-mohammed · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/izam-mohammed/decisionsmith)] ![GitHub stars](https://img.shields.io/github/stars/izam-mohammed/decisionsmith?style=social)  
+  Python library that starts with an LLM teacher, logs its typed decisions from Pydantic schemas, calibrates and fine-tunes a System One student (Jev, Laya) on them, and moves fields to the student by confidence threshold and audit. README cites Laya benchmarks of 0.36 accuracy before fine-tuning and 0.77 after.
+
+- **[JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474)**  
+  Nanjing University; Shanghai AI Laboratory · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.37474)]  
+  A coding agent proposes and refines decision procedures for training-free decision models, and an independent judge admits only candidates that rely on the model. One procedure found on one model transfers to five open models and six unseen tasks, raising average score from 51.9% (LLM2Jev) to 60.0% while running 5.3 times faster.
 
 - **[Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613)**  
   McGill University · *Preprint* · 2026-11-23 · `📝 preprint`  
@@ -288,7 +298,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (26)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (27)</b></summary>
+
+- **[Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204)**  
+  Riccardo Terrenzi · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.37204)]  
+  In agentic knowledge graph QA, an LLM navigator plans the search while a decision model behind the tools chooses relations and judges rows. On four Freebase benchmarks the agent performs comparably to Search-on-Graph, the strongest training-free agent, while its LLM reads 4 to 6 times fewer tokens.
 
 - **[siddharthprakash1/surety](https://github.com/siddharthprakash1/surety)**  
   siddharthprakash1 · *GitHub* · 2026-11-24 · `💻 code / results`  
@@ -429,7 +444,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (39)</b></summary>
+<summary><b>Actor (41)</b></summary>
+
+- **[erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi)**  
+  erenciracioglu-dotcom · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/erenciracioglu-dotcom/ajan-dunyasi)] ![GitHub stars](https://img.shields.io/github/stars/erenciracioglu-dotcom/ajan-dunyasi?style=social)  
+  Grid-world where agents are played by the d1-2B decision model, which answers a typed multiple-choice question in one forward pass via llama.cpp /v1/systemone. Compares random, greedy, oracle, d1-2B (with notes and inheritance) and a 27B model over 1500-turn runs, 10 seeds for rule arms and 4 for LLM arms; d1-2B without memory averages population 21.0 ± 3.0.
 
 - **[banking-intent-router](https://github.com/gabrielrojasnyc/banking-intent-router)**  
   gabrielrojasnyc · *GitHub* · 2026-11-28 · `💻 code / results`  
@@ -440,6 +460,11 @@ Models that make structured, probabilistic choices among query-specified options
   beauwilliams · *GitHub* · 2026-11-27 · `💻 code / results`  
   [[Code](https://github.com/beauwilliams/subq-agent-kit)] ![GitHub stars](https://img.shields.io/github/stars/beauwilliams/subq-agent-kit?style=social)  
   Tooling that lets coding-agent harnesses (Claude Code, Codex) ask a decision model about the session. Includes a stop check on whether a turn is really done, run in shadow mode by default. Output trimming and a shell-command risk gate were replayed over recorded sessions and parked; trimming did no better than keeping first and last lines.
+
+- **[LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375)**  
+  LightDecision-1 Team, Junhao Shen, Mingqi Gao, Zishan Xu, et al. · *Preprint* · 2026-11-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.37375)] [[Code](https://github.com/LightDecision/lightdecision-1)] [[Project](https://lightdecision.github.io/)] ![GitHub stars](https://img.shields.io/github/stars/LightDecision/lightdecision-1?style=social)  
+  4B and 27B multimodal System-1 decision models output a probability distribution over a variable set of natural-language options in one forward pass, using per-option branches, a permutation-equivariant attention head, SFT and RL. The 27B model reaches 41.33% progress on GameWorld and 48.67% success on EmbodiedBench-Habitat.
 
 - **[aosus/mirsad](https://github.com/aosus/mirsad)**  
   aosus · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -931,7 +956,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (6)</b></summary>
+<summary><b>APIs & Specifications (7)</b></summary>
+
+- **[Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms)**  
+  Poobalan1210 · *GitHub* · 2026-11-30 · `💻 code / results`  
+  [[Code](https://github.com/Poobalan1210/strands-decider-microvms)] ![GitHub stars](https://img.shields.io/github/stars/Poobalan1210/strands-decider-microvms?style=social)  
+  Shared strands-decider-2B decision model served on AWS Lambda MicroVMs behind a router Lambda, with typed questions and calibrated answers. Reports before/after fixes: bf16 weights cut memory from 8.7 to 4.0 GB and p50 from 7.7 to 3.7 s; per-key limit cut a quiet key's p50 from 5.0-5.3 s to 1.4 s.
 
 - **[judgment](https://github.com/chussenot/judgment)**  
   chussenot · *GitHub* · 2026-11-21 · `💻 code / results`  
@@ -972,7 +1002,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (35)</b></summary>
+<summary><b>Capability Spectrum (36)</b></summary>
 
 - **[Jev builds](https://github.com/EventumAI/jev-builds)**  
   EventumAI · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -1033,6 +1063,11 @@ Models that make structured, probabilistic choices among query-specified options
   AdityaThakare72 · *GitHub* · 2026-11-15 · `💻 code / results`  
   [[Code](https://github.com/AdityaThakare72/typed-decision-models)] ![GitHub stars](https://img.shields.io/github/stars/AdityaThakare72/typed-decision-models?style=social)  
   Benchmark on 450 synthetic support tickets comparing Laya (zero-shot base, zero-shot typed-decisions, fine-tuned) with Random Forest, XGBoost and fine-tuned BERT on route, priority and human-needed outputs. Adds a LangGraph router comparing Laya, Gemini and a Laya-first hybrid for latency and cost.
+
+- **[DevItaliya22/jev-chess](https://github.com/DevItaliya22/jev-chess)**  
+  DevItaliya22 · *GitHub* · 2026-11-14 · `💻 code / results`  
+  [[Code](https://github.com/DevItaliya22/jev-chess)] ![GitHub stars](https://img.shields.io/github/stars/DevItaliya22/jev-chess?style=social)  
+  Jev plays chess by answering one choice question whose options are all legal moves, with moves graded by Stockfish. Reports 12 straight losses to Stockfish, 0/6 at 1320 Elo and 0/6 at Skill Level 0. Compares games with and without a rules primer; 5 versus 2 games, too few to separate.
 
 - **[SO-Arena: Benchmarking the Capability Spectrum and Reliability of System One Models](https://arxiv.org/abs/2611.15777)**  
   Lichen Li, Ziping Dong, Sicheng Feng, Qi Li, et al. · *Preprint* · 2026-11-11 · `📝 preprint`  
@@ -1154,7 +1189,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (32)</b></summary>
+<summary><b>Calibration & Reliability (34)</b></summary>
+
+- **[Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493)**  
+  Andrew Cheng, Jonathan Geuter, David Alvarez-Melis, Adityanarayanan Radhakrishnan · *Preprint* · 2026-11-26 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.36493)]  
+  Trains a linear probe on attention features to predict leave-one-out attribution scores, giving evidence for System One outputs in one forward pass with 2-7% latency overhead. On Gemma-family System One models and seven datasets, it outperforms nine baselines at recovering human-annotated evidence and is nearly two orders of magnitude faster than the second best.
 
 - **[awesome-jev-security](https://github.com/Sarim-MBZUAI/awesome-jev-security)**  
   Sarim-MBZUAI · *GitHub* · 2026-11-22 · `💻 code / results`  
@@ -1185,6 +1225,11 @@ Models that make structured, probabilistic choices among query-specified options
   webtyp · *GitHub* · 2026-11-16 · `💻 code / results`  
   [[Code](https://github.com/webtyp/agenteval)] ![GitHub stars](https://img.shields.io/github/stars/webtyp/agenteval?style=social)  
   Go framework that runs each agent scenario N times against local models (a decision model as decider, a small writer model) and reports a success rate. Deterministic checks plus a local decision-model judge score each run; scenarios set a minimum pass count.
+
+- **[oneryalcin/hunch](https://github.com/oneryalcin/hunch)**  
+  oneryalcin · *GitHub* · 2026-11-14 · `💻 code / results`  
+  [[Code](https://github.com/oneryalcin/hunch)] ![GitHub stars](https://img.shields.io/github/stars/oneryalcin/hunch?style=social)  
+  Declarative YAML specs for System One model judgments, with batch runs, cached answers, act/review probability bars, tests on reviewed cases, and a diff command that shows which answers a change would flip. Includes a bundled coding-agent command-guard example and Claude Code and Codex hooks.
 
 - **[S1-Evo: Experience-Guided Evidence Competition Attacks on Typed System-1 Decision Models](https://arxiv.org/abs/2611.16937)**  
   Kaixiang Wang, Junjie Li, Zhaojiacheng Zhou, Jiong Lou, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
