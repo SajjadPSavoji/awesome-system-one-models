@@ -297,7 +297,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **[Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents](https://arxiv.org/abs/2611.28947)**  
   Jiaqi Su, Jie-Jing Shao, Yichen Liu, Long-Kai Huang, et al. · *Preprint* · 2026-11-21 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2611.28947)]  
+  [[Paper](https://arxiv.org/abs/2611.28947)] [[Code](https://github.com/SuJQ0722/NightWatch)] ![GitHub stars](https://img.shields.io/github/stars/SuJQ0722/NightWatch?style=social)  
   NightWatch pairs a VLM computer-use agent with NightWatch-0.8B, a System-1 model that monitors the interface stream and wakes or interrupts the agent. On OSWorld-Verified it cuts non-reasoning wall-clock time by 33% and wasted time by 53% at on-par success; DynaCU-Bench success rises from 39.5% to 44.2%.
 
 - **[Smart Request Router: System 1 / System 2](https://github.com/Leito2/smart-request-router)**  
