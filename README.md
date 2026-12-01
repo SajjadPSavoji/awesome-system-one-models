@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-254-blue)
+![Entries](https://img.shields.io/badge/entries-255-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -29,12 +29,12 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-11-30** · [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493) (Calibration & Reliability)
 - **2026-11-30** · [DevItaliya22/jev-chess](https://github.com/DevItaliya22/jev-chess) (Capability Spectrum)
 - **2026-11-30** · [oneryalcin/hunch](https://github.com/oneryalcin/hunch) (Calibration & Reliability)
-- **2026-11-29** · [The Blindfolded Controller: Decision Model-Guided Training for Reinforcement Learning](https://arxiv.org/abs/2611.07934) (Teacher for RL)
+- **2026-11-30** · [Endgame-Labs/understudy](https://github.com/Endgame-Labs/understudy) (Distillation & Adaptive Computation)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (73)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (46)
+- [🧠 Models & Methods](#-models--methods) (74)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (47)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (27)
 - [🤖 Roles in Agents](#-roles-in-agents) (89)
   - [Actor](#actor) (41)
@@ -61,7 +61,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (46)</b></summary>
+<summary><b>Distillation & Adaptive Computation (47)</b></summary>
 
 - **[izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith)**  
   izam-mohammed · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -142,6 +142,11 @@ Models that make structured, probabilistic choices among query-specified options
   Ajitabh Kumar · *ICAIF 2026 Workshop* · 2026-11-02 · `📄 peer-reviewed`  
   [[Paper](https://arxiv.org/abs/2611.03755)]  
   Trains System-1 decision models across two families and nine rungs from 0.8B to 32B with one LoRA recipe on a public benchmark and two finance corpora. Narrow fine-tuning costs general decision competence 9-45 points; on reality-labeled outcomes every rung lands at the prior baseline (accuracy 0.37-0.38) with calibrated flat probabilities.
+
+- **[Endgame-Labs/understudy](https://github.com/Endgame-Labs/understudy)**  
+  Endgame-Labs · *GitHub* · 2026-11-02 · `💻 code / results`  
+  [[Code](https://github.com/Endgame-Labs/understudy)] ![GitHub stars](https://img.shields.io/github/stars/Endgame-Labs/understudy?style=social)  
+  CPU-only drop-in proxy for System One models (Jev, Rune, Clef). It forwards requests to the lead model and trains small CPU 'understudents' on the answers. Eleven designs compete per question type. A student that reaches near-parity with the lead graduates and answers itself. Sampled audits against the lead demote students that slip.
 
 - **[EDU-Jev Training System-One Decision Models for Education](https://arxiv.org/abs/2610.41079)**  
   King's College London · *Preprint* · 2026-10-29 · `📝 preprint`  
