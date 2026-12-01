@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-261-blue)
+![Entries](https://img.shields.io/badge/entries-262-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -24,21 +24,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-01** · [When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088) (Hybrid Fast/Slow Decision Making)
 - **2026-12-01** · [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709) (Calibration & Reliability)
 - **2026-12-01** · [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866) (Actor)
+- **2026-12-01** · [Decision Models as Verifiers for Web Agents](https://github.com/shankar-soma/decision-model-verifier) (Judge / Verifier)
 - **2026-11-30** · [Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms) (APIs & Specifications)
 - **2026-11-30** · [erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi) (Actor)
 - **2026-11-30** · [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) (Distillation & Adaptive Computation)
 - **2026-11-30** · [System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article) (Capability Spectrum)
 - **2026-11-30** · [Application of System One Models for Zero-Shot Network Anomaly Detection](https://github.com/hollosigergely/system1-paper-testbed) (Capability Spectrum)
-- **2026-11-30** · [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474) (Distillation & Adaptive Computation)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (75)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (47)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (28)
-- [🤖 Roles in Agents](#-roles-in-agents) (90)
+- [🤖 Roles in Agents](#-roles-in-agents) (91)
   - [Actor](#actor) (42)
-  - [Judge / Verifier](#judge--verifier) (45)
+  - [Judge / Verifier](#judge--verifier) (46)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (14)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
@@ -671,7 +671,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (45)</b></summary>
+<summary><b>Judge / Verifier (46)</b></summary>
 
 - **[lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev)**  
   lmbgithub · *GitHub* · 2026-11-27 · `💻 code / results`  
@@ -837,6 +837,11 @@ Models that make structured, probabilistic choices among query-specified options
   Xupeng Chen, Chenqian Le · *Preprint* · 2026-10-11 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.15710)]  
   Evaluates Jev as a gate for retiring stored memory claims on 500 labelled pairs. Jev never retired a claim on 141 same-conversation non-changes, but the binary gate retires 39.2% of claims whose change is only suggested; a three-way decision cuts this to 15.5% at a 15.3-point detection cost.
+
+- **[Decision Models as Verifiers for Web Agents](https://github.com/shankar-soma/decision-model-verifier)**  
+  shankar-soma · *GitHub* · 2026-10-10 · `💻 code / results`  
+  [[Code](https://github.com/shankar-soma/decision-model-verifier)] ![GitHub stars](https://img.shields.io/github/stars/shankar-soma/decision-model-verifier?style=social)  
+  Uses a decision model (Jev) to judge whether web agent runs succeeded and had side effects, from short run records. Evaluated on the AgentRewardBench test split (1,106 runs). Success F1 is 73.2 with about 3,400 input tokens per run. A Qwen judge on raw input scores 73.4 with about 11,100 tokens.
 
 - **[madxmike/gallant](https://github.com/madxmike/gallant)**  
   madxmike · *GitHub* · 2026-10-09 · `💻 code / results`  
