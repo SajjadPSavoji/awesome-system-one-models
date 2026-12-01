@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-255-blue)
+![Entries](https://img.shields.io/badge/entries-261-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,34 +18,34 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-01** · [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675) (Capability Spectrum)
+- **2026-12-01** · [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528) (Calibration & Reliability)
+- **2026-12-01** · [Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947) (Calibration & Reliability)
+- **2026-12-01** · [When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088) (Hybrid Fast/Slow Decision Making)
+- **2026-12-01** · [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709) (Calibration & Reliability)
+- **2026-12-01** · [Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866) (Actor)
 - **2026-11-30** · [Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms) (APIs & Specifications)
 - **2026-11-30** · [erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi) (Actor)
 - **2026-11-30** · [izam-mohammed/decisionsmith](https://github.com/izam-mohammed/decisionsmith) (Distillation & Adaptive Computation)
 - **2026-11-30** · [System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article) (Capability Spectrum)
 - **2026-11-30** · [Application of System One Models for Zero-Shot Network Anomaly Detection](https://github.com/hollosigergely/system1-paper-testbed) (Capability Spectrum)
 - **2026-11-30** · [JAMS: Optimizing Training-Free Decision Models with Judge-Gated Agentic Middleware Search](https://arxiv.org/abs/2611.37474) (Distillation & Adaptive Computation)
-- **2026-11-30** · [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://arxiv.org/abs/2611.37375) (Actor)
-- **2026-11-30** · [Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204) (Hybrid Fast/Slow Decision Making)
-- **2026-11-30** · [Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493) (Calibration & Reliability)
-- **2026-11-30** · [DevItaliya22/jev-chess](https://github.com/DevItaliya22/jev-chess) (Capability Spectrum)
-- **2026-11-30** · [oneryalcin/hunch](https://github.com/oneryalcin/hunch) (Calibration & Reliability)
-- **2026-11-30** · [Endgame-Labs/understudy](https://github.com/Endgame-Labs/understudy) (Distillation & Adaptive Computation)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (74)
+- [🧠 Models & Methods](#-models--methods) (75)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (47)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (27)
-- [🤖 Roles in Agents](#-roles-in-agents) (89)
-  - [Actor](#actor) (41)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (28)
+- [🤖 Roles in Agents](#-roles-in-agents) (90)
+  - [Actor](#actor) (42)
   - [Judge / Verifier](#judge--verifier) (45)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (14)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
   - [APIs & Specifications](#apis--specifications) (7)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (72)
-  - [Capability Spectrum](#capability-spectrum) (38)
-  - [Calibration & Reliability](#calibration--reliability) (34)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (76)
+  - [Capability Spectrum](#capability-spectrum) (39)
+  - [Calibration & Reliability](#calibration--reliability) (37)
 - [🧪 Speech & Audio](#-speech--audio) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
 - [Legend](#legend)
@@ -303,7 +303,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (27)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (28)</b></summary>
+
+- **[When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088)**  
+  Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, et al. · *Preprint* · 2026-11-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39088)]  
+  Organizes ten high-level decision functions and evaluates delegating them to Jev, a System One model, across six host LLMs on OfficeQA Pro, ALFWorld and SpreadsheetBench. Delegation gains depend on host and workflow, can reverse across workflows, and adding more decisions may not improve performance or save host tokens.
 
 - **[Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models](https://arxiv.org/abs/2611.37204)**  
   Riccardo Terrenzi · *Preprint* · 2026-11-27 · `📝 preprint`  
@@ -449,7 +454,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (41)</b></summary>
+<summary><b>Actor (42)</b></summary>
 
 - **[erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi)**  
   erenciracioglu-dotcom · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -460,6 +465,11 @@ Models that make structured, probabilistic choices among query-specified options
   gabrielrojasnyc · *GitHub* · 2026-11-28 · `💻 code / results`  
   [[Code](https://github.com/gabrielrojasnyc/banking-intent-router)] ![GitHub stars](https://img.shields.io/github/stars/gabrielrojasnyc/banking-intent-router?style=social)  
   Demo that routes a typed query to one of 210 agents with a single decision model call (Jev, TypeSafe AI, via Vercel AI Gateway). On 300 queries, 1,500 live calls: 97.3% routing accuracy, p50 latency 204 ms. On 50 queries, Jev scored 96% top-pick accuracy against 94% for Claude Haiku 5.5 with tools. p50 latency was 210 ms against 701 ms.
+
+- **[Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models](https://arxiv.org/abs/2611.38866)**  
+  Geewook Kim · *Preprint* · 2026-11-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.38866)] [[Code](https://github.com/naver-ai/ReadPoint)] [[Project](https://naver-ai.github.io/ReadPoint/)]  
+  Reads a VLM's next-digit probabilities for coordinates as a pointing decision model in one pass, with a yes/no self-check. Across twelve VLMs up to 4B parameters, it is 1.9 to 4.4 pp more accurate than the same VLM fine-tuned to write its point. Tested in a drone simulator on a Raspberry Pi 5 and on web tasks.
 
 - **[beauwilliams/subq-agent-kit](https://github.com/beauwilliams/subq-agent-kit)**  
   beauwilliams · *GitHub* · 2026-11-27 · `💻 code / results`  
@@ -1007,7 +1017,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (38)</b></summary>
+<summary><b>Capability Spectrum (39)</b></summary>
 
 - **[System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article)**  
   opellius-ai · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -1018,6 +1028,11 @@ Models that make structured, probabilistic choices among query-specified options
   hollosigergely · *GitHub* · 2026-11-30 · `💻 code / results`  
   [[Code](https://github.com/hollosigergely/system1-paper-testbed)] ![GitHub stars](https://img.shields.io/github/stars/hollosigergely/system1-paper-testbed?style=social)  
   Testbed code for a paper on System One models for zero-shot network anomaly detection. An emulated Abilene backbone replays real traffic matrices with injected labelled faults. Telemetry becomes textual states sent to pplx-decider-v1.3, pplx-decider-flash-v1.3 and Jev. Answers are scored against ground truth at matched false-alarm rate.
+
+- **[HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675)**  
+  Dengzhe Hou · *Preprint* · 2026-11-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.41675)] [[Code](https://github.com/dengzhe-hou/HumanDec)]  
+  Compares System One decision models with matched base models on predicting human visual choices, using two model pairs. Decision checkpoints start ahead in human-choice NLL in six external settings. Human-choice adaptation reduces or reverses the advantage in 16 of 18 paired contrasts. Transfer is tested on ImageNet16H.
 
 - **[Jev builds](https://github.com/EventumAI/jev-builds)**  
   EventumAI · *GitHub* · 2026-11-25 · `💻 code / results`  
@@ -1204,7 +1219,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (34)</b></summary>
+<summary><b>Calibration & Reliability (37)</b></summary>
+
+- **[Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528)**  
+  Junwei Yao, Yongxi Zhou, Wenbo Ye, Yanxian Chen, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.40528)]  
+  Tests three assumptions about typed decision APIs (Boolean and Choice probabilities) on 13 released systems, on synthetic tasks with known probabilities and on ChaosNLI human judgments. For 3 of the 13 systems, decisions from either question type are wrong more often than the base rate. Each assumption fails on some systems.
+
+- **[Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947)**  
+  Farjan Ahmmed, Izaz Ahmmed Tuhin · *Preprint* · 2026-11-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.39947)] [[Code](https://github.com/shejanahmmed/gram-choice-head)]  
+  Shows softmax readouts in single-pass typed decision models fail under option splitting: five paraphrased clones drop accuracy up to 39.0% (96.0% to 57.0%). Proposes a Gram-Discounted Choice Head, Block-Diagonal Parallel-Mask LoRA and an Orthogonal Set Adapter. Tested on CLINC150, Banking77 and OpenDecisions across three architectures, recovering up to +24.0% zero-shot accuracy.
+
+- **[Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709)**  
+  Bo Li, Yue Yang, Xin Zheng, David Lemphers, et al. · *Preprint* · 2026-11-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2611.38709)]  
+  Measurement study of security vulnerabilities in System One model applications. Analyzes 1359 vulnerabilities from 523 applications, identifying 17 vulnerability types and 34 root causes across five workflow stages. Examines developer mitigation practices and trade-offs, and reports 12 key findings.
 
 - **[Jevidence: Evidence for System One Model Decisions](https://arxiv.org/abs/2611.36493)**  
   Andrew Cheng, Jonathan Geuter, David Alvarez-Melis, Adityanarayanan Radhakrishnan · *Preprint* · 2026-11-26 · `📝 preprint`  
