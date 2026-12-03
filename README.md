@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-270-blue)
+![Entries](https://img.shields.io/badge/entries-271-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Hybrid Fast/Slow Decision Making)
 - **2026-12-02** · [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014) (Distillation & Adaptive Computation)
 - **2026-12-02** · [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275) (Capability Spectrum)
 - **2026-12-02** · [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182) (Judge / Verifier)
@@ -29,13 +30,12 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-01** · [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675) (Capability Spectrum)
 - **2026-12-01** · [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528) (Calibration & Reliability)
 - **2026-12-01** · [Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947) (Calibration & Reliability)
-- **2026-12-01** · [When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (76)
+- [🧠 Models & Methods](#-models--methods) (77)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (28)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (29)
 - [🤖 Roles in Agents](#-roles-in-agents) (96)
   - [Actor](#actor) (44)
   - [Judge / Verifier](#judge--verifier) (49)
@@ -308,7 +308,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (28)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (29)</b></summary>
+
+- **[ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952)**  
+  CSIRO Technology · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.02952)]  
+  Agentic robot framework that keeps the LLM out of the control loop. A fast decision model drives background reflexes, and an OS-style interrupt hierarchy halts, resumes, preempts or redirects the robot. An MLLM planner builds semi-formal task graphs and is consulted only when needed. Demonstrated with the Razmo sensor head on a Unitree G1 humanoid.
 
 - **[When Jev Helps and Hurts: Delegating High-Level Decisions in LLM Agent Workflows](https://arxiv.org/abs/2611.39088)**  
   Tongxi Wu, Kai Chen, Yukun Wang, Xinfeng Li, et al. · *Preprint* · 2026-11-28 · `📝 preprint`  
