@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-271-blue)
+![Entries](https://img.shields.io/badge/entries-274-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
+- **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
+- **2026-12-03** · [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) (Foundations and Related Fields)
 - **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Hybrid Fast/Slow Decision Making)
 - **2026-12-02** · [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014) (Distillation & Adaptive Computation)
 - **2026-12-02** · [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275) (Capability Spectrum)
@@ -27,9 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-02** · [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235) (Calibration & Reliability)
 - **2026-12-02** · [Is Jev a General-Purpose Decision Model for Agent Workflows?](https://github.com/Wuzheng02/Jev-Agent-Workflows) (Actor)
 - **2026-12-02** · [BrendanH18/OpenStreetDrive](https://github.com/BrendanH18/OpenStreetDrive) (Actor)
-- **2026-12-01** · [HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?](https://arxiv.org/abs/2611.41675) (Capability Spectrum)
-- **2026-12-01** · [Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528) (Calibration & Reliability)
-- **2026-12-01** · [Clone-Invariant Choice Heads: Eliminating Option-Splitting Bias in Single-Pass Typed Decision Models](https://arxiv.org/abs/2611.39947) (Calibration & Reliability)
 
 ## Contents
 
@@ -40,14 +40,14 @@ Models that make structured, probabilistic choices among query-specified options
   - [Actor](#actor) (44)
   - [Judge / Verifier](#judge--verifier) (49)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (14)
-  - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (7)
+- [⚙️ Inference Systems](#-inference-systems) (15)
+  - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (7)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (78)
   - [Capability Spectrum](#capability-spectrum) (40)
   - [Calibration & Reliability](#calibration--reliability) (38)
-- [🧪 Speech & Audio](#-speech--audio) (1)
-- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (5)
+- [🧪 Speech & Audio](#-speech--audio) (2)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -969,7 +969,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="state-forking--prefix-reuse"></a>
 
 <details>
-<summary><b>State Forking & Prefix Reuse (7)</b></summary>
+<summary><b>State Forking & Prefix Reuse (8)</b></summary>
+
+- **[asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving)**  
+  asafb2k · *GitHub* · 2026-11-24 · `💻 code / results`  
+  [[Code](https://github.com/asafb2k/system_one_models_serving)] ![GitHub stars](https://img.shields.io/github/stars/asafb2k/system_one_models_serving?style=social)  
+  Benchmarks inference speed-ups for the elephant-1 9B decision model on one RTX 4090. It measures latency and the shift in answer probabilities against a reference engine. Engine fixes and fork-budget tuning give 1.1-2.2× speed-up and use 3.8 GiB less, with answers within noise. CUDA graphs and FP8 gave no valid speed-up. It also runs bison-1 (31B) on the same 24 GB card.
 
 - **[Flide: Accelerating Decision Inference with Exact State Forking](https://arxiv.org/abs/2610.42148)**  
   Bobo Li, Jiajia Song, Hao Fei, Wynne Hsu, et al. · *Preprint* · 2026-10-30 · `📝 preprint`  
@@ -1463,7 +1468,12 @@ Models that make structured, probabilistic choices among query-specified options
 *System One decision models over audio and speech.*
 
 <details>
-<summary><b>1 entry</b></summary>
+<summary><b>2 entries</b></summary>
+
+- **[Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027)**  
+  Sergio Burdisso, Hasindri Watawana, Diego A. Moreno-Galván, Shashi Kumar et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.04027)]  
+  Optio adds an [OPT] token after each option and scores options by matching each token's state to the decision state, so one readout serves all decision types. Tested on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B after training on at most 13 options: 86-90% on 50-option ESC-50 vs 22-24% for the Jev head, and 73-81% with 219 options. Code, models and server released.
 
 - **[Marimba: A System One Model for Speech](https://arxiv.org/abs/2611.18330)**  
   charcot.ai · *Preprint* · 2026-11-13 · `📝 preprint`  
@@ -1477,12 +1487,17 @@ Models that make structured, probabilistic choices among query-specified options
 *Earlier work the field builds on.*
 
 <details>
-<summary><b>5 entries</b></summary>
+<summary><b>6 entries</b></summary>
 
 - **[The Hitchhiker's Guide to System 1 Models: Fast Decision-Making Beyond LLMS](https://arxiv.org/abs/2610.33775)**  
   Haggai Roitman · *Preprint* · 2026-10-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.33775)]  
   A practitioner-oriented guide proposing a five-family taxonomy (encoder classifiers, reward models, non-autoregressive decision engines, contrastive decision models, extraction models). Covers calibration theory, RLCD, System 1 + System 2 cascades, 18 application domains and 190 references.
+
+- **[A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf)**  
+  Nokia · *SIGKDD Explorations 2026* · 2026-10 · `📄 peer-reviewed`  
+  [[Paper](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf)] [[Code](https://github.com/evan-py-chen/jev-survey)] [[Project](https://evan-py-chen.github.io/jev-survey/)] ![GitHub stars](https://img.shields.io/github/stars/evan-py-chen/jev-survey?style=social)  
+  Surveys typed (Jev-style) decision models, tracing them to routing research, zero-shot classifiers, safety guards and label-probability readout. It analyses the cost of adapting to new models, new decisions and new deployment constraints. It reviews mixed evidence on cost, accuracy and calibration, and recommends baselines: label-probability readout on an open model and a cheap generative cascade.
 
 - **[OmniJev/awesome-jev-papers](https://github.com/OmniJev/awesome-jev-papers)**  
   OmniJev · *GitHub* · 2026-09-28 · `💻 code / results`  
