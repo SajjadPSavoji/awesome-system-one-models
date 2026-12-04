@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-274-blue)
+![Entries](https://img.shields.io/badge/entries-277-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
+- **2026-12-04** · [code-larp/larp](https://github.com/code-larp/larp) (Judge / Verifier)
+- **2026-12-04** · [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) (Embodied & Driving)
 - **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
 - **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
 - **2026-12-03** · [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) (Foundations and Related Fields)
@@ -27,18 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-02** · [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182) (Judge / Verifier)
 - **2026-12-02** · [Instinct-Reranker: From Ranking to Decisions in Retrieval](https://arxiv.org/abs/2612.00868) (Judge / Verifier)
 - **2026-12-02** · [World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents](https://arxiv.org/abs/2612.00802) (Judge / Verifier)
-- **2026-12-02** · [Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage](https://arxiv.org/abs/2612.00235) (Calibration & Reliability)
-- **2026-12-02** · [Is Jev a General-Purpose Decision Model for Agent Workflows?](https://github.com/Wuzheng02/Jev-Agent-Workflows) (Actor)
-- **2026-12-02** · [BrendanH18/OpenStreetDrive](https://github.com/BrendanH18/OpenStreetDrive) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (77)
+- [🧠 Models & Methods](#-models--methods) (78)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (29)
-- [🤖 Roles in Agents](#-roles-in-agents) (96)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
+- [🤖 Roles in Agents](#-roles-in-agents) (97)
   - [Actor](#actor) (44)
-  - [Judge / Verifier](#judge--verifier) (49)
+  - [Judge / Verifier](#judge--verifier) (50)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -47,6 +47,7 @@ Models that make structured, probabilistic choices among query-specified options
   - [Capability Spectrum](#capability-spectrum) (40)
   - [Calibration & Reliability](#calibration--reliability) (38)
 - [🧪 Speech & Audio](#-speech--audio) (2)
+- [🧪 Embodied & Driving](#-embodied--driving) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -308,7 +309,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (29)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (30)</b></summary>
+
+- **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)**  
+  Georgia Institute of Technology · *Preprint* · 2026-12-03 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.05833)] [[Project](https://dnjsxor999.github.io/Agentic-Motion-Adaptation/)]  
+  Humanoid loco-manipulation system where a language agent picks a motion from a library and a fast non-generative vision-language decision model edits it to the scene, silently re-edits it as the scene changes, and asks for rethinking only when no fit remains. Succeeds in 80.7% of episodes on 15 simulated tasks versus at most 36.7% for two agentic policies.
 
 - **[ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952)**  
   CSIRO Technology · *Preprint* · 2026-12-02 · `📝 preprint`  
@@ -691,7 +697,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (49)</b></summary>
+<summary><b>Judge / Verifier (50)</b></summary>
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -827,6 +833,11 @@ Models that make structured, probabilistic choices among query-specified options
   tractian · *GitHub* · 2026-10-22 · `💻 code / results`  
   [[Code](https://github.com/tractian/talos)] ![GitHub stars](https://img.shields.io/github/stars/tractian/talos?style=social)  
   An open System One model in a single gate for Modbus and OPC UA requests from agents and humans, deciding allow, cache, defer or deny in about 5 ms on a laptop CPU. On an unseen plant type and three unseen agent types it catches 98% of bad requests with 0.6% good requests blocked.
+
+- **[code-larp/larp](https://github.com/code-larp/larp)**  
+  code-larp · *GitHub* · 2026-10-20 · `💻 code / results`  
+  [[Code](https://github.com/code-larp/larp)] ![GitHub stars](https://img.shields.io/github/stars/code-larp/larp?style=social)  
+  Terminal coding agent written in Go with a decision layer. Small System One classifiers answer closed yes/no, multiple-choice or score questions with calibrated probabilities at each step, through hooks such as permission risk (read, edit, exec, external, destructive) and routing. Answers are acted on only when confident; the large model does the reasoning.
 
 - **[mani-aiml/jev-demos](https://github.com/mani-aiml/jev-demos)**  
   mani-aiml · *GitHub* · 2026-10-19 · `💻 code / results`  
@@ -1479,6 +1490,20 @@ Models that make structured, probabilistic choices among query-specified options
   charcot.ai · *Preprint* · 2026-11-13 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2611.18330)] [[Code](https://github.com/Charcot-AI/marimba-api)] [[Model](https://huggingface.co/charcot-ai/marimba)] ![GitHub stars](https://img.shields.io/github/stars/Charcot-AI/marimba-api?style=social)  
   Typed speech decisions (term presence, turn completion, language, speaker change and count) on frozen Qwen3-ASR 0.6B features. Decoder AUROC is 0.80-0.92 on private conversational sets and 0.92-0.97 on public read speech. Speech Commands four-way accuracy is 0.93. The turn-end readout reaches AUROC 0.930 versus Smart Turn v3.2 at 0.982.
+
+</details>
+
+## 🧪 Embodied & Driving
+
+*System One decision models for robots and autonomous driving scenes.*
+
+<details>
+<summary><b>1 entry</b></summary>
+
+- **[MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne)**  
+  MSadegh-Eft · *GitHub* · 2026-10-02 · `💻 code / results`  
+  [[Code](https://github.com/MSadegh-Eft/DriveOne)] ![GitHub stars](https://img.shields.io/github/stars/MSadegh-Eft/DriveOne?style=social)  
+  Language-conditioned object ranking in driving scenes. Qwen3-VL-8B with LoRA scores each candidate by YES minus NO token logits over a seven-camera contact sheet. On a log-disjoint pilot of 100 groups per split, LoRA reaches 0.8283 test mAP versus 0.7183 zero-shot and 0.6125 for the best control, over two seeds.
 
 </details>
 
