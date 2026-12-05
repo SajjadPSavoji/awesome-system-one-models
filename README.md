@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-278-blue)
+![Entries](https://img.shields.io/badge/entries-279-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-05** · [netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed) (Actor)
 - **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
 - **2026-12-04** · [code-larp/larp](https://github.com/code-larp/larp) (Judge / Verifier)
 - **2026-12-04** · [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) (Embodied & Driving)
@@ -29,15 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-02** · [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014) (Distillation & Adaptive Computation)
 - **2026-12-02** · [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275) (Capability Spectrum)
 - **2026-12-02** · [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182) (Judge / Verifier)
-- **2026-12-02** · [Instinct-Reranker: From Ranking to Decisions in Retrieval](https://arxiv.org/abs/2612.00868) (Judge / Verifier)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (78)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (98)
-  - [Actor](#actor) (44)
+- [🤖 Roles in Agents](#-roles-in-agents) (99)
+  - [Actor](#actor) (45)
   - [Judge / Verifier](#judge--verifier) (51)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
@@ -470,7 +470,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (44)</b></summary>
+<summary><b>Actor (45)</b></summary>
+
+- **[netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed)**  
+  netsatsawat · *GitHub* · 2026-12-05 · `💻 code / results`  
+  [[Code](https://github.com/netsatsawat/decision-model-agent-speed)] ![GitHub stars](https://img.shields.io/github/stars/netsatsawat/decision-model-agent-speed?style=social)  
+  Tests whether OpenAI's Decisions API or a local Strands Decider, used to choose a coding agent's next step, speeds up the agent. Ran 240 runs over 6 arms and 2 tasks. Every run passed. A plain if-statement rule beat both. In representative checkout runs, the rule finished in 8.1 s and the local decider queried before every step in 15.5 s.
 
 - **[erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi)**  
   erenciracioglu-dotcom · *GitHub* · 2026-11-30 · `💻 code / results`  
