@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-277-blue)
+![Entries](https://img.shields.io/badge/entries-278-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,6 +21,7 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
 - **2026-12-04** · [code-larp/larp](https://github.com/code-larp/larp) (Judge / Verifier)
 - **2026-12-04** · [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) (Embodied & Driving)
+- **2026-12-04** · [Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits) (Judge / Verifier)
 - **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
 - **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
 - **2026-12-03** · [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) (Foundations and Related Fields)
@@ -29,16 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-02** · [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275) (Capability Spectrum)
 - **2026-12-02** · [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182) (Judge / Verifier)
 - **2026-12-02** · [Instinct-Reranker: From Ranking to Decisions in Retrieval](https://arxiv.org/abs/2612.00868) (Judge / Verifier)
-- **2026-12-02** · [World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents](https://arxiv.org/abs/2612.00802) (Judge / Verifier)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (78)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (97)
+- [🤖 Roles in Agents](#-roles-in-agents) (98)
   - [Actor](#actor) (44)
-  - [Judge / Verifier](#judge--verifier) (50)
+  - [Judge / Verifier](#judge--verifier) (51)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -697,7 +697,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (50)</b></summary>
+<summary><b>Judge / Verifier (51)</b></summary>
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -928,6 +928,11 @@ Models that make structured, probabilistic choices among query-specified options
   clouatre-labs · *GitHub* · 2026-09-20 · `💻 code / results`  
   [[Code](https://github.com/clouatre-labs/decisions-judge-mcp)] ![GitHub stars](https://img.shields.io/github/stars/clouatre-labs/decisions-judge-mcp?style=social)  
   MCP server that gives agents typed decisions about JSON application state in one request: yes/no probability (noul), choice among options, and score on ordered levels. Backed by the TypeSafe System One model (Jev) through its SDK, with an optional Cloudflare Workers AI provider. Includes a fallback envelope when the model is unreachable.
+
+- **[Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits)**  
+  Barneyjm · *GitHub* · 2026-09-19 · `💻 code / results`  
+  [[Code](https://github.com/Barneyjm/decision-circuits)] ![GitHub stars](https://img.shields.io/github/stars/Barneyjm/decision-circuits?style=social)  
+  Zero-dependency Python SDK that sends typed questions to a System One model and gets calibrated probabilities back. Code-defined gates (thresholds, AND/OR/NOT, argmax with a confidence floor, votes) abstain or escalate when uncertain. It ships tool-call guard and guardrail adapters for LangChain, the OpenAI Agents SDK and the Claude Agent SDK.
 
 - **[theyashwanthsai/jevals](https://github.com/theyashwanthsai/jevals)**  
   theyashwanthsai · *GitHub* · 2026-09-18 · `💻 code / results`  
