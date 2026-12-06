@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-279-blue)
+![Entries](https://img.shields.io/badge/entries-282-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-06** · [Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper) (Capability Spectrum)
+- **2026-12-06** · [netsatsawat/decision-model-routing](https://medium.com/p/4f350496b56e) (Actor)
+- **2026-12-06** · [Awesome System One Models](https://github.com/pozapas/awesome-system-one-models) (Foundations and Related Fields)
 - **2026-12-05** · [netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed) (Actor)
 - **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
 - **2026-12-04** · [code-larp/larp](https://github.com/code-larp/larp) (Judge / Verifier)
@@ -27,28 +30,25 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
 - **2026-12-03** · [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) (Foundations and Related Fields)
 - **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Hybrid Fast/Slow Decision Making)
-- **2026-12-02** · [Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014) (Distillation & Adaptive Computation)
-- **2026-12-02** · [MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275) (Capability Spectrum)
-- **2026-12-02** · [Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182) (Judge / Verifier)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (78)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (99)
-  - [Actor](#actor) (45)
+- [🤖 Roles in Agents](#-roles-in-agents) (100)
+  - [Actor](#actor) (46)
   - [Judge / Verifier](#judge--verifier) (51)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (7)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (78)
-  - [Capability Spectrum](#capability-spectrum) (40)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (79)
+  - [Capability Spectrum](#capability-spectrum) (41)
   - [Calibration & Reliability](#calibration--reliability) (38)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
-- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (6)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -470,12 +470,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (45)</b></summary>
+<summary><b>Actor (46)</b></summary>
 
 - **[netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed)**  
   netsatsawat · *GitHub* · 2026-12-05 · `💻 code / results`  
   [[Code](https://github.com/netsatsawat/decision-model-agent-speed)] ![GitHub stars](https://img.shields.io/github/stars/netsatsawat/decision-model-agent-speed?style=social)  
   Tests whether OpenAI's Decisions API or a local Strands Decider, used to choose a coding agent's next step, speeds up the agent. Ran 240 runs over 6 arms and 2 tasks. Every run passed. A plain if-statement rule beat both. In representative checkout runs, the rule finished in 8.1 s and the local decider queried before every step in 15.5 s.
+
+- **[netsatsawat/decision-model-routing](https://medium.com/p/4f350496b56e)**  
+  netsatsawat · *GitHub* · 2026-12-05 · `💻 code / results`  
+  [[Post](https://medium.com/p/4f350496b56e)] [[Code](https://github.com/netsatsawat/decision-model-routing)] ![GitHub stars](https://img.shields.io/github/stars/netsatsawat/decision-model-routing?style=social)  
+  Routes 1,000 CLINC150-derived requests to 10 agents (plus a none option) with OpenAI's Decisions API, LLM triage agents and an embedding lookup. On requests that fit an agent, the gpt-6.2-sol triage agent found the right one 99% of the time against 96%. On requests that fit no agent, the decision model said none 83% of the time and the Sol triage agent 70%.
 
 - **[erenciracioglu-dotcom/ajan-dunyasi](https://github.com/erenciracioglu-dotcom/ajan-dunyasi)**  
   erenciracioglu-dotcom · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -1083,7 +1088,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (40)</b></summary>
+<summary><b>Capability Spectrum (41)</b></summary>
+
+- **[Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper)**  
+  nankris · *GitHub* · 2026-12-06 · `💻 code / results`  
+  [[Code](https://github.com/nankris/screenshot-gatekeeper)] ![GitHub stars](https://img.shields.io/github/stars/nankris/screenshot-gatekeeper?style=social)  
+  Tests whether vision models can choose ACT, VERIFY, ESCALATE or REJECT for a computer-use agent's next click, on 320 synthetic screenshots from 20 page families. Accuracy: d1 75.3% (unsafe ACT 32.9%), d1-omni 32.2%, qwen3-vl-2b 65.0% on 157 cases, SigLIP2 zero-shot baseline 59.1%.
 
 - **[MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction](https://arxiv.org/abs/2612.01275)**  
   Ciro Beneduce, Bruno Lepri, Massimiliano Luca · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -1522,7 +1532,12 @@ Models that make structured, probabilistic choices among query-specified options
 *Earlier work the field builds on.*
 
 <details>
-<summary><b>6 entries</b></summary>
+<summary><b>7 entries</b></summary>
+
+- **[Awesome System One Models](https://github.com/pozapas/awesome-system-one-models)**  
+  pozapas · *GitHub* · 2026-11-02 · `💻 code / results`  
+  [[Code](https://github.com/pozapas/awesome-system-one-models)] ![GitHub stars](https://img.shields.io/github/stars/pozapas/awesome-system-one-models?style=social)  
+  Curated, evidence-graded list of System One models (typed probabilistic decision models), maintained alongside a survey and the companion benchmark arXiv:2610.00346. Covers genealogy, open and hosted models, datasets, tooling, graded evidence, a failure atlas and design patterns.
 
 - **[The Hitchhiker's Guide to System 1 Models: Fast Decision-Making Beyond LLMS](https://arxiv.org/abs/2610.33775)**  
   Haggai Roitman · *Preprint* · 2026-10-24 · `📝 preprint`  
