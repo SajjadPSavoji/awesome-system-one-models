@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-282-blue)
+![Entries](https://img.shields.io/badge/entries-284-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-07** · [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148) (Models & Methods)
+- **2026-12-07** · [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) (Judge / Verifier)
 - **2026-12-06** · [Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper) (Capability Spectrum)
 - **2026-12-06** · [netsatsawat/decision-model-routing](https://medium.com/p/4f350496b56e) (Actor)
 - **2026-12-06** · [Awesome System One Models](https://github.com/pozapas/awesome-system-one-models) (Foundations and Related Fields)
@@ -28,17 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-04** · [Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits) (Judge / Verifier)
 - **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
 - **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
-- **2026-12-03** · [A Survey on Jev: Prior Research, Adaptation Costs, and Evidence of System One Models](https://evan-py-chen.github.io/jev-survey/jev-survey.pdf) (Foundations and Related Fields)
-- **2026-12-02** · [ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems](https://arxiv.org/abs/2612.02952) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (78)
+- [🧠 Models & Methods](#-models--methods) (79)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (100)
+- [🤖 Roles in Agents](#-roles-in-agents) (101)
   - [Actor](#actor) (46)
-  - [Judge / Verifier](#judge--verifier) (51)
+  - [Judge / Verifier](#judge--verifier) (52)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -58,6 +58,16 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🧠 Models & Methods
 
 *Building and training System One decision models.*
+
+<details>
+<summary><b>General (1)</b></summary>
+
+- **[FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148)**  
+  Yaodong Yang, Hongyao Tang, Yi Ma, Xingyu Fan, et al. · *Preprint* · 2026-12-04 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.07148)]  
+  Fine-tunes Clef-Flash (9B) to return event probabilities as financial risk scores, evaluated on JevFinBench (39,914 test cases, 31 tasks). Reports macro ROC-AUC rising from 0.6449 to 0.7805, and macro recall at a 10% review budget from 22.5% to 38.5%, relative to Clef-Flash.
+
+</details>
 
 <a id="distillation--adaptive-computation"></a>
 
@@ -707,7 +717,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (51)</b></summary>
+<summary><b>Judge / Verifier (52)</b></summary>
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -723,6 +733,11 @@ Models that make structured, probabilistic choices among query-specified options
   Bo Shen, Junjie Zhang, Peijie Gao, Yongjie Zeng, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.00802)]  
   An actor-independent monitor for coding and computer-use agents. It keeps a Decision-Sufficient State, predicts action effects through parallel typed decision queries, and judges risk in one behavioral-decision call. WDM-4B and WDM-27B are trained on agent trajectories. Across four archived-trajectory benchmarks, WDM-27B reaches 91.03% AUROC and 73.81% TPR at FPR ≤ 5%.
+
+- **[SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP)**  
+  OptikToolsGit · *GitHub* · 2026-12-01 · `💻 code / results`  
+  [[Code](https://github.com/OptikToolsGit/SLOPGAP)] ![GitHub stars](https://img.shields.io/github/stars/OptikToolsGit/SLOPGAP?style=social)  
+  Agent monitor that reads thinking, chat and tool calls, runs 225 checks per turn with TypeSafe Jev or local decision models, flags drift to a monitor chat, and can nudge, kill or log. Tested mainly on the Claude Code desktop app.
 
 - **[lmbgithub/ai-resume-screening-system-one-kev](https://github.com/lmbgithub/ai-resume-screening-system-one-kev)**  
   lmbgithub · *GitHub* · 2026-11-27 · `💻 code / results`  
