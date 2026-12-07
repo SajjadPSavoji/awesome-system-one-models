@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-284-blue)
+![Entries](https://img.shields.io/badge/entries-285-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-07** · [system1-bench](https://github.com/vickyonit/system1-bench) (Judge / Verifier)
 - **2026-12-07** · [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148) (Models & Methods)
 - **2026-12-07** · [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) (Judge / Verifier)
 - **2026-12-06** · [Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper) (Capability Spectrum)
@@ -29,16 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-04** · [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) (Embodied & Driving)
 - **2026-12-04** · [Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits) (Judge / Verifier)
 - **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
-- **2026-12-03** · [asafb2k/system_one_models_serving](https://github.com/asafb2k/system_one_models_serving) (State Forking & Prefix Reuse)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (79)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (101)
+- [🤖 Roles in Agents](#-roles-in-agents) (102)
   - [Actor](#actor) (46)
-  - [Judge / Verifier](#judge--verifier) (52)
+  - [Judge / Verifier](#judge--verifier) (53)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -717,7 +717,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (52)</b></summary>
+<summary><b>Judge / Verifier (53)</b></summary>
+
+- **[system1-bench](https://github.com/vickyonit/system1-bench)**  
+  vickyonit · *GitHub* · 2026-12-07 · `💻 code / results`  
+  [[Code](https://github.com/vickyonit/system1-bench)] ![GitHub stars](https://img.shields.io/github/stars/vickyonit/system1-bench?style=social)  
+  Tests a decision model guarding a reasoning agent's state-changing tool calls on 830 SOPBench customer-service tasks. Violations fell from 7.4% to 1.1% (generative guard: 5.7%), missed actions rose from 25.0% to 44.1%, and executed-only pass rate moved from 77.1% to 77.7%.
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
