@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-285-blue)
+![Entries](https://img.shields.io/badge/entries-289-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
+- **2026-12-08** · [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301) (Actor)
+- **2026-12-08** · [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244) (Judge / Verifier)
+- **2026-12-08** · [prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325) (Distillation & Adaptive Computation)
 - **2026-12-07** · [system1-bench](https://github.com/vickyonit/system1-bench) (Judge / Verifier)
 - **2026-12-07** · [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148) (Models & Methods)
 - **2026-12-07** · [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) (Judge / Verifier)
@@ -26,19 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-06** · [Awesome System One Models](https://github.com/pozapas/awesome-system-one-models) (Foundations and Related Fields)
 - **2026-12-05** · [netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed) (Actor)
 - **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
-- **2026-12-04** · [code-larp/larp](https://github.com/code-larp/larp) (Judge / Verifier)
-- **2026-12-04** · [MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne) (Embodied & Driving)
-- **2026-12-04** · [Barneyjm/decision-circuits](https://github.com/Barneyjm/decision-circuits) (Judge / Verifier)
-- **2026-12-03** · [Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027) (Speech & Audio)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (79)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (48)
+- [🧠 Models & Methods](#-models--methods) (81)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (49)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
-- [🤖 Roles in Agents](#-roles-in-agents) (102)
-  - [Actor](#actor) (46)
-  - [Judge / Verifier](#judge--verifier) (53)
+- [🤖 Roles in Agents](#-roles-in-agents) (104)
+  - [Actor](#actor) (47)
+  - [Judge / Verifier](#judge--verifier) (54)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -60,7 +60,12 @@ Models that make structured, probabilistic choices among query-specified options
 *Building and training System One decision models.*
 
 <details>
-<summary><b>General (1)</b></summary>
+<summary><b>General (2)</b></summary>
+
+- **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416)**  
+  Tiancheng Zhao, Peng Liu, Yibo Ma, Chunxin Fang, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.11416)]  
+  Maps instructions and multimodal context to probabilities over candidates in one forward pass, using a Mixture of Readouts. Introduces MADI, a benchmark of 4,400 image and video decisions. VLX-Decide-27B scores 85.9 on MADI, leading 29 baselines; the 2B model scores 80.4.
 
 - **[FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148)**  
   Yaodong Yang, Hongyao Tang, Yi Ma, Xingyu Fan, et al. · *Preprint* · 2026-12-04 · `📝 preprint`  
@@ -72,7 +77,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (48)</b></summary>
+<summary><b>Distillation & Adaptive Computation (49)</b></summary>
+
+- **[prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325)**  
+  IBM Research · *Preprint* · 2026-12-04 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.08325)] [[Code](https://github.com/IBM/prompt2adapter)] ![GitHub stars](https://img.shields.io/github/stars/IBM/prompt2adapter?style=social)  
+  Turns a task description and few examples into LoRA adapters, with three open-weight teachers labeling data. On toxic comments, adapters from four examples without review come within 1.5 to 2.5 points of a reasoning student, using 2 output tokens against 543.
 
 - **[Beyond Reweighting: Architectural Post-Training for Reasoning LLMs](https://arxiv.org/abs/2612.02014)**  
   BoHao Chen · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -480,7 +490,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (46)</b></summary>
+<summary><b>Actor (47)</b></summary>
+
+- **[Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301)**  
+  Technische Universität Braunschweig · *NOMS 2027* · 2026-12-07 · `📄 peer-reviewed`  
+  [[Paper](https://arxiv.org/abs/2612.11301)]  
+  Hierarchical multi-agent intent-based system with checkpoints and rollbacks, using Jev instead of an LLM to map actions to agents, on an emulated 6G testbed. Jev maps actions 7 times faster than the LLM and slightly more accurately; tests show its confidence is not calibrated.
 
 - **[netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed)**  
   netsatsawat · *GitHub* · 2026-12-05 · `💻 code / results`  
@@ -717,12 +732,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (53)</b></summary>
+<summary><b>Judge / Verifier (54)</b></summary>
 
 - **[system1-bench](https://github.com/vickyonit/system1-bench)**  
   vickyonit · *GitHub* · 2026-12-07 · `💻 code / results`  
   [[Code](https://github.com/vickyonit/system1-bench)] ![GitHub stars](https://img.shields.io/github/stars/vickyonit/system1-bench?style=social)  
   Tests a decision model guarding a reasoning agent's state-changing tool calls on 830 SOPBench customer-service tasks. Violations fell from 7.4% to 1.1% (generative guard: 5.7%), missed actions rose from 25.0% to 44.1%, and executed-only pass rate moved from 77.1% to 77.7%.
+
+- **[System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244)**  
+  Ashoka University · *Preprint* · 2026-12-05 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.09244)]  
+  Compares seven decision models and two LLM judges with physician-led grading on 8,496 rubric evaluations of simulated doctor-patient conversations. Jev 1.14 agreed on 98.0% versus 94.0% for Gemini 3.8 Flash; grading all conversations cost USD 0.21 versus USD 15.00.
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
