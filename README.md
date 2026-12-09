@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-289-blue)
+![Entries](https://img.shields.io/badge/entries-293-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-09** · [tunsuy/system-one](https://github.com/tunsuy/system-one) (Distillation & Adaptive Computation)
+- **2026-12-09** · [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) (Hybrid Fast/Slow Decision Making)
+- **2026-12-09** · [DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs](https://arxiv.org/abs/2612.12067) (Hybrid Fast/Slow Decision Making)
+- **2026-12-09** · [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850) (Hybrid Fast/Slow Decision Making)
 - **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
 - **2026-12-08** · [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301) (Actor)
 - **2026-12-08** · [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244) (Judge / Verifier)
@@ -26,16 +30,12 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-07** · [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148) (Models & Methods)
 - **2026-12-07** · [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) (Judge / Verifier)
 - **2026-12-06** · [Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper) (Capability Spectrum)
-- **2026-12-06** · [netsatsawat/decision-model-routing](https://medium.com/p/4f350496b56e) (Actor)
-- **2026-12-06** · [Awesome System One Models](https://github.com/pozapas/awesome-system-one-models) (Foundations and Related Fields)
-- **2026-12-05** · [netsatsawat/decision-model-agent-speed](https://github.com/netsatsawat/decision-model-agent-speed) (Actor)
-- **2026-12-04** · [ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (81)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (49)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (30)
+- [🧠 Models & Methods](#-models--methods) (85)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (50)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (33)
 - [🤖 Roles in Agents](#-roles-in-agents) (104)
   - [Actor](#actor) (47)
   - [Judge / Verifier](#judge--verifier) (54)
@@ -77,7 +77,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (49)</b></summary>
+<summary><b>Distillation & Adaptive Computation (50)</b></summary>
+
+- **[tunsuy/system-one](https://github.com/tunsuy/system-one)**  
+  tunsuy · *GitHub* · 2026-12-09 · `💻 code / results`  
+  [[Code](https://github.com/tunsuy/system-one)] [[Model](https://huggingface.co/tsmarshal/System-One-0.8B-v2.2)] ![GitHub stars](https://img.shields.io/github/stars/tunsuy/system-one?style=social)  
+  0.8B decision model for agent loops on Qwen3.5-0.8B-Base: tool selection, routing, calibrated candidate scoring. Trains per-candidate branches, infers with shared-prefix forking, reads layer 16 of 24. Reports Decision Index 0.3 public index 21.27 on a locally rebuilt suite (not official), in-domain ECE 0.027, median latency ~54ms.
 
 - **[prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325)**  
   IBM Research · *Preprint* · 2026-12-04 · `📝 preprint`  
@@ -329,7 +334,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (30)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (33)</b></summary>
+
+- **[Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523)**  
+  Hemanth HM · *Preprint* · 2026-12-08 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.12523)]  
+  Open-source library for tool selection and schema pruning with three tiers: offline quantized retriever, on-device decision models, and a cloud System One model (Jev) with calibrated probabilities. Confidence-gated dispatch bypasses the LLM above tau = 0.85. On a 60-tool benchmark, pruning lifts Gemma 3 1B from 15.2% to 96.2%.
+
+- **[DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs](https://arxiv.org/abs/2612.12067)**  
+  Hannah Sansford, Peter A. Devine, Nick Ryan, Ben Sirb, et al. · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.12067)]  
+  Framework that executes a procedural graph with a small decision model acting as a classifier over the options each node allows. On two benchmarks, generative LLM baselines incur 9-170 times the inference cost per correct answer of DeciderGraph with the 9B Elephant-1. LoRA adaptation or selective escalation to a reasoning model can raise accuracy.
+
+- **[Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850)**  
+  Hakan Torun, Ali Yılmaz · *Preprint* · 2026-12-07 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.11850)]  
+  Cost study of the puq code terminal coding agent over 504 test-graded sessions. A small decision model picks tools, search results, effort and model. With its router choosing Sonnet, puq code finished a real-world benchmark for 65% less than Claude Code on Opus; all decisions together cost under 0.1% of a session.
 
 - **[ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors](https://arxiv.org/abs/2612.05833)**  
   Georgia Institute of Technology · *Preprint* · 2026-12-03 · `📝 preprint`  
