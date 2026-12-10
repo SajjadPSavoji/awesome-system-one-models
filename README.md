@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-293-blue)
+![Entries](https://img.shields.io/badge/entries-296-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
+- **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
+- **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
 - **2026-12-09** · [tunsuy/system-one](https://github.com/tunsuy/system-one) (Distillation & Adaptive Computation)
 - **2026-12-09** · [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) (Hybrid Fast/Slow Decision Making)
 - **2026-12-09** · [DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs](https://arxiv.org/abs/2612.12067) (Hybrid Fast/Slow Decision Making)
@@ -27,17 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-08** · [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244) (Judge / Verifier)
 - **2026-12-08** · [prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325) (Distillation & Adaptive Computation)
 - **2026-12-07** · [system1-bench](https://github.com/vickyonit/system1-bench) (Judge / Verifier)
-- **2026-12-07** · [FinJev: A System One Model for Multi-Task Financial Risk Scoring](https://arxiv.org/abs/2612.07148) (Models & Methods)
-- **2026-12-07** · [SLOPGAP](https://github.com/OptikToolsGit/SLOPGAP) (Judge / Verifier)
-- **2026-12-06** · [Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper) (Capability Spectrum)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (85)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (50)
+- [🧠 Models & Methods](#-models--methods) (86)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (51)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (33)
-- [🤖 Roles in Agents](#-roles-in-agents) (104)
-  - [Actor](#actor) (47)
+- [🤖 Roles in Agents](#-roles-in-agents) (105)
+  - [Actor](#actor) (48)
   - [Judge / Verifier](#judge--verifier) (54)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
@@ -48,6 +48,7 @@ Models that make structured, probabilistic choices among query-specified options
   - [Calibration & Reliability](#calibration--reliability) (38)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
+- [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (7)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -77,12 +78,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (50)</b></summary>
+<summary><b>Distillation & Adaptive Computation (51)</b></summary>
 
 - **[tunsuy/system-one](https://github.com/tunsuy/system-one)**  
   tunsuy · *GitHub* · 2026-12-09 · `💻 code / results`  
   [[Code](https://github.com/tunsuy/system-one)] [[Model](https://huggingface.co/tsmarshal/System-One-0.8B-v2.2)] ![GitHub stars](https://img.shields.io/github/stars/tunsuy/system-one?style=social)  
   0.8B decision model for agent loops on Qwen3.5-0.8B-Base: tool selection, routing, calibrated candidate scoring. Trains per-candidate branches, infers with shared-prefix forking, reads layer 16 of 24. Reports Decision Index 0.3 public index 21.27 on a locally rebuilt suite (not official), in-domain ECE 0.027, median latency ~54ms.
+
+- **[JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110)**  
+  Yuheng Lu, Zeming Liu, Zeyang Lei, Yunhong Wang et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.15110)]  
+  Training-free prefill-time scaling: the model rereads decision-relevant input fields without generating tokens, then gives one readout. This improves 29 of 32 evaluation scores over the native layout. JevPTS-Adaptation uses mixed-budget training and reaches 90.48% on JevBench. JevPTS-Gating improves token efficiency. Layerwise analyses study cross-copy evidence integration.
 
 - **[prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325)**  
   IBM Research · *Preprint* · 2026-12-04 · `📝 preprint`  
@@ -510,7 +516,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (47)</b></summary>
+<summary><b>Actor (48)</b></summary>
+
+- **[WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/)**  
+  WellDunDun · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Post](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/)] [[Code](https://github.com/WellDunDun/wakesym)] [[Model](https://huggingface.co/WellDunDun/wakesym-4b-v1-4bit-mlx)] ![GitHub stars](https://img.shields.io/github/stars/WellDunDun/wakesym?style=social)  
+  Splits a K-agent wake-routing turn into K symmetric focal-candidate queries, each giving one decision token (wake or stay quiet). Reports 0/616 order flips, against 42/616 for an order-augmented flat router. On K=3 real emails, WakeSym-Mini catches 17/32–20/32 at zero false wakes, against 12/32 for 594B Inkling-2-Small.
 
 - **[Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301)**  
   Technische Universität Braunschweig · *NOMS 2027* · 2026-12-07 · `📄 peer-reviewed`  
@@ -1584,6 +1595,20 @@ Models that make structured, probabilistic choices among query-specified options
   MSadegh-Eft · *GitHub* · 2026-10-02 · `💻 code / results`  
   [[Code](https://github.com/MSadegh-Eft/DriveOne)] ![GitHub stars](https://img.shields.io/github/stars/MSadegh-Eft/DriveOne?style=social)  
   Language-conditioned object ranking in driving scenes. Qwen3-VL-8B with LoRA scores each candidate by YES minus NO token logits over a seven-camera contact sheet. On a log-disjoint pilot of 100 groups per split, LoRA reaches 0.8283 test mAP versus 0.7183 zero-shot and 0.6125 for the best control, over two seeds.
+
+</details>
+
+## 🧪 Wireless & Radio Frequency
+
+*System One decision models for radio-frequency perception and AI-native wireless networks.*
+
+<details>
+<summary><b>1 entry</b></summary>
+
+- **[RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949)**  
+  Hang Zou, Hao Zhang, Anis Bara, Brahim Mefgouda et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.14949)]  
+  Replaces token-by-token answer generation in an RF language model with one shared head that gives a distribution over permitted answers. Two-stage conversion: backbone fine-tuning, then fitting the head on unseen observations for calibration. 9 to 14 times faster than autoregressive generation on an H200 and up to 31 times faster than RF-GPT, matching generation accuracy on 14 tasks.
 
 </details>
 
