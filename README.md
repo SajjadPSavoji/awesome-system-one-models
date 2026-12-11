@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-298-blue)
+![Entries](https://img.shields.io/badge/entries-299-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,7 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
+- **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 - **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
 - **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
 - **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
@@ -29,13 +30,12 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-09** · [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850) (Hybrid Fast/Slow Decision Making)
 - **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
 - **2026-12-08** · [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301) (Actor)
-- **2026-12-08** · [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244) (Judge / Verifier)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (86)
+- [🧠 Models & Methods](#-models--methods) (87)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (51)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (33)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
 - [🤖 Roles in Agents](#-roles-in-agents) (106)
   - [Actor](#actor) (48)
   - [Judge / Verifier](#judge--verifier) (55)
@@ -340,7 +340,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (33)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (34)</b></summary>
+
+- **[Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct)**  
+  redromnon · *GitHub* · 2026-12-11 · `💻 code / results`  
+  [[Code](https://github.com/redromnon/Obs-ReAct)] ![GitHub stars](https://img.shields.io/github/stars/redromnon/Obs-ReAct?style=social)  
+  Adds an Observation Decision Gate to the ReAct loop. A System-One decision model scores each observation for unexpectedness, usefulness and plan-revision need, combined by geometric mean. Above a threshold, the agent gets a plan-revision message. Compared with ReAct and ReflAct baselines on AppWorld with solution injection.
 
 - **[Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523)**  
   Hemanth HM · *Preprint* · 2026-12-08 · `📝 preprint`  
