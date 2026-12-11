@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-296-blue)
+![Entries](https://img.shields.io/badge/entries-298-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
+- **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
 - **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
 - **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
 - **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
@@ -28,24 +30,22 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
 - **2026-12-08** · [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301) (Actor)
 - **2026-12-08** · [System One Decision Models Match or Outperform Large Language Model Judges in Physician-Validated Rubric Grading at a Fraction of the Cost](https://arxiv.org/abs/2612.09244) (Judge / Verifier)
-- **2026-12-08** · [prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325) (Distillation & Adaptive Computation)
-- **2026-12-07** · [system1-bench](https://github.com/vickyonit/system1-bench) (Judge / Verifier)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (86)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (51)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (33)
-- [🤖 Roles in Agents](#-roles-in-agents) (105)
+- [🤖 Roles in Agents](#-roles-in-agents) (106)
   - [Actor](#actor) (48)
-  - [Judge / Verifier](#judge--verifier) (54)
+  - [Judge / Verifier](#judge--verifier) (55)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (7)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (79)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (80)
   - [Capability Spectrum](#capability-spectrum) (41)
-  - [Calibration & Reliability](#calibration--reliability) (38)
+  - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (1)
@@ -763,7 +763,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (54)</b></summary>
+<summary><b>Judge / Verifier (55)</b></summary>
+
+- **[machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint)**  
+  machinepulse-ai · *GitHub* · 2026-12-11 · `💻 code / results`  
+  [[Code](https://github.com/machinepulse-ai/mp-lint)] ![GitHub stars](https://img.shields.io/github/stars/machinepulse-ai/mp-lint?style=social)  
+  Go code-quality gate for coding agents. Deterministic AST checks on newly added lines flag AI code slop, swallowed errors and layer leaks. An optional single-forward-pass System 1 decision model (e.g. karpo-decision, or OpenAI-compatible/Ollama endpoints) returns P(violation) per finding to filter ambiguous false positives before the System 2 agent fixes them.
 
 - **[system1-bench](https://github.com/vickyonit/system1-bench)**  
   vickyonit · *GitHub* · 2026-12-07 · `💻 code / results`  
@@ -1371,7 +1376,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (38)</b></summary>
+<summary><b>Calibration & Reliability (39)</b></summary>
+
+- **[Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507)**  
+  Tao Han, Haiyan Yin, Jie-Jing Shao · *Preprint* · 2026-12-10 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.16507)]  
+  Sibling attack crafts image perturbations on a public model adapted from the same checkpoint as a private typed decision model. On six held-out targets it flips 55.9% of correct decisions, versus 15.4% for the shared ancestor and 62.5% white-box. Model-bank fusion raises attack success rate, e.g. 20.1% to 48.7% on FinMME. Adversarial training mitigates mainly in-domain.
 
 - **[Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528)**  
   Junwei Yao, Yongxi Zhou, Wenbo Ye, Yanxian Chen, et al. · *Preprint* · 2026-11-30 · `📝 preprint`  
