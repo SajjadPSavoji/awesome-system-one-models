@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-304-blue)
+![Entries](https://img.shields.io/badge/entries-305-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-12** · [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) (APIs & Specifications)
 - **2026-12-12** · [Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router) (Actor)
 - **2026-12-12** · [tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia) (Distillation & Adaptive Computation)
 - **2026-12-12** · [LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem) (Judge / Verifier)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
 - **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
 - **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
-- **2026-12-09** · [tunsuy/system-one](https://github.com/tunsuy/system-one) (Distillation & Adaptive Computation)
 
 ## Contents
 
@@ -40,9 +40,9 @@ Models that make structured, probabilistic choices among query-specified options
   - [Actor](#actor) (50)
   - [Judge / Verifier](#judge--verifier) (56)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (15)
+- [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
-  - [APIs & Specifications](#apis--specifications) (7)
+  - [APIs & Specifications](#apis--specifications) (8)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (80)
   - [Capability Spectrum](#capability-spectrum) (41)
   - [Calibration & Reliability](#calibration--reliability) (39)
@@ -1143,7 +1143,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (7)</b></summary>
+<summary><b>APIs & Specifications (8)</b></summary>
+
+- **[slavabars/decision-cascade](https://github.com/slavabars/decision-cascade)**  
+  slavabars · *GitHub* · 2026-12-12 · `💻 code / results`  
+  [[Code](https://github.com/slavabars/decision-cascade)] ![GitHub stars](https://img.shields.io/github/stars/slavabars/decision-cascade?style=social)  
+  Open-source, self-hosted decision engine. Decision heads return typed, calibrated probabilistic answers (Noul yes/no, Choice, Score) without generating tokens. It has a cheap-to-strong model cascade, the /v1/systemone protocol, and a train, calibrate, evaluate, deploy loop. Apache-2.0.
 
 - **[Poobalan1210/strands-decider-microvms](https://github.com/Poobalan1210/strands-decider-microvms)**  
   Poobalan1210 · *GitHub* · 2026-11-30 · `💻 code / results`  
