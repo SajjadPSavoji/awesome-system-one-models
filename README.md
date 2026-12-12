@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-299-blue)
+![Entries](https://img.shields.io/badge/entries-300-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,6 +21,7 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
 - **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 - **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
+- **2026-12-11** · [droidrun/mobilerun-agents](https://github.com/droidrun/mobilerun-agents) (Actor)
 - **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
 - **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
 - **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
@@ -29,15 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-09** · [DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs](https://arxiv.org/abs/2612.12067) (Hybrid Fast/Slow Decision Making)
 - **2026-12-09** · [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850) (Hybrid Fast/Slow Decision Making)
 - **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
-- **2026-12-08** · [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301) (Actor)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (87)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (51)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (106)
-  - [Actor](#actor) (48)
+- [🤖 Roles in Agents](#-roles-in-agents) (107)
+  - [Actor](#actor) (49)
   - [Judge / Verifier](#judge--verifier) (55)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
@@ -521,7 +521,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (48)</b></summary>
+<summary><b>Actor (49)</b></summary>
 
 - **[WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/)**  
   WellDunDun · *GitHub* · 2026-12-10 · `💻 code / results`  
@@ -752,6 +752,11 @@ Models that make structured, probabilistic choices among query-specified options
   BrendanH18 · *GitHub* · 2026-09-18 · `💻 code / results`  
   [[Code](https://github.com/BrendanH18/OpenStreetDrive)] ![GitHub stars](https://img.shields.io/github/stars/BrendanH18/OpenStreetDrive?style=social)  
   Open-source 3D browser driving simulator and benchmark built on OpenStreetMap, covering twelve neighbourhoods in eleven Canadian cities. A rules baseline, decision models such as Jev, chat LLMs and custom agents choose among screened candidate manoeuvres with the same observations, controller and emergency brake. Includes sixty challenges, guarded and open tracks, a leaderboard and replays.
+
+- **[droidrun/mobilerun-agents](https://github.com/droidrun/mobilerun-agents)**  
+  droidrun · *GitHub* · 2026-09-17 · `💻 code / results`  
+  [[Code](https://github.com/droidrun/mobilerun-agents)] ![GitHub stars](https://img.shields.io/github/stars/droidrun/mobilerun-agents?style=social)  
+  Local agent runtime for Mobilerun that turns plain-language goals into actions on Android and iOS phones. It supports a fast decision model, a planner/executor, or macro replay with agent handoff. It can be used to run and compare agents on benchmarks. The README names Jev (TypeSafe) as a supported model.
 
 - **[jexp/neo4jev](https://github.com/jexp/neo4jev)**  
   jexp · *GitHub* · 2026-09-16 · `💻 code / results`  
