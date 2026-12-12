@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-300-blue)
+![Entries](https://img.shields.io/badge/entries-304-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-12** · [Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router) (Actor)
+- **2026-12-12** · [tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia) (Distillation & Adaptive Computation)
+- **2026-12-12** · [LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem) (Judge / Verifier)
+- **2026-12-12** · [Dominion-Academy/System-One-Models](https://github.com/Dominion-Academy/System-One-Models) (Foundations and Related Fields)
 - **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
 - **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 - **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
@@ -26,19 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
 - **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
 - **2026-12-09** · [tunsuy/system-one](https://github.com/tunsuy/system-one) (Distillation & Adaptive Computation)
-- **2026-12-09** · [Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents](https://arxiv.org/abs/2612.12523) (Hybrid Fast/Slow Decision Making)
-- **2026-12-09** · [DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs](https://arxiv.org/abs/2612.12067) (Hybrid Fast/Slow Decision Making)
-- **2026-12-09** · [Where the Tokens Go: Decision Models and Harness Optimizations in a Production Coding Agent](https://arxiv.org/abs/2612.11850) (Hybrid Fast/Slow Decision Making)
-- **2026-12-08** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://arxiv.org/abs/2612.11416) (Models & Methods)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (87)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (51)
+- [🧠 Models & Methods](#-models--methods) (88)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (52)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (107)
-  - [Actor](#actor) (49)
-  - [Judge / Verifier](#judge--verifier) (55)
+- [🤖 Roles in Agents](#-roles-in-agents) (109)
+  - [Actor](#actor) (50)
+  - [Judge / Verifier](#judge--verifier) (56)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (15)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
@@ -49,7 +49,7 @@ Models that make structured, probabilistic choices among query-specified options
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (1)
-- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (7)
+- [📚 Foundations and Related Fields](#-foundations-and-related-fields) (8)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
 - [Related Lists](#related-lists)
@@ -78,7 +78,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (51)</b></summary>
+<summary><b>Distillation & Adaptive Computation (52)</b></summary>
 
 - **[tunsuy/system-one](https://github.com/tunsuy/system-one)**  
   tunsuy · *GitHub* · 2026-12-09 · `💻 code / results`  
@@ -89,6 +89,11 @@ Models that make structured, probabilistic choices among query-specified options
   Yuheng Lu, Zeming Liu, Zeyang Lei, Yunhong Wang et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.15110)]  
   Training-free prefill-time scaling: the model rereads decision-relevant input fields without generating tokens, then gives one readout. This improves 29 of 32 evaluation scores over the native layout. JevPTS-Adaptation uses mixed-budget training and reaches 90.48% on JevBench. JevPTS-Gating improves token efficiency. Layerwise analyses study cross-copy evidence integration.
+
+- **[tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia)**  
+  tkhshtsh0917 · *GitHub* · 2026-12-06 · `💻 code / results`  
+  [[Code](https://github.com/tkhshtsh0917/torenia)] ![GitHub stars](https://img.shields.io/github/stars/tkhshtsh0917/torenia?style=social)  
+  Toolchain for a small Japanese decision model for search agents that returns the probability that retrieved evidence satisfies a question, so the agent can stop or keep searching. Covers synthetic data, Qwen3.5-4B LoRA training, GGUF export for llama.cpp, and threshold calibration. No trained model is published yet.
 
 - **[prompt2adapter: From a Task Description to a System 1.5 Adapter](https://arxiv.org/abs/2612.08325)**  
   IBM Research · *Preprint* · 2026-12-04 · `📝 preprint`  
@@ -521,7 +526,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (49)</b></summary>
+<summary><b>Actor (50)</b></summary>
+
+- **[Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router)**  
+  Mustafa Elsherif · *GitHub* · 2026-12-11 · `💻 code / results`  
+  [[Code](https://github.com/Mustafa-elsherif/kio-intent-router)] ![GitHub stars](https://img.shields.io/github/stars/Mustafa-elsherif/kio-intent-router?style=social)  
+  Browser-local intent router for Agent KIO that sends messages to support, sales or manual review. Compares majority, TF-IDF logistic, signals logistic, hybrid logistic and hybrid MLP classifiers on 20 synthetic test messages; hybrid MLP reaches 95% accuracy and 0.950 test macro F1.
 
 - **[WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/)**  
   WellDunDun · *GitHub* · 2026-12-10 · `💻 code / results`  
@@ -773,7 +783,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (55)</b></summary>
+<summary><b>Judge / Verifier (56)</b></summary>
 
 - **[machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint)**  
   machinepulse-ai · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -789,6 +799,11 @@ Models that make structured, probabilistic choices among query-specified options
   Ashoka University · *Preprint* · 2026-12-05 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.09244)]  
   Compares seven decision models and two LLM judges with physician-led grading on 8,496 rubric evaluations of simulated doctor-patient conversations. Jev 1.14 agreed on 98.0% versus 94.0% for Gemini 3.8 Flash; grading all conversations cost USD 0.21 versus USD 15.00.
+
+- **[LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem)**  
+  LHCWN · *GitHub* · 2026-12-05 · `💻 code / results`  
+  [[Code](https://github.com/LHCWN/arkui-sem)] ![GitHub stars](https://img.shields.io/github/stars/LHCWN/arkui-sem?style=social)  
+  Semantic linter for ArkTS/ArkUI state and lifecycle bugs in coding agents. A fact extractor finds candidate bugs and a System One decision model judges each. Confident verdicts go back to the agent as findings, uncertain ones as questions. Ships as an opencode plugin and CLI. Prototype; benchmark is private.
 
 - **[Evaluating Jev-Style Decision Models Against LLM Judges for Data Selection](https://arxiv.org/abs/2612.01182)**  
   Lovedeep Gondara, Jekaterina Novikova, Sagarika Suresh, Jack Ji, et al. · *Preprint* · 2026-12-01 · `📝 preprint`  
@@ -1637,7 +1652,12 @@ Models that make structured, probabilistic choices among query-specified options
 *Earlier work the field builds on.*
 
 <details>
-<summary><b>7 entries</b></summary>
+<summary><b>8 entries</b></summary>
+
+- **[Dominion-Academy/System-One-Models](https://github.com/Dominion-Academy/System-One-Models)**  
+  Dominion Academy · *GitHub* · 2026-11-21 · `💻 code / results`  
+  [[Code](https://github.com/Dominion-Academy/System-One-Models)] ![GitHub stars](https://img.shields.io/github/stars/Dominion-Academy/System-One-Models?style=social)  
+  Code for a course on System One models (Jev, Kev, Laya) that answer with a choice and a probability. Covers Choice, Score and Noul questions, a support-ticket triage service, checking whether confidence can be trusted, setting thresholds, local models and production patterns.
 
 - **[Awesome System One Models](https://github.com/pozapas/awesome-system-one-models)**  
   pozapas · *GitHub* · 2026-11-02 · `💻 code / results`  
