@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-305-blue)
+![Entries](https://img.shields.io/badge/entries-308-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-13** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide) (Actor)
+- **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
+- **2026-12-13** · [Provon: The decision layer for agents](https://github.com/provon/provon) (Judge / Verifier)
 - **2026-12-12** · [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) (APIs & Specifications)
 - **2026-12-12** · [Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router) (Actor)
 - **2026-12-12** · [tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia) (Distillation & Adaptive Computation)
@@ -27,24 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 - **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
 - **2026-12-11** · [droidrun/mobilerun-agents](https://github.com/droidrun/mobilerun-agents) (Actor)
-- **2026-12-10** · [WellDunDun/wakesym](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/) (Actor)
-- **2026-12-10** · [RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949) (Wireless & Radio Frequency)
-- **2026-12-10** · [JevPTS: Prefill Time Scaling for System-1 Decision Models](https://arxiv.org/abs/2612.15110) (Distillation & Adaptive Computation)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (88)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (52)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (109)
-  - [Actor](#actor) (50)
-  - [Judge / Verifier](#judge--verifier) (56)
+- [🤖 Roles in Agents](#-roles-in-agents) (111)
+  - [Actor](#actor) (51)
+  - [Judge / Verifier](#judge--verifier) (57)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (8)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (80)
-  - [Capability Spectrum](#capability-spectrum) (41)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (81)
+  - [Capability Spectrum](#capability-spectrum) (42)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
@@ -526,7 +526,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (50)</b></summary>
+<summary><b>Actor (51)</b></summary>
 
 - **[Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router)**  
   Mustafa Elsherif · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -537,6 +537,11 @@ Models that make structured, probabilistic choices among query-specified options
   WellDunDun · *GitHub* · 2026-12-10 · `💻 code / results`  
   [[Post](https://danielpetro.dev/blog/wakesym-order-invariant-wake-routing/)] [[Code](https://github.com/WellDunDun/wakesym)] [[Model](https://huggingface.co/WellDunDun/wakesym-4b-v1-4bit-mlx)] ![GitHub stars](https://img.shields.io/github/stars/WellDunDun/wakesym?style=social)  
   Splits a K-agent wake-routing turn into K symmetric focal-candidate queries, each giving one decision token (wake or stay quiet). Reports 0/616 order flips, against 42/616 for an order-augmented flat router. On K=3 real emails, WakeSym-Mini catches 17/32–20/32 at zero false wakes, against 12/32 for 594B Inkling-2-Small.
+
+- **[VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide)**  
+  om-ai-lab · *GitHub* · 2026-12-10 · `💻 code / results`  
+  [[Code](https://github.com/om-ai-lab/VLX-Decide)] ![GitHub stars](https://img.shields.io/github/stars/om-ai-lab/VLX-Decide?style=social)  
+  System One decision model for multimodal agents. Given text, JSON, images or video, an instruction and a candidate set, it returns a calibrated probability distribution over candidates in one forward pass. Covers routing, safety and progress verification, GUI clicking, object grounding and video interval selection. 2B and 27B weights released.
 
 - **[Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](https://arxiv.org/abs/2612.11301)**  
   Technische Universität Braunschweig · *NOMS 2027* · 2026-12-07 · `📄 peer-reviewed`  
@@ -783,7 +788,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (56)</b></summary>
+<summary><b>Judge / Verifier (57)</b></summary>
 
 - **[machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint)**  
   machinepulse-ai · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -1065,6 +1070,11 @@ Models that make structured, probabilistic choices among query-specified options
   [[Code](https://github.com/GhalebDweikat/winnow)] ![GitHub stars](https://img.shields.io/github/stars/GhalebDweikat/winnow?style=social)  
   A context sieve for Claude Code: each large tool result is split into blocks and a System One model (Jev by default) answers a yes/no relevance question per block. Blocks judged confidently unneeded are replaced by a stub with a summary and a recall key.
 
+- **[Provon: The decision layer for agents](https://github.com/provon/provon)**  
+  provon · *GitHub* · 2026-08-24 · `💻 code / results`  
+  [[Code](https://github.com/provon/provon)] ![GitHub stars](https://img.shields.io/github/stars/provon/provon?style=social)  
+  Open-source enforcement point between an agent and model providers, APIs and local tools. Evaluates each model call and tool action with rules, calibrated SystemOne-compatible decision models or any LLM, decides allow, deny or confirm, and records trace evidence as Findings.
+
 </details>
 
 <a id="teacher-for-rl"></a>
@@ -1194,7 +1204,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (41)</b></summary>
+<summary><b>Capability Spectrum (42)</b></summary>
 
 - **[Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper)**  
   nankris · *GitHub* · 2026-12-06 · `💻 code / results`  
@@ -1385,6 +1395,11 @@ Models that make structured, probabilistic choices among query-specified options
   Guoming Ling, Muen Xue, Zijian Ye · *Preprint* · 2026-09-24 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2609.30216)] [[Code](https://github.com/godxue1/Jev_in_the_wild)]  
   Analyzes 2,170 public Jev projects on GitHub as of September 22, 2026. Finds rapid early growth, use for multiple decision purposes across domains, and public attention concentrated in routing and interface agents rather than tracking project counts.
+
+- **[Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965)**  
+  bydeng01 · *GitHub* · 2026-09-24 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2609.24965)] [[Code](https://github.com/bydeng01/scientific-decision-eval)] ![GitHub stars](https://img.shields.io/github/stars/bydeng01/scientific-decision-eval?style=social)  
+  Compares Jev with 11 other model configurations on 20 scientific decisions (Choices) across ten cases from published studies. Jev answered every Choice correctly in all five repetitions, with median latency 0.335 seconds and cost about $0.000060 per response. Three comparison models made seven wrong selections that kept the correct claim label.
 
 - **[ReflexBench](https://github.com/brida-ai/reflexbench)**  
   brida-ai · *GitHub* · 2026-09-23 · `💻 code / results`  
