@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-308-blue)
+![Entries](https://img.shields.io/badge/entries-309-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,7 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-12-13** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide) (Actor)
+- **2026-12-13** · [skill-verdict-bench](https://github.com/snehalvartak/skill-verdict-bench) (Capability Spectrum)
 - **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
 - **2026-12-13** · [Provon: The decision layer for agents](https://github.com/provon/provon) (Judge / Verifier)
 - **2026-12-12** · [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) (APIs & Specifications)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
 - **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 - **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
-- **2026-12-11** · [droidrun/mobilerun-agents](https://github.com/droidrun/mobilerun-agents) (Actor)
 
 ## Contents
 
@@ -43,8 +43,8 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (8)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (81)
-  - [Capability Spectrum](#capability-spectrum) (42)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (82)
+  - [Capability Spectrum](#capability-spectrum) (43)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
@@ -1204,7 +1204,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (42)</b></summary>
+<summary><b>Capability Spectrum (43)</b></summary>
 
 - **[Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper)**  
   nankris · *GitHub* · 2026-12-06 · `💻 code / results`  
@@ -1385,6 +1385,11 @@ Models that make structured, probabilistic choices among query-specified options
   Texas State University · *Preprint* · 2026-10-07 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.10321)] [[Code](https://github.com/pozapas/kumo-jev-crash-records)]  
   Combines a tabular foundation model reading coded fields and Jev reading narratives of two samples, with human recalibration and a debiasing estimator, over 5,601,890 Texas crashes. For phone use the narrative documents 15,074 injury crashes against 7,340 coded; a ranked re-read list finds discordance 7 to 58 times as often as random.
+
+- **[skill-verdict-bench](https://github.com/snehalvartak/skill-verdict-bench)**  
+  snehalvartak · *GitHub* · 2026-10-03 · `💻 code / results`  
+  [[Code](https://github.com/snehalvartak/skill-verdict-bench)] [[Project](https://snehalvartak.github.io/skill-verdict-bench/)] ![GitHub stars](https://img.shields.io/github/stars/snehalvartak/skill-verdict-bench?style=social)  
+  Evaluation harness that sends agent SKILL.md text to a decision model (clef-flash via POST /v1/systemone) and compares OWASP AST10 checks with generic-question and regex baselines. On the structurally disjoint test set, combining five targeted answers by logistic regression improved AUROC by 0.128 over one generic question.
 
 - **[Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses](https://arxiv.org/abs/2610.02267)**  
   Jiawei Li · *Preprint* · 2026-10-01 · `📝 preprint`  
