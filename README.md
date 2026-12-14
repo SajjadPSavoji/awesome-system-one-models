@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-309-blue)
+![Entries](https://img.shields.io/badge/entries-310-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
 - **2026-12-13** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide) (Actor)
 - **2026-12-13** · [skill-verdict-bench](https://github.com/snehalvartak/skill-verdict-bench) (Capability Spectrum)
 - **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-12** · [Dominion-Academy/System-One-Models](https://github.com/Dominion-Academy/System-One-Models) (Foundations and Related Fields)
 - **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
 - **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
-- **2026-12-11** · [Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507) (Calibration & Reliability)
 
 ## Contents
 
@@ -43,8 +43,8 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (8)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (82)
-  - [Capability Spectrum](#capability-spectrum) (43)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (83)
+  - [Capability Spectrum](#capability-spectrum) (44)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
@@ -1204,7 +1204,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (43)</b></summary>
+<summary><b>Capability Spectrum (44)</b></summary>
+
+- **[shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval)**  
+  Narayanasamy S. · *GitHub* · 2026-12-13 · `💻 code / results`  
+  [[Code](https://github.com/shaman-narayanasamy/system-one-eval)] ![GitHub stars](https://img.shields.io/github/stars/shaman-narayanasamy/system-one-eval?style=social)  
+  Code for a preprint benchmarking eight System One models, one hosted API and seven local open models, on yes/no questions over 13 datasets of regulated and sensitive text. Question wording was frozen before the first call, every item was sent twice, and three sets of recent articles serve as memorisation controls.
 
 - **[Screenshot gatekeeper](https://github.com/nankris/screenshot-gatekeeper)**  
   nankris · *GitHub* · 2026-12-06 · `💻 code / results`  
