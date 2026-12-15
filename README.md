@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-312-blue)
+![Entries](https://img.shields.io/badge/entries-316-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
+- **2026-12-15** · [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) (Capability Spectrum)
+- **2026-12-15** · [DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428) (Embodied & Driving)
+- **2026-12-15** · [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) (Distillation & Adaptive Computation)
 - **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
 - **2026-12-14** · [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) (Judge / Verifier)
 - **2026-12-14** · [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) (Capability Spectrum)
@@ -26,15 +30,11 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
 - **2026-12-13** · [Provon: The decision layer for agents](https://github.com/provon/provon) (Judge / Verifier)
 - **2026-12-12** · [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) (APIs & Specifications)
-- **2026-12-12** · [Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router) (Actor)
-- **2026-12-12** · [tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia) (Distillation & Adaptive Computation)
-- **2026-12-12** · [LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem) (Judge / Verifier)
-- **2026-12-12** · [Dominion-Academy/System-One-Models](https://github.com/Dominion-Academy/System-One-Models) (Foundations and Related Fields)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (88)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (52)
+- [🧠 Models & Methods](#-models--methods) (90)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (54)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
 - [🤖 Roles in Agents](#-roles-in-agents) (112)
   - [Actor](#actor) (51)
@@ -43,11 +43,11 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (8)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (84)
-  - [Capability Spectrum](#capability-spectrum) (45)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (85)
+  - [Capability Spectrum](#capability-spectrum) (46)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
-- [🧪 Embodied & Driving](#-embodied--driving) (1)
+- [🧪 Embodied & Driving](#-embodied--driving) (2)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (1)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (8)
 - [Legend](#legend)
@@ -78,7 +78,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (52)</b></summary>
+<summary><b>Distillation & Adaptive Computation (54)</b></summary>
+
+- **[INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX)**  
+  maavu · *GitHub* · 2026-12-15 · `💻 code / results`  
+  [[Code](https://github.com/maavu/INSTINX)] [[Project](https://huggingface.co/spaces/msvishnu/INSTINX)] [[Model](https://huggingface.co/msvishnu/ettin-setnet-48m)] ![GitHub stars](https://img.shields.io/github/stars/maavu/INSTINX?style=social)  
+  48M-parameter System One decision model that scores up to 256 candidates in a single non-autoregressive forward pass over 7,999 tokens, supporting choice, yes/no and score primitives. Reports a public index of 13.37 on Decision Index 0.3 (37 benchmarks) and runs 4.6x to 7.6x faster than an unshared bidirectional cross-encoder.
+
+- **[Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976)**  
+  Valen-Team · *Preprint* · 2026-12-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.19976)] [[Code](https://github.com/Valen-Team/Valen)] [[Project](https://valen-team.github.io/)] [[Model](https://huggingface.co/Valen-Team)] ![GitHub stars](https://img.shields.io/github/stars/Valen-Team/Valen?style=social)  
+  Open family of five System One multimodal decision models (0.8B to 27B) that return probabilities for predicates, choices and ordinal scores in one forward pass, with an anchor-free grounding head. The 27B model leads five 27B-class peers on eight of nine shared tracks, scoring 82.8 on Decision Index Vision and 74.6 on Text. Released under Apache 2.0.
 
 - **[tunsuy/system-one](https://github.com/tunsuy/system-one)**  
   tunsuy · *GitHub* · 2026-12-09 · `💻 code / results`  
@@ -1209,7 +1219,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (45)</b></summary>
+<summary><b>Capability Spectrum (46)</b></summary>
+
+- **[AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634)**  
+  Zifei Shan, Yao Zhou, Haolin Yan, Dahai Peng, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22634)] [[Project](https://huggingface.co/datasets/tencent/AS1Bench)]  
+  Benchmark of 15,696 text items across 8 domains and 80 tasks covering the agent lifecycle, each typed as categorical selection, binary judgment or ordinal scoring. Evaluates 18 decision models with aggregate accuracy of 44.3% to 76.2%; 17 of 18 score lower on agent-native items than on adapted items. Benchmark, predictions and scoring code are released.
 
 - **[shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval)**  
   Narayanasamy S. · *GitHub* · 2026-12-13 · `💻 code / results`  
@@ -1664,7 +1679,12 @@ Models that make structured, probabilistic choices among query-specified options
 *System One decision models for robots and autonomous driving scenes.*
 
 <details>
-<summary><b>1 entry</b></summary>
+<summary><b>2 entries</b></summary>
+
+- **[DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428)**  
+  Liang Su, Zining Wang, Xinhua Lai, Jungang Xu · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22428)]  
+  Discriminative multi-trajectory framework for continuous vision-and-language navigation, built on the 2.21B-parameter d3-nano decision model. It scores all 121 valid action chunks in a single forward pass and is trained with SFT, DAgger and CPPO. Reaches 55.8% success on R2R-CE and 52.6% on English RxR-CE unseen validation.
 
 - **[MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne)**  
   MSadegh-Eft · *GitHub* · 2026-10-02 · `💻 code / results`  
