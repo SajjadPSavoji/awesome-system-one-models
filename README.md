@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-310-blue)
+![Entries](https://img.shields.io/badge/entries-312-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,6 +19,8 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
+- **2026-12-14** · [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) (Judge / Verifier)
+- **2026-12-14** · [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) (Capability Spectrum)
 - **2026-12-13** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide) (Actor)
 - **2026-12-13** · [skill-verdict-bench](https://github.com/snehalvartak/skill-verdict-bench) (Capability Spectrum)
 - **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
@@ -28,23 +30,21 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-12** · [tkhshtsh0917/torenia](https://github.com/tkhshtsh0917/torenia) (Distillation & Adaptive Computation)
 - **2026-12-12** · [LHCWN/arkui-sem](https://github.com/LHCWN/arkui-sem) (Judge / Verifier)
 - **2026-12-12** · [Dominion-Academy/System-One-Models](https://github.com/Dominion-Academy/System-One-Models) (Foundations and Related Fields)
-- **2026-12-11** · [machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint) (Judge / Verifier)
-- **2026-12-11** · [Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (88)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (52)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (111)
+- [🤖 Roles in Agents](#-roles-in-agents) (112)
   - [Actor](#actor) (51)
-  - [Judge / Verifier](#judge--verifier) (57)
+  - [Judge / Verifier](#judge--verifier) (58)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (16)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (8)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (83)
-  - [Capability Spectrum](#capability-spectrum) (44)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (84)
+  - [Capability Spectrum](#capability-spectrum) (45)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (1)
@@ -788,7 +788,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (57)</b></summary>
+<summary><b>Judge / Verifier (58)</b></summary>
+
+- **[Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660)**  
+  School of Computer Science and Engineering, Nanjing University of Science and Technology · *Preprint* · 2026-12-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.19660)]  
+  Evaluates 12 models (six decision models, three specialized guardrails, three general-purpose LLM judges) across five agent workflow checkpoints. Jev-1.14.0 and D3-Mini reach 84.22% and 84.96% average F1, over 16 points above specialized guardrails. Also covers latency, cost, adversarial robustness and configuration sensitivity.
 
 - **[machinepulse-ai/mp-lint](https://github.com/machinepulse-ai/mp-lint)**  
   machinepulse-ai · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -1204,7 +1209,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (44)</b></summary>
+<summary><b>Capability Spectrum (45)</b></summary>
 
 - **[shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval)**  
   Narayanasamy S. · *GitHub* · 2026-12-13 · `💻 code / results`  
@@ -1220,6 +1225,11 @@ Models that make structured, probabilistic choices among query-specified options
   Ciro Beneduce, Bruno Lepri, Massimiliano Luca · *Preprint* · 2026-12-01 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.01275)]  
   54,177 next-location decisions built from Foursquare (New York, Tokyo) and YJMob100K, each with K retrieved places plus an unseen-place option. Evaluates 17 decision models zero-shot against seven heuristics. With K=20 the best models rank the true place first in 42.9% (Semantic) and 63.1% (Geo) of decisions. A threshold transferred from New York to Tokyo raises top-1 by 9.0-24.4 points.
+
+- **[celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech)**  
+  celteeka · *GitHub* · 2026-12-01 · `💻 code / results`  
+  [[Code](https://github.com/celteeka/system-one-edtech)] ![GitHub stars](https://img.shields.io/github/stars/celteeka/system-one-edtech?style=social)  
+  Benchmark of Cloudflare's System One models (Clef for decisions, Clairic for extraction) against a generative baseline (GLM-5.3) and a strict-match baseline on EdTech chat turns. Dataset has 300 synthetic turns. Measures accuracy, calibration, latency, cost and acceptance for routing, grading and extraction.
 
 - **[System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article)**  
   opellius-ai · *GitHub* · 2026-11-30 · `💻 code / results`  
