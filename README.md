@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-321-blue)
+![Entries](https://img.shields.io/badge/entries-323-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
+- **2026-12-16** · [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) (Distillation & Adaptive Computation)
 - **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
 - **2026-12-15** · [josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent) (Wireless & Radio Frequency)
 - **2026-12-15** · [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) (Capability Spectrum)
@@ -28,16 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-15** · [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) (APIs & Specifications)
 - **2026-12-15** · [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) (Distillation & Adaptive Computation)
 - **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
-- **2026-12-14** · [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) (Judge / Verifier)
-- **2026-12-14** · [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) (Capability Spectrum)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (90)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (54)
+- [🧠 Models & Methods](#-models--methods) (91)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (55)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (113)
-  - [Actor](#actor) (51)
+- [🤖 Roles in Agents](#-roles-in-agents) (114)
+  - [Actor](#actor) (52)
   - [Judge / Verifier](#judge--verifier) (59)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (17)
@@ -79,12 +79,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (54)</b></summary>
+<summary><b>Distillation & Adaptive Computation (55)</b></summary>
 
 - **[INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX)**  
   maavu · *GitHub* · 2026-12-15 · `💻 code / results`  
   [[Code](https://github.com/maavu/INSTINX)] [[Project](https://huggingface.co/spaces/msvishnu/INSTINX)] [[Model](https://huggingface.co/msvishnu/ettin-setnet-48m)] ![GitHub stars](https://img.shields.io/github/stars/maavu/INSTINX?style=social)  
   48M-parameter System One decision model that scores up to 256 candidates in a single non-autoregressive forward pass over 7,999 tokens, supporting choice, yes/no and score primitives. Reports a public index of 13.37 on Decision Index 0.3 (37 benchmarks) and runs 4.6x to 7.6x faster than an unshared bidirectional cross-encoder.
+
+- **[Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258)**  
+  Rishi Ravikumar, Riza Batista-Navarro · *Preprint* · 2026-12-15 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.24258)]  
+  Sequence labelling with decoder LLMs using independent probes that decide a label for each token in parallel on the KV cache. Reports labelling up to 63× faster and training up to 2.8× faster, matching or exceeding fine-tuned LLM baselines across four open-weight models and three benchmarks. Probe independence enables early exit and streaming.
 
 - **[Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976)**  
   Valen-Team · *Preprint* · 2026-12-12 · `📝 preprint`  
@@ -537,7 +542,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (51)</b></summary>
+<summary><b>Actor (52)</b></summary>
+
+- **[JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent)**  
+  taoszhang · *GitHub* · 2026-12-16 · `💻 code / results`  
+  [[Code](https://github.com/taoszhang/JevAgent)] ![GitHub stars](https://img.shields.io/github/stars/taoszhang/JevAgent?style=social)  
+  Agent policy that scores candidate actions in a single forward pass, then the harness executes the chosen action. A 27B policy selected an action in 0.69 s on an A800 at batch size one, a 4.52× speedup over the generative baseline on Crafter. Releases five checkpoints, an SFT decision dataset, and Crafter and AndroidControl evaluation.
 
 - **[Mustafa-elsherif/kio-intent-router](https://github.com/Mustafa-elsherif/kio-intent-router)**  
   Mustafa Elsherif · *GitHub* · 2026-12-11 · `💻 code / results`  
