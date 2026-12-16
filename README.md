@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-316-blue)
+![Entries](https://img.shields.io/badge/entries-321-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -19,36 +19,37 @@ Models that make structured, probabilistic choices among query-specified options
 ## 🔥 Recently Added
 
 - **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
+- **2026-12-15** · [josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent) (Wireless & Radio Frequency)
 - **2026-12-15** · [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) (Capability Spectrum)
 - **2026-12-15** · [DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428) (Embodied & Driving)
+- **2026-12-15** · [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) (Medical & Clinical)
+- **2026-12-15** · [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) (Medical & Clinical)
+- **2026-12-15** · [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) (Judge / Verifier)
+- **2026-12-15** · [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) (APIs & Specifications)
 - **2026-12-15** · [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) (Distillation & Adaptive Computation)
 - **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
 - **2026-12-14** · [Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660) (Judge / Verifier)
 - **2026-12-14** · [celteeka/system-one-edtech](https://github.com/celteeka/system-one-edtech) (Capability Spectrum)
-- **2026-12-13** · [VLX-Decide: A System One Model for Multimodal Agents across Digital and Physical Environments](https://github.com/om-ai-lab/VLX-Decide) (Actor)
-- **2026-12-13** · [skill-verdict-bench](https://github.com/snehalvartak/skill-verdict-bench) (Capability Spectrum)
-- **2026-12-13** · [Jev for Scientific Decisions: Evaluating Semantic Choices and Their Consequences](https://arxiv.org/abs/2609.24965) (Capability Spectrum)
-- **2026-12-13** · [Provon: The decision layer for agents](https://github.com/provon/provon) (Judge / Verifier)
-- **2026-12-12** · [slavabars/decision-cascade](https://github.com/slavabars/decision-cascade) (APIs & Specifications)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (90)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (54)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (112)
+- [🤖 Roles in Agents](#-roles-in-agents) (113)
   - [Actor](#actor) (51)
-  - [Judge / Verifier](#judge--verifier) (58)
+  - [Judge / Verifier](#judge--verifier) (59)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (16)
+- [⚙️ Inference Systems](#-inference-systems) (17)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
-  - [APIs & Specifications](#apis--specifications) (8)
+  - [APIs & Specifications](#apis--specifications) (9)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (85)
   - [Capability Spectrum](#capability-spectrum) (46)
   - [Calibration & Reliability](#calibration--reliability) (39)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (2)
-- [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (1)
+- [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
+- [🧪 Medical & Clinical](#-medical--clinical) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (8)
 - [Legend](#legend)
 - [How This List Is Maintained](#how-this-list-is-maintained)
@@ -798,7 +799,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (58)</b></summary>
+<summary><b>Judge / Verifier (59)</b></summary>
+
+- **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)**  
+  Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats, Onkar Thorat, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23324)]  
+  Introduces A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations, and A2X-Semantic-Guard, guard models that evaluate each message in session context with independently editable policies. The best guards reach more than twice the micro F1 of a hosted general-purpose decision model, with over twentyfold fewer false alarms.
 
 - **[Decision Models as Safety Judges for LLM Agents: An Empirical Study](https://arxiv.org/abs/2612.19660)**  
   School of Computer Science and Engineering, Nanjing University of Science and Technology · *Preprint* · 2026-12-12 · `📝 preprint`  
@@ -1168,7 +1174,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (8)</b></summary>
+<summary><b>APIs & Specifications (9)</b></summary>
+
+- **[Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206)**  
+  Benjamin Jacob Bodner · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23206)] [[Code](https://github.com/BjBodner/decision-model-prompt-optimizers)] ![GitHub stars](https://img.shields.io/github/stars/BjBodner/decision-model-prompt-optimizers?style=social)  
+  Adapts six prompt optimizers (MIPROv2, GEPA, TextGrad, Trace/OptoPrime, ReAPO, FAPO) to decision-model APIs that return a probability per option. On five intent and tool-selection datasets with 60 to 199 options, one sentence per option gains +3.5 points, and optimizers add +0.02 to +5.3 points over that, pooled over 5,035 held-out items.
 
 - **[slavabars/decision-cascade](https://github.com/slavabars/decision-cascade)**  
   slavabars · *GitHub* · 2026-12-12 · `💻 code / results`  
@@ -1698,12 +1709,36 @@ Models that make structured, probabilistic choices among query-specified options
 *System One decision models for radio-frequency perception and AI-native wireless networks.*
 
 <details>
-<summary><b>1 entry</b></summary>
+<summary><b>2 entries</b></summary>
+
+- **[josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent)**  
+  josephokyere100 · *GitHub* · 2026-12-15 · `💻 code / results`  
+  [[Code](https://github.com/josephokyere100/intent-validation-agent)] ![GitHub stars](https://img.shields.io/github/stars/josephokyere100/intent-validation-agent?style=social)  
+  LangGraph agent that validates network intents as Accept, Reject or Clarify, using the Jeff decision model for probabilities over answers, with rule-based capacity, policy and 3GPP checks. On 628 test intents it reports 99.0% accuracy and 96 ms per intent, versus 70.2% and 9216 ms for a Qwen3-8B LLM agent.
 
 - **[RFGPT-S1: Toward System-One Radio-Frequency Language Models](https://arxiv.org/abs/2612.14949)**  
   Hang Zou, Hao Zhang, Anis Bara, Brahim Mefgouda et al. · *Preprint* · 2026-12-09 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.14949)]  
   Replaces token-by-token answer generation in an RF language model with one shared head that gives a distribution over permitted answers. Two-stage conversion: backbone fine-tuning, then fitting the head on unseen observations for calibration. 9 to 14 times faster than autoregressive generation on an H200 and up to 31 times faster than RF-GPT, matching generation accuracy on 14 tasks.
+
+</details>
+
+## 🧪 Medical & Clinical
+
+*System One decision models for medical imaging, clinical text and surgical scenes.*
+
+<details>
+<summary><b>2 entries</b></summary>
+
+- **[SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356)**  
+  xAILab Bamberg, University of Bamberg · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23356)]  
+  Decision-native VLM for surgical VQA that scores candidate answers in a single forward pass and ensembles intermediate-layer decision heads with one learned weight each (5 or 7 added parameters). Across five benchmarks it beats seven fine-tuned VLMs by 4.91 to 7.06 points in mean balanced accuracy. SurgJev-Small is 1.8x faster than LLaVA-Surg.
+
+- **[MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439)**  
+  Max Van Puyvelde, Marija Pizurica, Ibrahim Gulluk, Wim Van Criekinge, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.23439)]  
+  Multimodal decision models returning a calibrated probability per answer option in one forward pass, trained on 8.5 million decision requests. MANTA-27B and MANTA-4B answer 87.8% and 87.3% correctly versus 71.2% for the best general decision model; ECE 0.021 for the 27B. Integrated into ten agentic systems, it improved nine, cutting LLM usage by up to 82%.
 
 </details>
 
