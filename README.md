@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-323-blue)
+![Entries](https://img.shields.io/badge/entries-325-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,8 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
 - **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
 - **2026-12-16** · [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) (Distillation & Adaptive Computation)
+- **2026-12-16** · [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) (Calibration & Reliability)
 - **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
 - **2026-12-15** · [josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent) (Wireless & Radio Frequency)
 - **2026-12-15** · [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) (Capability Spectrum)
@@ -28,8 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-15** · [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) (Medical & Clinical)
 - **2026-12-15** · [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) (Judge / Verifier)
 - **2026-12-15** · [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) (APIs & Specifications)
-- **2026-12-15** · [Valen-Decision-1.5 Technical Report](https://arxiv.org/abs/2612.19976) (Distillation & Adaptive Computation)
-- **2026-12-14** · [shaman-narayanasamy/system-one-eval](https://github.com/shaman-narayanasamy/system-one-eval) (Capability Spectrum)
 
 ## Contents
 
@@ -43,9 +43,9 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (17)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (9)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (85)
-  - [Capability Spectrum](#capability-spectrum) (46)
-  - [Calibration & Reliability](#calibration--reliability) (39)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (87)
+  - [Capability Spectrum](#capability-spectrum) (47)
+  - [Calibration & Reliability](#calibration--reliability) (40)
 - [🧪 Speech & Audio](#-speech--audio) (2)
 - [🧪 Embodied & Driving](#-embodied--driving) (2)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
@@ -1240,7 +1240,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (46)</b></summary>
+<summary><b>Capability Spectrum (47)</b></summary>
+
+- **[yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench)**  
+  yds5004 · *GitHub* · 2026-12-17 · `💻 code / results`  
+  [[Code](https://github.com/yds5004/agent-router-bench)] ![GitHub stars](https://img.shields.io/github/stars/yds5004/agent-router-bench?style=social)  
+  Benchmark of lightweight decision models as routers and guardrails in multi-agent systems, with vLLM serving recipes. Gemini Decision 2 scores 90.3% on routing to 1 of 10 agents or out of scope (300 examples), 70.7% on prompt injection and 92.0% on harmful requests, against a Naive Bayes baseline.
 
 - **[AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634)**  
   Zifei Shan, Yao Zhou, Haolin Yan, Dahai Peng, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
@@ -1477,7 +1482,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (39)</b></summary>
+<summary><b>Calibration & Reliability (40)</b></summary>
 
 - **[Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507)**  
   Tao Han, Haiyan Yin, Jie-Jing Shao · *Preprint* · 2026-12-10 · `📝 preprint`  
@@ -1668,6 +1673,11 @@ Models that make structured, probabilistic choices among query-specified options
   Tiantong Wu, Wei Yang Bryan Lim · *Preprint* · 2026-09-23 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2609.28613)]  
   Uses 510 reconstructed InjecAgent cases. Malicious content shifts action probabilities but rarely causes Jev to select the attacker's target. Adaptive attacks with score feedback double the mean attacker-target probability found, while success on fresh validation calls rises from 1.8% to 3.5%.
+
+- **[wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya)**  
+  wjdjdakf17 · *GitHub* · 2026-09-20 · `💻 code / results`  
+  [[Code](https://github.com/wjdjdakf17/jev-vs-laya)] ![GitHub stars](https://img.shields.io/github/stars/wjdjdakf17/jev-vs-laya?style=social)  
+  Korean study notes and TypeScript code on Jev, TypeSafe AI's System One model: typed Choice/Score decisions, confidence-gated routing, and calibration tools (Brier, ECE, shuffled-context control). Reports a locally trained decision model at top-1 88% and ECE 0.056, and a Laya vs GPT-5 ticket comparison (26x faster).
 
 - **[Whom Do AI Agents Serve? Role-Induced Sponsorship Bias in Decision Models and Generative LLMs](https://arxiv.org/abs/2609.17989)**  
   Davood Wadi, Yu Ma · *Preprint* · 2026-09-16 · `📝 preprint`  
