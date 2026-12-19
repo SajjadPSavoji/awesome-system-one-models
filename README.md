@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-325-blue)
+![Entries](https://img.shields.io/badge/entries-326-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-18** · [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) (Speech & Audio)
 - **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
 - **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
 - **2026-12-16** · [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) (Distillation & Adaptive Computation)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-15** · [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) (Medical & Clinical)
 - **2026-12-15** · [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) (Medical & Clinical)
 - **2026-12-15** · [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) (Judge / Verifier)
-- **2026-12-15** · [Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206) (APIs & Specifications)
 
 ## Contents
 
@@ -46,7 +46,7 @@ Models that make structured, probabilistic choices among query-specified options
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (87)
   - [Capability Spectrum](#capability-spectrum) (47)
   - [Calibration & Reliability](#calibration--reliability) (40)
-- [🧪 Speech & Audio](#-speech--audio) (2)
+- [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (2)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
 - [🧪 Medical & Clinical](#-medical--clinical) (2)
@@ -1691,7 +1691,12 @@ Models that make structured, probabilistic choices among query-specified options
 *System One decision models over audio and speech.*
 
 <details>
-<summary><b>2 entries</b></summary>
+<summary><b>3 entries</b></summary>
+
+- **[DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106)**  
+  Tazo Labs, Bolna · *Preprint* · 2026-12-17 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.28106)] [[Code](https://github.com/tazolabs/DECIDE)] [[Project](https://benchmark.tazolabs.com)] ![GitHub stars](https://img.shields.io/github/stars/tazolabs/DECIDE?style=social)  
+  Benchmark for evaluating audio decision models in voice AI call settings. Built from 570 production AI-human call recordings, giving 4867 questions on 3 to 25 second clips. Tasks cover business intent, intent routing, tool selection, turn-taking and voice properties.
 
 - **[Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027)**  
   Sergio Burdisso, Hasindri Watawana, Diego A. Moreno-Galván, Shashi Kumar et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
