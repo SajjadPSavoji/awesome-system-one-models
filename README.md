@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-326-blue)
+![Entries](https://img.shields.io/badge/entries-327-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-19** · [Terminal-Research/agent-attention](https://github.com/Terminal-Research/agent-attention) (Actor)
 - **2026-12-18** · [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) (Speech & Audio)
 - **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
 - **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
@@ -29,15 +30,14 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-15** · [DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428) (Embodied & Driving)
 - **2026-12-15** · [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) (Medical & Clinical)
 - **2026-12-15** · [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) (Medical & Clinical)
-- **2026-12-15** · [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324) (Judge / Verifier)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (91)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (55)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (114)
-  - [Actor](#actor) (52)
+- [🤖 Roles in Agents](#-roles-in-agents) (115)
+  - [Actor](#actor) (53)
   - [Judge / Verifier](#judge--verifier) (59)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (17)
@@ -542,7 +542,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (52)</b></summary>
+<summary><b>Actor (53)</b></summary>
+
+- **[Terminal-Research/agent-attention](https://github.com/Terminal-Research/agent-attention)**  
+  Terminal-Research · *GitHub* · 2026-12-18 · `💻 code / results`  
+  [[Code](https://github.com/Terminal-Research/agent-attention)] ![GitHub stars](https://img.shields.io/github/stars/Terminal-Research/agent-attention?style=social)  
+  Python library that decides whether an agent in a multi-user conversation should reply, do work, do both or stay quiet. It sends three questions (addressed, action_required, reply_warranted) plus a role prompt in one Aion Decisions request per turn. Includes model comparisons, with LangGraph and Google ADK integrations.
 
 - **[JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent)**  
   taoszhang · *GitHub* · 2026-12-16 · `💻 code / results`  
