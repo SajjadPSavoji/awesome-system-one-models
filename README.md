@@ -1491,7 +1491,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **[Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507)**  
   Tao Han, Haiyan Yin, Jie-Jing Shao · *Preprint* · 2026-12-10 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.16507)]  
+  [[Paper](https://arxiv.org/abs/2612.16507)] [[Code](https://github.com/Tauhmax/Sibling-Attack)] ![GitHub stars](https://img.shields.io/github/stars/Tauhmax/Sibling-Attack?style=social)  
   Sibling attack crafts image perturbations on a public model adapted from the same checkpoint as a private typed decision model. On six held-out targets it flips 55.9% of correct decisions, versus 15.4% for the shared ancestor and 62.5% white-box. Model-bank fusion raises attack success rate, e.g. 20.1% to 48.7% on FinMME. Adversarial training mitigates mainly in-domain.
 
 - **[Typed Decision Probabilities Can Fail Silently](https://arxiv.org/abs/2611.40528)**  
@@ -1705,7 +1705,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 - **[Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions](https://arxiv.org/abs/2612.04027)**  
   Sergio Burdisso, Hasindri Watawana, Diego A. Moreno-Galván, Shashi Kumar et al. · *Preprint* · 2026-12-02 · `📝 preprint`  
-  [[Paper](https://arxiv.org/abs/2612.04027)]  
+  [[Paper](https://arxiv.org/abs/2612.04027)] [[Code](https://github.com/idiap/optio-audio-jev)] ![GitHub stars](https://img.shields.io/github/stars/idiap/optio-audio-jev?style=social)  
   Optio adds an [OPT] token after each option and scores options by matching each token's state to the decision state, so one readout serves all decision types. Tested on Qwen2-Audio-7B and Qwen3-Omni-30B-A3B after training on at most 13 options: 86-90% on 50-option ESC-50 vs 22-24% for the Jev head, and 73-81% with 219 options. Code, models and server released.
 
 - **[Marimba: A System One Model for Speech](https://arxiv.org/abs/2611.18330)**  
