@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-331-blue)
+![Entries](https://img.shields.io/badge/entries-332-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-22** · [PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308) (Security & Provenance)
 - **2026-12-21** · [Trajectory Analysis Index (TAI) v0.1](https://github.com/evolving-machines-lab/trajectory-analysis-index) (Capability Spectrum)
 - **2026-12-21** · [southleft/component-charades](https://github.com/southleft/component-charades) (Actor)
 - **2026-12-21** · [JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503) (Actor)
@@ -29,13 +30,13 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-16** · [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) (Distillation & Adaptive Computation)
 - **2026-12-16** · [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) (Calibration & Reliability)
 - **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
-- **2026-12-15** · [josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent) (Wireless & Radio Frequency)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (91)
+- [🧠 Models & Methods](#-models--methods) (92)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (55)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
+  - [Security & Provenance](#security--provenance) (1)
 - [🤖 Roles in Agents](#-roles-in-agents) (117)
   - [Actor](#actor) (55)
   - [Judge / Verifier](#judge--verifier) (59)
@@ -532,6 +533,18 @@ Models that make structured, probabilistic choices among query-specified options
   PromtEngineer · *GitHub* · 2026-09-24 · `💻 code / results`  
   [[Code](https://github.com/PromtEngineer/jev-harness)] ![GitHub stars](https://img.shields.io/github/stars/PromtEngineer/jev-harness?style=social)  
   Pi agent harness using TypeSafe Jev for four decisions: model-tier router, runbook context picker, tool-call gate (allow, checkpoint, ask, block) and report verifier. Tested on a Postgres store with a Neon branch per run. Includes the benchmark, a dashboard and results.
+
+</details>
+
+<a id="security--provenance"></a>
+
+<details>
+<summary><b>Security & Provenance (1)</b></summary>
+
+- **[PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308)**  
+  Xin Guo, Huajie Chen, Qianyu Chen, Shang Wang et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.34308)]  
+  Proposes PACT, a watermarking framework for System One decision models such as Jev. Secret pseudo-word markers tag statements, and a secret key sets whether each marker affirms or negates. Ownership is verified from a suspicious application's actions with a randomization test. Training uses Reinforcement Learning for Calibrated Decisions.
 
 </details>
 
