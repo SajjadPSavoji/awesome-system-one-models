@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-327-blue)
+![Entries](https://img.shields.io/badge/entries-331-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-21** · [Trajectory Analysis Index (TAI) v0.1](https://github.com/evolving-machines-lab/trajectory-analysis-index) (Capability Spectrum)
+- **2026-12-21** · [southleft/component-charades](https://github.com/southleft/component-charades) (Actor)
+- **2026-12-21** · [JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503) (Actor)
+- **2026-12-21** · [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://github.com/AIGeeksGroup/JevBot) (Embodied & Driving)
 - **2026-12-19** · [Terminal-Research/agent-attention](https://github.com/Terminal-Research/agent-attention) (Actor)
 - **2026-12-18** · [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) (Speech & Audio)
 - **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
@@ -26,28 +30,24 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-16** · [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) (Calibration & Reliability)
 - **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
 - **2026-12-15** · [josephokyere100/intent-validation-agent](https://github.com/josephokyere100/intent-validation-agent) (Wireless & Radio Frequency)
-- **2026-12-15** · [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://arxiv.org/abs/2612.22634) (Capability Spectrum)
-- **2026-12-15** · [DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428) (Embodied & Driving)
-- **2026-12-15** · [SurgJev: System One Surgical VQA Model with Intermediate-Layer Ensembling](https://arxiv.org/abs/2612.23356) (Medical & Clinical)
-- **2026-12-15** · [MANTA: Medical Answers, Natively from Text And images](https://arxiv.org/abs/2612.23439) (Medical & Clinical)
 
 ## Contents
 
 - [🧠 Models & Methods](#-models--methods) (91)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (55)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
-- [🤖 Roles in Agents](#-roles-in-agents) (115)
-  - [Actor](#actor) (53)
+- [🤖 Roles in Agents](#-roles-in-agents) (117)
+  - [Actor](#actor) (55)
   - [Judge / Verifier](#judge--verifier) (59)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (17)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (9)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (87)
-  - [Capability Spectrum](#capability-spectrum) (47)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (88)
+  - [Capability Spectrum](#capability-spectrum) (48)
   - [Calibration & Reliability](#calibration--reliability) (40)
 - [🧪 Speech & Audio](#-speech--audio) (3)
-- [🧪 Embodied & Driving](#-embodied--driving) (2)
+- [🧪 Embodied & Driving](#-embodied--driving) (3)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
 - [🧪 Medical & Clinical](#-medical--clinical) (2)
 - [📚 Foundations and Related Fields](#-foundations-and-related-fields) (8)
@@ -542,12 +542,22 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (53)</b></summary>
+<summary><b>Actor (55)</b></summary>
+
+- **[southleft/component-charades](https://github.com/southleft/component-charades)**  
+  southleft · *GitHub* · 2026-12-19 · `💻 code / results`  
+  [[Code](https://github.com/southleft/component-charades)] ![GitHub stars](https://img.shields.io/github/stars/southleft/component-charades?style=social)  
+  Taboo-style game for design systems refereed by Jev, a System One model. As the player types, the model re-ranks 135 components with probabilities in one request per pause. It buzzes in at 0.85 confidence. A second mode maps job descriptions to components. Includes a write-up of the model's limits.
 
 - **[Terminal-Research/agent-attention](https://github.com/Terminal-Research/agent-attention)**  
   Terminal-Research · *GitHub* · 2026-12-18 · `💻 code / results`  
   [[Code](https://github.com/Terminal-Research/agent-attention)] ![GitHub stars](https://img.shields.io/github/stars/Terminal-Research/agent-attention?style=social)  
   Python library that decides whether an agent in a multi-user conversation should reply, do work, do both or stay quiet. It sends three questions (addressed, action_required, reply_warranted) plus a role prompt in one Aion Decisions request per turn. Includes model comparisons, with LangGraph and Google ADK integrations.
+
+- **[JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503)**  
+  Fuzhou University · *Preprint* · 2026-12-18 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.30503)]  
+  Framework for job shop, flexible job shop and distributed flexible job shop scheduling. It converts disjunctive graph states into prompts so a pre-trained System One model scores feasible operations, machines and factories. Top-K evaluation, feedback-guided iterative search and localized MCTS refine decisions. It reports the lowest average gaps to SOTA solutions among the compared methods on standard benchmarks.
 
 - **[JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent)**  
   taoszhang · *GitHub* · 2026-12-16 · `💻 code / results`  
@@ -1245,7 +1255,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (47)</b></summary>
+<summary><b>Capability Spectrum (48)</b></summary>
+
+- **[Trajectory Analysis Index (TAI) v0.1](https://github.com/evolving-machines-lab/trajectory-analysis-index)**  
+  evolving-machines-lab · *GitHub* · 2026-12-21 · `💻 code / results`  
+  [[Code](https://github.com/evolving-machines-lab/trajectory-analysis-index)] ![GitHub stars](https://img.shields.io/github/stars/evolving-machines-lab/trajectory-analysis-index?style=social)  
+  Three-track benchmark for agent trajectory analysis: decision models, fixed-harness LLMs and open agents. Five equal-weight pillars cover reward hacking, failure attribution, decisive-step localization, outcome validity and safety. Scoring is chance-normalized, with private same-domain and unseen-domain splits, and reports ECE and Brier calibration.
 
 - **[yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench)**  
   yds5004 · *GitHub* · 2026-12-17 · `💻 code / results`  
@@ -1720,12 +1735,17 @@ Models that make structured, probabilistic choices among query-specified options
 *System One decision models for robots and autonomous driving scenes.*
 
 <details>
-<summary><b>2 entries</b></summary>
+<summary><b>3 entries</b></summary>
 
 - **[DiscVLN: Discriminative Multi-Trajectory Joint Decision-Making for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.22428)**  
   Liang Su, Zining Wang, Xinhua Lai, Jungang Xu · *Preprint* · 2026-12-14 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.22428)]  
   Discriminative multi-trajectory framework for continuous vision-and-language navigation, built on the 2.21B-parameter d3-nano decision model. It scores all 121 valid action chunks in a single forward pass and is trained with SFT, DAgger and CPPO. Reaches 55.8% success on R2R-CE and 52.6% on English RxR-CE unseen validation.
+
+- **[JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://github.com/AIGeeksGroup/JevBot)**  
+  Peking University, Maincode Research · *GitHub* · 2026-10-05 · `💻 code / results`  
+  [[Code](https://github.com/AIGeeksGroup/JevBot)] [[Project](https://aigeeksgroup.github.io/JevBot/)] [[Model](https://huggingface.co/AIGeeksGroup/JevBot)] ![GitHub stars](https://img.shields.io/github/stars/AIGeeksGroup/JevBot?style=social)  
+  Robot-use agent built on a decision model that generates no text. In each round it answers eight choice questions about the arm's next keyframe in one forward pass, and a motion planner moves the arm. Trained with behavior cloning on demonstration keyframes, then RL in simulation. Reaches 59.1% success on RLBench-18.
 
 - **[MSadegh-Eft/DriveOne](https://github.com/MSadegh-Eft/DriveOne)**  
   MSadegh-Eft · *GitHub* · 2026-10-02 · `💻 code / results`  
