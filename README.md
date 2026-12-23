@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-332-blue)
+![Entries](https://img.shields.io/badge/entries-335-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-23** · [When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification](https://arxiv.org/abs/2612.37559) (Distillation & Adaptive Computation)
+- **2026-12-23** · [jmorenobl/aipr](https://github.com/jmorenobl/aipr) (Hybrid Fast/Slow Decision Making)
+- **2026-12-23** · [aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent) (Actor)
 - **2026-12-22** · [PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308) (Security & Provenance)
 - **2026-12-21** · [Trajectory Analysis Index (TAI) v0.1](https://github.com/evolving-machines-lab/trajectory-analysis-index) (Capability Spectrum)
 - **2026-12-21** · [southleft/component-charades](https://github.com/southleft/component-charades) (Actor)
@@ -27,18 +30,15 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-18** · [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) (Speech & Audio)
 - **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
 - **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
-- **2026-12-16** · [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](https://arxiv.org/abs/2612.24258) (Distillation & Adaptive Computation)
-- **2026-12-16** · [wjdjdakf17/jev-vs-laya](https://github.com/wjdjdakf17/jev-vs-laya) (Calibration & Reliability)
-- **2026-12-15** · [INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX) (Distillation & Adaptive Computation)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (92)
-  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (55)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (34)
+- [🧠 Models & Methods](#-models--methods) (94)
+  - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (35)
   - [Security & Provenance](#security--provenance) (1)
-- [🤖 Roles in Agents](#-roles-in-agents) (117)
-  - [Actor](#actor) (55)
+- [🤖 Roles in Agents](#-roles-in-agents) (118)
+  - [Actor](#actor) (56)
   - [Judge / Verifier](#judge--verifier) (59)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (17)
@@ -80,7 +80,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="distillation--adaptive-computation"></a>
 
 <details>
-<summary><b>Distillation & Adaptive Computation (55)</b></summary>
+<summary><b>Distillation & Adaptive Computation (56)</b></summary>
+
+- **[When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification](https://arxiv.org/abs/2612.37559)**  
+  Mahindra University · *Preprint* · 2026-12-22 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.37559)]  
+  Studies typed decision models on 13 code-mixed classification datasets in 8 language pairs. Proposes Translate and Refit, which keeps the model frozen. With 8 labels per class, Kev-9B with it beats tuned XLM-R and SetFit by 13.9 and 11.6 macro-F1 points. With 32 labels it is non-inferior to both encoders.
 
 - **[INSTINX (EttinSetNet-48M)](https://github.com/maavu/INSTINX)**  
   maavu · *GitHub* · 2026-12-15 · `💻 code / results`  
@@ -362,7 +367,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (34)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (35)</b></summary>
+
+- **[jmorenobl/aipr](https://github.com/jmorenobl/aipr)**  
+  jmorenobl · *GitHub* · 2026-12-22 · `💻 code / results`  
+  [[Code](https://github.com/jmorenobl/aipr)] ![GitHub stars](https://img.shields.io/github/stars/jmorenobl/aipr?style=social)  
+  Runner for Agent Instruction Protocol procedures: scripts handle hard rules, a decision model handles judgment calls, and an agent is called only where text is needed. On 30 expense claims against a 17-rule policy, each run 5 times with Claude Haiku, 0/45 clean claims were escalated versus 5/45 for a prose SOP.
 
 - **[Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct)**  
   redromnon · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -555,7 +565,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (55)</b></summary>
+<summary><b>Actor (56)</b></summary>
+
+- **[aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent)**  
+  aniruddhapdeshpande99 · *GitHub* · 2026-12-20 · `💻 code / results`  
+  [[Code](https://github.com/aniruddhapdeshpande99/personal-private-home-agent)] ![GitHub stars](https://img.shields.io/github/stars/aniruddhapdeshpande99/personal-private-home-agent?style=social)  
+  Home-control agent where a fine-tuned, calibrated System 1 model (laya-multilingual) routes English, Hindi and Hinglish requests to allow-listed tools without an LLM in the decision path. On a 30-request held-out exam, accuracy went from 0.667 to 0.900 and ECE from 0.282 to 0.094 after fine-tuning.
 
 - **[southleft/component-charades](https://github.com/southleft/component-charades)**  
   southleft · *GitHub* · 2026-12-19 · `💻 code / results`  
