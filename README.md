@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-335-blue)
+![Entries](https://img.shields.io/badge/entries-343-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,32 +18,32 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-24** · [S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510) (Hybrid Fast/Slow Decision Making)
+- **2026-12-24** · [Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798) (Hybrid Fast/Slow Decision Making)
+- **2026-12-24** · [Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590) (Judge / Verifier)
+- **2026-12-24** · [nace-ai/cookbook](https://github.com/nace-ai/cookbook) (APIs & Specifications)
+- **2026-12-24** · [alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser) (Actor)
+- **2026-12-24** · [vvweeks/hr-email-agent](https://github.com/vvweeks/hr-email-agent) (Hybrid Fast/Slow Decision Making)
+- **2026-12-24** · [nubaz/skill-oracle](https://github.com/nubaz/skill-oracle) (Actor)
+- **2026-12-24** · [nace-ai/Drexcules](https://github.com/nace-ai/Drexcules) (Hybrid Fast/Slow Decision Making)
 - **2026-12-23** · [When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification](https://arxiv.org/abs/2612.37559) (Distillation & Adaptive Computation)
 - **2026-12-23** · [jmorenobl/aipr](https://github.com/jmorenobl/aipr) (Hybrid Fast/Slow Decision Making)
 - **2026-12-23** · [aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent) (Actor)
 - **2026-12-22** · [PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308) (Security & Provenance)
-- **2026-12-21** · [Trajectory Analysis Index (TAI) v0.1](https://github.com/evolving-machines-lab/trajectory-analysis-index) (Capability Spectrum)
-- **2026-12-21** · [southleft/component-charades](https://github.com/southleft/component-charades) (Actor)
-- **2026-12-21** · [JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems](https://arxiv.org/abs/2612.30503) (Actor)
-- **2026-12-21** · [JevBot: Embodied Decision Models as Efficient Robot-Use Agents](https://github.com/AIGeeksGroup/JevBot) (Embodied & Driving)
-- **2026-12-19** · [Terminal-Research/agent-attention](https://github.com/Terminal-Research/agent-attention) (Actor)
-- **2026-12-18** · [DECIDE Benchmark: Decision Evaluation in Calls](https://arxiv.org/abs/2612.28106) (Speech & Audio)
-- **2026-12-16** · [yds5004/agent-router-bench](https://github.com/yds5004/agent-router-bench) (Capability Spectrum)
-- **2026-12-16** · [JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (94)
+- [🧠 Models & Methods](#-models--methods) (98)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
-  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (35)
+  - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (1)
-- [🤖 Roles in Agents](#-roles-in-agents) (118)
-  - [Actor](#actor) (56)
-  - [Judge / Verifier](#judge--verifier) (59)
+- [🤖 Roles in Agents](#-roles-in-agents) (121)
+  - [Actor](#actor) (58)
+  - [Judge / Verifier](#judge--verifier) (60)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (17)
+- [⚙️ Inference Systems](#-inference-systems) (18)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
-  - [APIs & Specifications](#apis--specifications) (9)
+  - [APIs & Specifications](#apis--specifications) (10)
 - [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (88)
   - [Capability Spectrum](#capability-spectrum) (48)
   - [Calibration & Reliability](#calibration--reliability) (40)
@@ -367,12 +367,27 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="hybrid-fastslow-decision-making"></a>
 
 <details>
-<summary><b>Hybrid Fast/Slow Decision Making (35)</b></summary>
+<summary><b>Hybrid Fast/Slow Decision Making (39)</b></summary>
+
+- **[S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510)**  
+  Yifei Xu, Rakshanda Agarwal, Leonardo de Oliveira Nunes, Emre Kıcıman, et al. · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.39510)]  
+  Frames verifier grounding as a compute-investment problem. A single-pass System 1 decision model decides where to spend System 2 sandbox exploration and verifier revision, with adversarial probing. On all six enterprise domains of AutomationBench it outperforms ground-truth-free baselines in discriminativeness and guidance quality.
+
+- **[Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798)**  
+  Mahindra University · *Findings of AAMAS 2027* · 2026-12-23 · `📄 peer-reviewed`  
+  [[Paper](https://arxiv.org/abs/2612.38798)]  
+  The agent asks typed questions about a tool output. An open-weight System 1 decision model returns answer probabilities and a trained controller decides whether to read the full text. Compared with full reading, fixed thresholds and summaries on task completion, input tokens and latency across web shopping, clinical records and a science simulator.
 
 - **[jmorenobl/aipr](https://github.com/jmorenobl/aipr)**  
   jmorenobl · *GitHub* · 2026-12-22 · `💻 code / results`  
   [[Code](https://github.com/jmorenobl/aipr)] ![GitHub stars](https://img.shields.io/github/stars/jmorenobl/aipr?style=social)  
   Runner for Agent Instruction Protocol procedures: scripts handle hard rules, a decision model handles judgment calls, and an agent is called only where text is needed. On 30 expense claims against a 17-rule policy, each run 5 times with Claude Haiku, 0/45 clean claims were escalated versus 5/45 for a prose SOP.
+
+- **[vvweeks/hr-email-agent](https://github.com/vvweeks/hr-email-agent)**  
+  vvweeks · *GitHub* · 2026-12-21 · `💻 code / results`  
+  [[Code](https://github.com/vvweeks/hr-email-agent)] ![GitHub stars](https://img.shields.io/github/stars/vvweeks/hr-email-agent?style=social)  
+  HR email agent built as LLM, decision model, keyword baseline and four hybrids. On 100 held-out emails the decision model chose the correct action 83% of the time versus 85% for the LLM and 73% for keywords, at $0.0002 versus $0.025 per email and 0.2 s versus 7.7 s median. It passed 20/20 attack emails.
 
 - **[Obs-ReAct: Environment Observing Agents with System-One Decision Models](https://github.com/redromnon/Obs-ReAct)**  
   redromnon · *GitHub* · 2026-12-11 · `💻 code / results`  
@@ -453,6 +468,11 @@ Models that make structured, probabilistic choices among query-specified options
   erik-hedstrom · *GitHub* · 2026-11-15 · `💻 code / results`  
   [[Code](https://github.com/erik-hedstrom/loadout)] ![GitHub stars](https://img.shields.io/github/stars/erik-hedstrom/loadout?style=social)  
   Uses Jev to pick skills, MCP servers and a model tier for each coding-agent session from a large library. Benchmarks report that 50 installed skills added 8,049 input tokens per Claude Code request, and routing costs about $0.001 per decision. Tier-choice quality is not evaluated.
+
+- **[nace-ai/Drexcules](https://github.com/nace-ai/Drexcules)**  
+  Nace.AI · *GitHub* · 2026-11-13 · `💻 code / results`  
+  [[Code](https://github.com/nace-ai/Drexcules)] ![GitHub stars](https://img.shields.io/github/stars/nace-ai/Drexcules?style=social)  
+  Dual-process coding agent harness. System 1, a Drex decision model, finds and opens files, chooses checks, monitors commands and decides when to stop; System 2, the user's LLM, is called for edits, custom commands or answers. README states Drex Max v2 ranks #5 of 41 models on the Artificial Analysis Decision Index.
 
 - **[The Value of Thinking: Learning When to Reason in Hybrid Decision Models](https://arxiv.org/abs/2611.16961)**  
   Zhengxu Yu, Ke Xu, Meng Fang, Haitham Ammar, et al. · *Preprint* · 2026-11-12 · `📝 preprint`  
@@ -565,7 +585,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (56)</b></summary>
+<summary><b>Actor (58)</b></summary>
+
+- **[alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser)**  
+  alexandrelam · *GitHub* · 2026-12-21 · `💻 code / results`  
+  [[Code](https://github.com/alexandrelam/decision-browser)] ![GitHub stars](https://img.shields.io/github/stars/alexandrelam/decision-browser?style=social)  
+  Browser automation CLI where a decision model picks the next action from a compact page snapshot; actions are validated and sent in batches to agent-browser. README reports 3.98 s median and 10/10 verified runs on a GitHub benchmark, and four answers in 8.0 s on a multi-page task. Includes recovery and frontend benchmarks.
 
 - **[aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent)**  
   aniruddhapdeshpande99 · *GitHub* · 2026-12-20 · `💻 code / results`  
@@ -586,6 +611,11 @@ Models that make structured, probabilistic choices among query-specified options
   Fuzhou University · *Preprint* · 2026-12-18 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.30503)]  
   Framework for job shop, flexible job shop and distributed flexible job shop scheduling. It converts disjunctive graph states into prompts so a pre-trained System One model scores feasible operations, machines and factories. Top-K evaluation, feedback-guided iterative search and localized MCTS refine decisions. It reports the lowest average gaps to SOTA solutions among the compared methods on standard benchmarks.
+
+- **[nubaz/skill-oracle](https://github.com/nubaz/skill-oracle)**  
+  nubaz · *GitHub* · 2026-12-18 · `💻 code / results`  
+  [[Code](https://github.com/nubaz/skill-oracle)] ![GitHub stars](https://img.shields.io/github/stars/nubaz/skill-oracle?style=social)  
+  Skill router for coding agents: a small decision model ranks skills, then re-scores the top three against each SKILL.md. On 32 real tasks with 114 skills, the right skill ranked first for Clef in 27 of 32 (1.73 s median), Jev 26 of 32 (0.53 s) and Gemini Decision 2 24 of 28 (0.74 s).
 
 - **[JevAgent: Bringing Decision Models into Agent Systems](https://github.com/taoszhang/JevAgent)**  
   taoszhang · *GitHub* · 2026-12-16 · `💻 code / results`  
@@ -852,7 +882,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (59)</b></summary>
+<summary><b>Judge / Verifier (60)</b></summary>
+
+- **[Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590)**  
+  Amazon; University of Illinois Urbana-Champaign; The Chinese University of Hong Kong · *Preprint* · 2026-12-23 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.38590)]  
+  Experience Management Agent: a generative LLM writes cited advice for a task while a decision model answers predefined relevance and support questions with answer probabilities. Evaluated on SkillFlow and AppWorld. It helped most when prior attempts were closely related, and its advice kept improving as history grew where similarity retrieval did not.
 
 - **[Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](https://arxiv.org/abs/2612.23324)**  
   Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats, Onkar Thorat, et al. · *Preprint* · 2026-12-14 · `📝 preprint`  
@@ -1227,7 +1262,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (9)</b></summary>
+<summary><b>APIs & Specifications (10)</b></summary>
+
+- **[nace-ai/cookbook](https://github.com/nace-ai/cookbook)**  
+  Nace.AI · *GitHub* · 2026-12-21 · `💻 code / results`  
+  [[Code](https://github.com/nace-ai/cookbook)] ![GitHub stars](https://img.shields.io/github/stars/nace-ai/cookbook?style=social)  
+  Index of Nace projects: Drex decision models that return calibrated probabilities for typed yes/no, choice and rating questions without generating text, a POST /v1/systemone runtime, llama.cpp and Ollama forks, Kapitsa inference on Apple Silicon, the Drexcules harness, and extensions for coding agents, frameworks and SQL.
 
 - **[Prompt Optimization for Decision Models](https://arxiv.org/abs/2612.23206)**  
   Benjamin Jacob Bodner · *Preprint* · 2026-12-14 · `📝 preprint`  
