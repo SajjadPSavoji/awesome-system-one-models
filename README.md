@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-344-blue)
+![Entries](https://img.shields.io/badge/entries-347-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
+- **2026-12-25** · [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) (Calibration & Reliability)
+- **2026-12-25** · [Advanced-Digital-Marketing-LTDA/RewardGuard](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard) (Judge / Verifier)
 - **2026-12-24** · [S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590) (Judge / Verifier)
@@ -27,26 +30,23 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-24** · [nubaz/skill-oracle](https://github.com/nubaz/skill-oracle) (Actor)
 - **2026-12-24** · [nace-ai/Drexcules](https://github.com/nace-ai/Drexcules) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [Pev: a calibrated fast-decision model for personal agents](https://github.com/EnvLoop/Pev) (Actor)
-- **2026-12-23** · [When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification](https://arxiv.org/abs/2612.37559) (Distillation & Adaptive Computation)
-- **2026-12-23** · [jmorenobl/aipr](https://github.com/jmorenobl/aipr) (Hybrid Fast/Slow Decision Making)
-- **2026-12-23** · [aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent) (Actor)
 
 ## Contents
 
-- [🧠 Models & Methods](#-models--methods) (98)
+- [🧠 Models & Methods](#-models--methods) (99)
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
-  - [Security & Provenance](#security--provenance) (1)
-- [🤖 Roles in Agents](#-roles-in-agents) (122)
+  - [Security & Provenance](#security--provenance) (2)
+- [🤖 Roles in Agents](#-roles-in-agents) (123)
   - [Actor](#actor) (59)
-  - [Judge / Verifier](#judge--verifier) (60)
+  - [Judge / Verifier](#judge--verifier) (61)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (10)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (88)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (89)
   - [Capability Spectrum](#capability-spectrum) (48)
-  - [Calibration & Reliability](#calibration--reliability) (40)
+  - [Calibration & Reliability](#calibration--reliability) (41)
 - [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (3)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
@@ -569,7 +569,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="security--provenance"></a>
 
 <details>
-<summary><b>Security & Provenance (1)</b></summary>
+<summary><b>Security & Provenance (2)</b></summary>
+
+- **[asguardjs/asguard](https://github.com/asguardjs/asguard)**  
+  asguardjs · *GitHub* · 2026-12-25 · `💻 code / results`  
+  [[Code](https://github.com/asguardjs/asguard)] ![GitHub stars](https://img.shields.io/github/stars/asguardjs/asguard?style=social)  
+  TypeScript library of purpose-scoping guardrails for LLM agents. An embedding fast path scores each user turn, ambiguous turns go to a calibrated yes/no decision judge, and out-of-scope requests get a deterministic redirect. Injectable encoders, decision models and stores; fail-open, shadow mode by default.
 
 - **[PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308)**  
   Xin Guo, Huajie Chen, Qianyu Chen, Shang Wang et al. · *Preprint* · 2026-12-21 · `📝 preprint`  
@@ -887,7 +892,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (60)</b></summary>
+<summary><b>Judge / Verifier (61)</b></summary>
+
+- **[Advanced-Digital-Marketing-LTDA/RewardGuard](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard)**  
+  Advanced-Digital-Marketing-LTDA · *GitHub* · 2026-12-24 · `💻 code / results`  
+  [[Code](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard)] ![GitHub stars](https://img.shields.io/github/stars/Advanced-Digital-Marketing-LTDA/RewardGuard?style=social)  
+  Pre-commit and pre-merge check for reward hacking by AI coding agents in Jest, Vitest and Playwright projects. Static checks plus Jev as a yes/no judge over diff chunks; findings at probability 0.60 or higher are reported. Live-provider precision is stated as unverified.
 
 - **[Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590)**  
   Amazon; University of Illinois Urbana-Champaign; The Chinese University of Hong Kong · *Preprint* · 2026-12-23 · `📝 preprint`  
@@ -1575,7 +1585,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (40)</b></summary>
+<summary><b>Calibration & Reliability (41)</b></summary>
+
+- **[Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429)**  
+  Wanqiong Deng, Zixiang Xu, Yue Zhao · *Preprint* · 2026-12-24 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.41429)]  
+  Audits 20 decision models for seven biases, comparing 19 open-weight models with their backbones, by reading option probabilities before and after one detail changes. Tests and judgments are released as DECIBEL. On financial questions, an authority backing the wrong option lowers accuracy from 79% to 53%.
 
 - **[Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models](https://arxiv.org/abs/2612.16507)**  
   Tao Han, Haiyan Yin, Jie-Jing Shao · *Preprint* · 2026-12-10 · `📝 preprint`  
