@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-343-blue)
+![Entries](https://img.shields.io/badge/entries-344-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -26,10 +26,10 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-24** · [vvweeks/hr-email-agent](https://github.com/vvweeks/hr-email-agent) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [nubaz/skill-oracle](https://github.com/nubaz/skill-oracle) (Actor)
 - **2026-12-24** · [nace-ai/Drexcules](https://github.com/nace-ai/Drexcules) (Hybrid Fast/Slow Decision Making)
+- **2026-12-24** · [Pev: a calibrated fast-decision model for personal agents](https://github.com/EnvLoop/Pev) (Actor)
 - **2026-12-23** · [When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification](https://arxiv.org/abs/2612.37559) (Distillation & Adaptive Computation)
 - **2026-12-23** · [jmorenobl/aipr](https://github.com/jmorenobl/aipr) (Hybrid Fast/Slow Decision Making)
 - **2026-12-23** · [aniruddhapdeshpande99/personal-private-home-agent](https://github.com/aniruddhapdeshpande99/personal-private-home-agent) (Actor)
-- **2026-12-22** · [PACT: Watermarking Jev-like Decision Models via Private Semantic Conventions](https://arxiv.org/abs/2612.34308) (Security & Provenance)
 
 ## Contents
 
@@ -37,8 +37,8 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (1)
-- [🤖 Roles in Agents](#-roles-in-agents) (121)
-  - [Actor](#actor) (58)
+- [🤖 Roles in Agents](#-roles-in-agents) (122)
+  - [Actor](#actor) (59)
   - [Judge / Verifier](#judge--verifier) (60)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
@@ -585,7 +585,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (58)</b></summary>
+<summary><b>Actor (59)</b></summary>
 
 - **[alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser)**  
   alexandrelam · *GitHub* · 2026-12-21 · `💻 code / results`  
@@ -811,6 +811,11 @@ Models that make structured, probabilistic choices among query-specified options
   Nanjing University · *Preprint* · 2026-10-09 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2610.13092)]  
   Evaluates Jev integration across five agents on ALFWorld and AndroidWorld over 4,500 task executions. Jev substantially reduces decision cost and latency, task success stays close to baseline on ALFWorld and declines more in two mobile agents; cost per successful outcome rises in one agent.
+
+- **[Pev: a calibrated fast-decision model for personal agents](https://github.com/EnvLoop/Pev)**  
+  EnvLoop · *GitHub* · 2026-10-02 · `💻 code / results`  
+  [[Code](https://github.com/EnvLoop/Pev)] [[Project](https://envloop.ai/research/pev)] [[Model](https://huggingface.co/EnvLoop/Pev-27B-LoRA)] ![GitHub stars](https://img.shields.io/github/stars/EnvLoop/Pev?style=social)  
+  LoRA adapter on Qwen3.8-27B that answers personal-agent decisions as typed questions in one forward pass with calibrated probabilities. It was evaluated on the pre-registered Pev-Bench. On a public test set of 720 new users it reaches 0.915 family-macro accuracy, against 0.873 for gpt-6-astra and 0.762 for the base model. Automation coverage is 0.94 at a 5% error budget.
 
 - **[JevVibe: Efficient Classification-Guided Secure Code Generation](https://arxiv.org/abs/2609.34963)**  
   Technical University of Darmstadt · *Preprint* · 2026-09-28 · `📝 preprint`  
