@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-348-blue)
+![Entries](https://img.shields.io/badge/entries-349-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,7 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-27** · [InstinctBench](https://github.com/naturalintell/instinctbench) (Capability Spectrum)
 - **2026-12-26** · [DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench) (Capability Spectrum)
 - **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
 - **2026-12-25** · [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) (Calibration & Reliability)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-24** · [alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser) (Actor)
 - **2026-12-24** · [vvweeks/hr-email-agent](https://github.com/vvweeks/hr-email-agent) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [nubaz/skill-oracle](https://github.com/nubaz/skill-oracle) (Actor)
-- **2026-12-24** · [nace-ai/Drexcules](https://github.com/nace-ai/Drexcules) (Hybrid Fast/Slow Decision Making)
 
 ## Contents
 
@@ -44,8 +44,8 @@ Models that make structured, probabilistic choices among query-specified options
 - [⚙️ Inference Systems](#-inference-systems) (18)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (10)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (90)
-  - [Capability Spectrum](#capability-spectrum) (49)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (91)
+  - [Capability Spectrum](#capability-spectrum) (50)
   - [Calibration & Reliability](#calibration--reliability) (41)
 - [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (3)
@@ -1338,7 +1338,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (49)</b></summary>
+<summary><b>Capability Spectrum (50)</b></summary>
+
+- **[InstinctBench](https://github.com/naturalintell/instinctbench)**  
+  naturalintell · *GitHub* · 2026-12-27 · `💻 code / results`  
+  [[Code](https://github.com/naturalintell/instinctbench)] [[Project](https://natural.inc/instinctbench/)] ![GitHub stars](https://img.shields.io/github/stars/naturalintell/instinctbench?style=social)  
+  Open benchmark of System One models for finance with 1.4 million decisions of 92 kinds drawn from filings, rules, markets and courts. Labels come from publisher-filled fields, arithmetic, code-inserted errors or later records. Includes a leaderboard and a fast-against-slow comparison. Experts have not reviewed the real-error items.
 
 - **[DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench)**  
   Bluejay Labs · *GitHub* · 2026-12-24 · `💻 code / results`  
