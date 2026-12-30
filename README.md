@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-353-blue)
+![Entries](https://img.shields.io/badge/entries-356-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,9 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-30** · [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) (Capability Spectrum)
+- **2026-12-30** · [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) (Judge / Verifier)
+- **2026-12-30** · [M0-AR/ghariza](https://github.com/M0-AR/ghariza) (Actor)
 - **2026-12-29** · [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) (Calibration & Reliability)
 - **2026-12-29** · [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) (Capability Spectrum)
 - **2026-12-29** · [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) (Actor)
@@ -27,9 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
 - **2026-12-25** · [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) (Calibration & Reliability)
 - **2026-12-25** · [Advanced-Digital-Marketing-LTDA/RewardGuard](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard) (Judge / Verifier)
-- **2026-12-24** · [S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510) (Hybrid Fast/Slow Decision Making)
-- **2026-12-24** · [Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798) (Hybrid Fast/Slow Decision Making)
-- **2026-12-24** · [Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590) (Judge / Verifier)
 
 ## Contents
 
@@ -37,15 +37,15 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (2)
-- [🤖 Roles in Agents](#-roles-in-agents) (124)
-  - [Actor](#actor) (60)
-  - [Judge / Verifier](#judge--verifier) (61)
+- [🤖 Roles in Agents](#-roles-in-agents) (126)
+  - [Actor](#actor) (61)
+  - [Judge / Verifier](#judge--verifier) (62)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (10)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (94)
-  - [Capability Spectrum](#capability-spectrum) (52)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (95)
+  - [Capability Spectrum](#capability-spectrum) (53)
   - [Calibration & Reliability](#calibration--reliability) (42)
 - [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (3)
@@ -590,12 +590,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (60)</b></summary>
+<summary><b>Actor (61)</b></summary>
 
 - **[Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458)**  
   University of Passau · *Preprint* · 2026-12-27 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.43458)]  
   Uses decision models as link scorers for focused crawling on GlotCrawl-60, new snapshots of sites in 60 languages. On 40 test languages, Jev finds 1.38 times as many target-language pages as a BFS crawler. Perplexity Decider finds 1.34 times, and a small zero-shot learning scorer finds 1.33 times. A live crawl of five languages is also run.
+
+- **[M0-AR/ghariza](https://github.com/M0-AR/ghariza)**  
+  M0-AR · *GitHub* · 2026-12-26 · `💻 code / results`  
+  [[Code](https://github.com/M0-AR/ghariza)] [[Project](https://m0-ar.github.io/ghariza/)] [[Model](https://github.com/M0-AR/ghariza/releases/tag/v6)] ![GitHub stars](https://img.shields.io/github/stars/M0-AR/ghariza?style=social)  
+  Open 1.7B decision model for agents that picks a tool or none, finds skills, blocks prompt injection and routes turns in about 50 ms. Compared with OAra-Instinct-1.7B on 13 public benchmark suites with the same harness: 19 clear wins, 4 clear losses; tool choice 93.2% vs 77.0%, attack blocking 98.8% vs 70.5%.
 
 - **[alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser)**  
   alexandrelam · *GitHub* · 2026-12-21 · `💻 code / results`  
@@ -897,7 +902,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (61)</b></summary>
+<summary><b>Judge / Verifier (62)</b></summary>
+
+- **[Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346)**  
+  Kofoworola David-Okesola · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46346)] [[Code](https://github.com/kofoworola/jev-format-study)] ![GitHub stars](https://img.shields.io/github/stars/kofoworola/jev-format-study?style=social)  
+  Factorial study of six binary tool-result format properties (64 formats) for decision-model detection of hallucinated agent replies, on 1,300 held-out cases from 25 actions across 10 applications. Human-readable dates, times and amounts raise accuracy from 84.0% to 97.4%; the best format reaches 97.5% against 98.5% for an LLM judge at about one ninetieth of the cost.
 
 - **[Advanced-Digital-Marketing-LTDA/RewardGuard](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard)**  
   Advanced-Digital-Marketing-LTDA · *GitHub* · 2026-12-24 · `💻 code / results`  
@@ -1343,7 +1353,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (52)</b></summary>
+<summary><b>Capability Spectrum (53)</b></summary>
+
+- **[SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406)**  
+  Zidan Zhu · *Preprint* · 2026-12-29 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.46406)] [[Code](https://github.com/UAIRI/SPOF-Bench)] [[Project](https://spof-bench.uairi.org)] ![GitHub stars](https://img.shields.io/github/stars/UAIRI/SPOF-Bench?style=social)  
+  Open deterministic underwriting benchmark over hidden two- and three-hop vendor graphs, using keyed SHA-256 state forking and 14 anti-shortcut checks. Evaluates 10 tool-calling LLMs, 11 System-1 decision models and a Bayesian filter under identical probe budgets across 64 paired worlds. Perplexity Decider V1.2 matches mid-tier LLM wealth at USD 0.37 total API billing.
 
 - **[InstinctBench](https://github.com/naturalintell/instinctbench)**  
   naturalintell · *GitHub* · 2026-12-27 · `💻 code / results`  
