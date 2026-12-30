@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-349-blue)
+![Entries](https://img.shields.io/badge/entries-353-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-29** · [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) (Calibration & Reliability)
+- **2026-12-29** · [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) (Capability Spectrum)
+- **2026-12-29** · [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) (Actor)
+- **2026-12-29** · [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) (Capability Spectrum)
 - **2026-12-27** · [InstinctBench](https://github.com/naturalintell/instinctbench) (Capability Spectrum)
 - **2026-12-26** · [DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench) (Capability Spectrum)
 - **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
@@ -26,10 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-24** · [S1bylSense: Recursive Verifier Improvement with System 1 as Compute Investor](https://arxiv.org/abs/2612.39510) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [Interrogate, Then Read: Selective Observation Access for LLM Agents](https://arxiv.org/abs/2612.38798) (Hybrid Fast/Slow Decision Making)
 - **2026-12-24** · [Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](https://arxiv.org/abs/2612.38590) (Judge / Verifier)
-- **2026-12-24** · [nace-ai/cookbook](https://github.com/nace-ai/cookbook) (APIs & Specifications)
-- **2026-12-24** · [alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser) (Actor)
-- **2026-12-24** · [vvweeks/hr-email-agent](https://github.com/vvweeks/hr-email-agent) (Hybrid Fast/Slow Decision Making)
-- **2026-12-24** · [nubaz/skill-oracle](https://github.com/nubaz/skill-oracle) (Actor)
 
 ## Contents
 
@@ -37,16 +37,16 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (2)
-- [🤖 Roles in Agents](#-roles-in-agents) (123)
-  - [Actor](#actor) (59)
+- [🤖 Roles in Agents](#-roles-in-agents) (124)
+  - [Actor](#actor) (60)
   - [Judge / Verifier](#judge--verifier) (61)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
   - [APIs & Specifications](#apis--specifications) (10)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (91)
-  - [Capability Spectrum](#capability-spectrum) (50)
-  - [Calibration & Reliability](#calibration--reliability) (41)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (94)
+  - [Capability Spectrum](#capability-spectrum) (52)
+  - [Calibration & Reliability](#calibration--reliability) (42)
 - [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (3)
 - [🧪 Wireless & Radio Frequency](#-wireless--radio-frequency) (2)
@@ -590,7 +590,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (59)</b></summary>
+<summary><b>Actor (60)</b></summary>
+
+- **[Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458)**  
+  University of Passau · *Preprint* · 2026-12-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.43458)]  
+  Uses decision models as link scorers for focused crawling on GlotCrawl-60, new snapshots of sites in 60 languages. On 40 test languages, Jev finds 1.38 times as many target-language pages as a BFS crawler. Perplexity Decider finds 1.34 times, and a small zero-shot learning scorer finds 1.33 times. A live crawl of five languages is also run.
 
 - **[alexandrelam/decision-browser](https://github.com/alexandrelam/decision-browser)**  
   alexandrelam · *GitHub* · 2026-12-21 · `💻 code / results`  
@@ -1338,12 +1343,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (50)</b></summary>
+<summary><b>Capability Spectrum (52)</b></summary>
 
 - **[InstinctBench](https://github.com/naturalintell/instinctbench)**  
   naturalintell · *GitHub* · 2026-12-27 · `💻 code / results`  
   [[Code](https://github.com/naturalintell/instinctbench)] [[Project](https://natural.inc/instinctbench/)] ![GitHub stars](https://img.shields.io/github/stars/naturalintell/instinctbench?style=social)  
   Open benchmark of System One models for finance with 1.4 million decisions of 92 kinds drawn from filings, rules, markets and courts. Labels come from publisher-filled fields, arithmetic, code-inserted errors or later records. Includes a leaderboard and a fast-against-slow comparison. Experts have not reviewed the real-error items.
+
+- **[Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281)**  
+  Benedikt Schink, Matin Urdu, Arian Urdu, Wayne Chi, et al. · *Preprint* · 2026-12-27 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.43281)] [[Project](https://generalistgaming.org/)]  
+  Introduces GG Agents, a real-time continual learning benchmark of 100 games across more than 10 genres, drawn from a private pool of over 10,000 games. It evaluates VLMs, decision models and gaming VLAs. State-of-the-art vision-language agents outperform decision models and gaming VLAs overall. An easier version is on Kaggle.
 
 - **[DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench)**  
   Bluejay Labs · *GitHub* · 2026-12-24 · `💻 code / results`  
@@ -1384,6 +1394,11 @@ Models that make structured, probabilistic choices among query-specified options
   celteeka · *GitHub* · 2026-12-01 · `💻 code / results`  
   [[Code](https://github.com/celteeka/system-one-edtech)] ![GitHub stars](https://img.shields.io/github/stars/celteeka/system-one-edtech?style=social)  
   Benchmark of Cloudflare's System One models (Clef for decisions, Clairic for extraction) against a generative baseline (GLM-5.3) and a strict-match baseline on EdTech chat turns. Dataset has 300 synthetic turns. Measures accuracy, calibration, latency, cost and acceptance for routing, grading and extraction.
+
+- **[Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646)**  
+  *Preprint* · 2026-12 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.22646)]  
+  Compares eight System One models on identical items with frozen questions: the hosted Jev and seven open models. The question is whether an open model run locally can replace Jev on regulated and sensitive text with equivalent accuracy and performance.
 
 - **[System One Models vs LLMs](https://github.com/opellius-ai/som-vs-llm-article)**  
   opellius-ai · *GitHub* · 2026-11-30 · `💻 code / results`  
@@ -1595,7 +1610,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="calibration--reliability"></a>
 
 <details>
-<summary><b>Calibration & Reliability (41)</b></summary>
+<summary><b>Calibration & Reliability (42)</b></summary>
+
+- **[A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640)**  
+  Michael Iannelli, Alan Ai · *Preprint* · 2026-12-28 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.45640)]  
+  Reproduces a matched comparison at 8B in which a dedicated reranker beat the decision model Kev on all ten collections. Kev returned about 1.7 times as many unjudged top-ten passages as the reranker. A two-LLM panel closed 51-58% of the gap, and a placebo closed 76-82%. Asking for 'needed' evidence raised MuSiQue complete-chain recall from 58.7% to 73.2%.
 
 - **[Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429)**  
   Wanqiong Deng, Zixiang Xu, Yue Zhao · *Preprint* · 2026-12-24 · `📝 preprint`  
