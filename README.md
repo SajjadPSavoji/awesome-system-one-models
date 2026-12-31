@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-356-blue)
+![Entries](https://img.shields.io/badge/entries-357-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -21,6 +21,7 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-30** · [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) (Capability Spectrum)
 - **2026-12-30** · [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) (Judge / Verifier)
 - **2026-12-30** · [M0-AR/ghariza](https://github.com/M0-AR/ghariza) (Actor)
+- **2026-12-30** · [strands-agents/strands-decider](https://github.com/strands-agents/strands-decider) (Actor)
 - **2026-12-29** · [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) (Calibration & Reliability)
 - **2026-12-29** · [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) (Capability Spectrum)
 - **2026-12-29** · [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) (Actor)
@@ -29,7 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-26** · [DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench) (Capability Spectrum)
 - **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
 - **2026-12-25** · [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) (Calibration & Reliability)
-- **2026-12-25** · [Advanced-Digital-Marketing-LTDA/RewardGuard](https://github.com/Advanced-Digital-Marketing-LTDA/RewardGuard) (Judge / Verifier)
 
 ## Contents
 
@@ -37,8 +37,8 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (2)
-- [🤖 Roles in Agents](#-roles-in-agents) (126)
-  - [Actor](#actor) (61)
+- [🤖 Roles in Agents](#-roles-in-agents) (127)
+  - [Actor](#actor) (62)
   - [Judge / Verifier](#judge--verifier) (62)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
@@ -590,7 +590,7 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (61)</b></summary>
+<summary><b>Actor (62)</b></summary>
 
 - **[Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458)**  
   University of Passau · *Preprint* · 2026-12-27 · `📝 preprint`  
@@ -831,6 +831,11 @@ Models that make structured, probabilistic choices among query-specified options
   EnvLoop · *GitHub* · 2026-10-02 · `💻 code / results`  
   [[Code](https://github.com/EnvLoop/Pev)] [[Project](https://envloop.ai/research/pev)] [[Model](https://huggingface.co/EnvLoop/Pev-27B-LoRA)] ![GitHub stars](https://img.shields.io/github/stars/EnvLoop/Pev?style=social)  
   LoRA adapter on Qwen3.8-27B that answers personal-agent decisions as typed questions in one forward pass with calibrated probabilities. It was evaluated on the pre-registered Pev-Bench. On a public test set of 720 new users it reaches 0.915 family-macro accuracy, against 0.873 for gpt-6-astra and 0.762 for the base model. Automation coverage is 0.94 at a 5% error budget.
+
+- **[strands-agents/strands-decider](https://github.com/strands-agents/strands-decider)**  
+  strands-agents · *GitHub* · 2026-09-29 · `💻 code / results`  
+  [[Code](https://github.com/strands-agents/strands-decider)] ![GitHub stars](https://img.shields.io/github/stars/strands-agents/strands-decider?style=social)  
+  Decision model (System One model) for agentic workflows. It picks between options or rates on a scale, and gives a calibrated confidence with each decision. The README reports that on short classification tasks it has not seen, answers at confidence 0.9 or above are right about 95% of the time. It ships as a CLI and server.
 
 - **[JevVibe: Efficient Classification-Guided Secure Code Generation](https://arxiv.org/abs/2609.34963)**  
   Technical University of Darmstadt · *Preprint* · 2026-09-28 · `📝 preprint`  
