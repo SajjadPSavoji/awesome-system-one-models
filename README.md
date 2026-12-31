@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-357-blue)
+![Entries](https://img.shields.io/badge/entries-359-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,8 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2026-12-31** · [QuantumHW/DCRM](https://arxiv.org/abs/2611.00774) (Actor)
+- **2026-12-31** · [RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100) (Actor)
 - **2026-12-30** · [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) (Capability Spectrum)
 - **2026-12-30** · [Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346) (Judge / Verifier)
 - **2026-12-30** · [M0-AR/ghariza](https://github.com/M0-AR/ghariza) (Actor)
@@ -28,8 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-29** · [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) (Capability Spectrum)
 - **2026-12-27** · [InstinctBench](https://github.com/naturalintell/instinctbench) (Capability Spectrum)
 - **2026-12-26** · [DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench) (Capability Spectrum)
-- **2026-12-25** · [asguardjs/asguard](https://github.com/asguardjs/asguard) (Security & Provenance)
-- **2026-12-25** · [Auditing LLM-as-a-Judge Biases in Decision Models](https://arxiv.org/abs/2612.41429) (Calibration & Reliability)
 
 ## Contents
 
@@ -37,8 +37,8 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (2)
-- [🤖 Roles in Agents](#-roles-in-agents) (127)
-  - [Actor](#actor) (62)
+- [🤖 Roles in Agents](#-roles-in-agents) (129)
+  - [Actor](#actor) (64)
   - [Judge / Verifier](#judge--verifier) (62)
   - [Teacher for RL](#teacher-for-rl) (3)
 - [⚙️ Inference Systems](#-inference-systems) (18)
@@ -590,7 +590,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="actor"></a>
 
 <details>
-<summary><b>Actor (62)</b></summary>
+<summary><b>Actor (64)</b></summary>
+
+- **[QuantumHW/DCRM](https://arxiv.org/abs/2611.00774)**  
+  QuantumHW · *GitHub* · 2026-12-31 · `💻 code / results`  
+  [[Paper](https://arxiv.org/abs/2611.00774)] [[Code](https://github.com/QuantumHW/DCRM)] [[Model](https://huggingface.co/CullenYap/DCRM-8B)] ![GitHub stars](https://img.shields.io/github/stars/QuantumHW/DCRM?style=social)  
+  Official implementation of DCRM, a calibrated decision model for scientific agents. Takes a research state, a decision question and options, scores all options in one forward pass and returns a probability per option. Includes LoRA adapters on Qwen3 bases (0.6B to 8B), calibration code and an RD-Bench evaluation script.
+
+- **[RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100)**  
+  Song Fei, Tian Ye, Sicheng Yang, Wenxue Li, et al. · *Preprint* · 2026-12-30 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49100)] [[Code](https://github.com/W2GenAI-Lab/RestoreJev)] [[Project](https://w2genai-lab.github.io/RestoreJev/)]  
+  Reformulates agentic image restoration as sequential decision making. Predicts a probability distribution over 23 tools plus a stop option in one forward pass, trained on goal-conditioned targets from offline trajectories. Reports lowest LPIPS in balanced mode across three MiO100 degradation groups and about 60x speedup over 4KAgent, 15x over AgenticIR.
 
 - **[Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458)**  
   University of Passau · *Preprint* · 2026-12-27 · `📝 preprint`  
