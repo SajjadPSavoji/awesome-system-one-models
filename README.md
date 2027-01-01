@@ -5,7 +5,7 @@
 **Models that make structured, probabilistic choices among query-specified options in a single forward pass, with no autoregressive reasoning or text generation.**
 
 [![Last commit](https://img.shields.io/github/last-commit/SajjadPSavoji/awesome-system-1-decision-models?color=green)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/commits/main)
-![Entries](https://img.shields.io/badge/entries-359-blue)
+![Entries](https://img.shields.io/badge/entries-363-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-orange)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/SajjadPSavoji/awesome-system-1-decision-models/blob/main/CONTRIBUTING.md)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
@@ -18,6 +18,10 @@ Models that make structured, probabilistic choices among query-specified options
 
 ## 🔥 Recently Added
 
+- **2027-01-01** · [SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness](https://arxiv.org/abs/2612.49854) (Judge / Verifier)
+- **2027-01-01** · [Mentioum/decision-mcp](https://github.com/Mentioum/decision-mcp) (APIs & Specifications)
+- **2027-01-01** · [SoundBlaster/SwiftDecision](https://github.com/SoundBlaster/SwiftDecision) (APIs & Specifications)
+- **2027-01-01** · [Thinking Fast About Claims: System One Models versus Small LLMs for Zero-Shot Fact-Checking Verdicts](https://github.com/lucasfrag/fact-checking-system-one) (Capability Spectrum)
 - **2026-12-31** · [QuantumHW/DCRM](https://arxiv.org/abs/2611.00774) (Actor)
 - **2026-12-31** · [RestoreJev: Learning Agentic Image Restoration with System One Decisions](https://arxiv.org/abs/2612.49100) (Actor)
 - **2026-12-30** · [SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406) (Capability Spectrum)
@@ -26,10 +30,6 @@ Models that make structured, probabilistic choices among query-specified options
 - **2026-12-30** · [strands-agents/strands-decider](https://github.com/strands-agents/strands-decider) (Actor)
 - **2026-12-29** · [A Second Look at System One: What Reranking Benchmarks Miss](https://arxiv.org/abs/2612.45640) (Calibration & Reliability)
 - **2026-12-29** · [Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games](https://arxiv.org/abs/2612.43281) (Capability Spectrum)
-- **2026-12-29** · [Decision Models in Web Crawling: A Case Study on Low-Resource Languages](https://arxiv.org/abs/2612.43458) (Actor)
-- **2026-12-29** · [Benchmarking hosted and local System One models on regulated and sensitive text](https://arxiv.org/abs/2612.22646) (Capability Spectrum)
-- **2026-12-27** · [InstinctBench](https://github.com/naturalintell/instinctbench) (Capability Spectrum)
-- **2026-12-26** · [DECA Bench: Decision Evals for Conversational Agents](https://github.com/bluejay-ai-dev/deca-bench) (Capability Spectrum)
 
 ## Contents
 
@@ -37,15 +37,15 @@ Models that make structured, probabilistic choices among query-specified options
   - [Distillation & Adaptive Computation](#distillation--adaptive-computation) (56)
   - [Hybrid Fast/Slow Decision Making](#hybrid-fastslow-decision-making) (39)
   - [Security & Provenance](#security--provenance) (2)
-- [🤖 Roles in Agents](#-roles-in-agents) (129)
+- [🤖 Roles in Agents](#-roles-in-agents) (130)
   - [Actor](#actor) (64)
-  - [Judge / Verifier](#judge--verifier) (62)
+  - [Judge / Verifier](#judge--verifier) (63)
   - [Teacher for RL](#teacher-for-rl) (3)
-- [⚙️ Inference Systems](#-inference-systems) (18)
+- [⚙️ Inference Systems](#-inference-systems) (20)
   - [State Forking & Prefix Reuse](#state-forking--prefix-reuse) (8)
-  - [APIs & Specifications](#apis--specifications) (10)
-- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (95)
-  - [Capability Spectrum](#capability-spectrum) (53)
+  - [APIs & Specifications](#apis--specifications) (12)
+- [📊 Benchmarks & Evaluation](#-benchmarks--evaluation) (96)
+  - [Capability Spectrum](#capability-spectrum) (54)
   - [Calibration & Reliability](#calibration--reliability) (42)
 - [🧪 Speech & Audio](#-speech--audio) (3)
 - [🧪 Embodied & Driving](#-embodied--driving) (3)
@@ -917,7 +917,12 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="judge--verifier"></a>
 
 <details>
-<summary><b>Judge / Verifier (62)</b></summary>
+<summary><b>Judge / Verifier (63)</b></summary>
+
+- **[SingGuard-RSI: A Unified Policy-Adaptive Decision Guardrail with Co-Evolving Harness](https://arxiv.org/abs/2612.49854)**  
+  Sibo Yi, Yuxiao Xiang, Huili Wang, Jianan Ma, et al. · *Preprint* · 2026-12-31 · `📝 preprint`  
+  [[Paper](https://arxiv.org/abs/2612.49854)]  
+  A 4B policy-adaptive decision model plus a co-evolving harness that selects safety policies and checks agent trajectories against each in parallel. Reports 79.58% macro Unsafe F1 across seven agent safety benchmarks, 86.60% across five content safety benchmarks, 181.96 ms P50 latency per policy, and 97.18% on DPA-Bench.
 
 - **[Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation](https://arxiv.org/abs/2612.46346)**  
   Kofoworola David-Okesola · *Preprint* · 2026-12-29 · `📝 preprint`  
@@ -1307,7 +1312,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="apis--specifications"></a>
 
 <details>
-<summary><b>APIs & Specifications (10)</b></summary>
+<summary><b>APIs & Specifications (12)</b></summary>
+
+- **[Mentioum/decision-mcp](https://github.com/Mentioum/decision-mcp)**  
+  Mentioum · *GitHub* · 2026-12-30 · `💻 code / results`  
+  [[Code](https://github.com/Mentioum/decision-mcp)] ![GitHub stars](https://img.shields.io/github/stars/Mentioum/decision-mcp?style=social)  
+  MCP and REST server placed in front of a locally hosted decision model, such as Clef 2 on llama.cpp. Agents ask typed questions (noul yes/no, choice, score) and get calibrated probabilities in one pass. Rubrics are saved as versioned JSON and can be exposed as MCP tools.
+
+- **[SoundBlaster/SwiftDecision](https://github.com/SoundBlaster/SwiftDecision)**  
+  SoundBlaster · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/SoundBlaster/SwiftDecision)] ![GitHub stars](https://img.shields.io/github/stars/SoundBlaster/SwiftDecision?style=social)  
+  Swift library that turns System One model probabilities into typed decisions: choice, yes/no (noul) and rubric score. Supports acceptance thresholds, abstention or fallback, and replaceable backends (Jev, local Laya via MLX, custom). Adds request and output validation, timeouts, and content-free traces and metrics.
 
 - **[nace-ai/cookbook](https://github.com/nace-ai/cookbook)**  
   Nace.AI · *GitHub* · 2026-12-21 · `💻 code / results`  
@@ -1368,12 +1383,17 @@ Models that make structured, probabilistic choices among query-specified options
 <a id="capability-spectrum"></a>
 
 <details>
-<summary><b>Capability Spectrum (53)</b></summary>
+<summary><b>Capability Spectrum (54)</b></summary>
 
 - **[SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models](https://arxiv.org/abs/2612.46406)**  
   Zidan Zhu · *Preprint* · 2026-12-29 · `📝 preprint`  
   [[Paper](https://arxiv.org/abs/2612.46406)] [[Code](https://github.com/UAIRI/SPOF-Bench)] [[Project](https://spof-bench.uairi.org)] ![GitHub stars](https://img.shields.io/github/stars/UAIRI/SPOF-Bench?style=social)  
   Open deterministic underwriting benchmark over hidden two- and three-hop vendor graphs, using keyed SHA-256 state forking and 14 anti-shortcut checks. Evaluates 10 tool-calling LLMs, 11 System-1 decision models and a Bayesian filter under identical probe budgets across 64 paired worlds. Perplexity Decider V1.2 matches mid-tier LLM wealth at USD 0.37 total API billing.
+
+- **[Thinking Fast About Claims: System One Models versus Small LLMs for Zero-Shot Fact-Checking Verdicts](https://github.com/lucasfrag/fact-checking-system-one)**  
+  lucasfrag · *GitHub* · 2026-12-29 · `💻 code / results`  
+  [[Code](https://github.com/lucasfrag/fact-checking-system-one)] ![GitHub stars](https://img.shields.io/github/stars/lucasfrag/fact-checking-system-one?style=social)  
+  Code to reproduce a zero-shot fact-checking verdict comparison on AVeriTeC, FEVER, LIAR-PLUS, SciFact and Climate-FEVER. Compares System One models (Jev, Laya, Lev, Clef, Open-Jev) answering in one forward pass against open LLMs of 4–8B parameters and OpenAI models, using dataset-released evidence and labels.
 
 - **[InstinctBench](https://github.com/naturalintell/instinctbench)**  
   naturalintell · *GitHub* · 2026-12-27 · `💻 code / results`  
